@@ -800,6 +800,12 @@ msgstr "δ: %@° %@′ %@″"
 msgid "DEC: %s° %s′ %s″"
 msgstr "δ: %s° %s′ %s″"
 
+#  Platforms: Android
+#  Accessibility label for a camera control
+#, c-format
+msgid "Decrease %s"
+msgstr ""
+
 #  Platforms: Apple, Android
 msgid "Deep Sky Objects"
 msgstr "Обекти от дълбокото небе"
@@ -1473,6 +1479,12 @@ msgstr ""
 "\n"
 "Влачете с два пръста за увеличаване или "
 "намаляване на обекта."
+
+#  Platforms: Android
+#  Accessibility label for a camera control
+#, c-format
+msgid "Increase %s"
+msgstr ""
 
 #  Platforms: Apple, Windows
 msgid "Infinite Dragging"
@@ -2397,6 +2409,11 @@ msgid "Rendering stopped. Please restart Celestia."
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
+#  Script run mode option
+msgid "Replace Existing Scripts"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
 msgid "Report a Bug"
 msgstr "Докладвай неизправност"
 
@@ -2508,6 +2525,11 @@ msgid "Run"
 msgstr "Изпълни"
 
 #  Platforms: Apple, Android, Windows
+#  Script run mode option
+msgid "Run Concurrently"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
 msgid "Run Demo"
 msgstr "Демонстрация"
 
@@ -2560,6 +2582,11 @@ msgid "Script Control"
 msgstr "Контрол на скриптовете"
 
 #  Platforms: Apple, Android, Windows
+#  Setting for replacing scripts or running them concurrently
+msgid "Script Run Mode"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
 #  Alert title for scripts requesting system access
 msgid "Script System Access"
 msgstr ""
@@ -2570,6 +2597,8 @@ msgid "Script System Access Policy"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
+#  Script settings section
+#  Script settings title
 msgid "Scripts"
 msgstr "Скриптове"
 
@@ -2591,11 +2620,6 @@ msgstr ""
 #  Menu item to start searching
 msgid "Search…"
 msgstr ""
-
-#  Platforms: Apple, Android, Windows
-#  Security settings title
-msgid "Security"
-msgstr "Сигурност"
 
 #  Platforms: Apple, Android, Windows
 #  Select an object
@@ -3037,7 +3061,7 @@ msgstr ""
 msgid "Texture Resolution"
 msgstr "Резолюция на текстурите"
 
-#  Platforms: Apple, Android, Windows
+#  Platforms: Apple, Windows
 #  Texture rendering quality settings
 msgid "Textures"
 msgstr ""

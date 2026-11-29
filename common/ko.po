@@ -808,6 +808,12 @@ msgstr "적위: %@° %@′ %@″"
 msgid "DEC: %s° %s′ %s″"
 msgstr "적위: %s° %s′ %s″"
 
+#  Platforms: Android
+#  Accessibility label for a camera control
+#, c-format
+msgid "Decrease %s"
+msgstr "%s 감소"
+
 #  Platforms: Apple, Android
 msgid "Deep Sky Objects"
 msgstr " 먼 우주 천체(DSO)"
@@ -1476,6 +1482,12 @@ msgstr ""
 "천체 모드에서는 드래그하여 천체 주위를 회전합니다.\n"
 "\n"
 "핀치 동작으로 천체를 확대/축소합니다."
+
+#  Platforms: Android
+#  Accessibility label for a camera control
+#, c-format
+msgid "Increase %s"
+msgstr "%s 증가"
 
 #  Platforms: Apple, Windows
 msgid "Infinite Dragging"
@@ -2403,6 +2415,11 @@ msgid "Rendering stopped. Please restart Celestia."
 msgstr "렌더링이 중지되었습니다. Celestia를 다시 시작하세요."
 
 #  Platforms: Apple, Android, Windows
+#  Script run mode option
+msgid "Replace Existing Scripts"
+msgstr "실행 중인 스크립트 교체"
+
+#  Platforms: Apple, Android, Windows
 msgid "Report a Bug"
 msgstr "버그 보고"
 
@@ -2516,6 +2533,11 @@ msgid "Run"
 msgstr "실행"
 
 #  Platforms: Apple, Android, Windows
+#  Script run mode option
+msgid "Run Concurrently"
+msgstr "동시에 실행"
+
+#  Platforms: Apple, Android, Windows
 msgid "Run Demo"
 msgstr "데모 실행"
 
@@ -2568,6 +2590,11 @@ msgid "Script Control"
 msgstr "스크립트 제어"
 
 #  Platforms: Apple, Android, Windows
+#  Setting for replacing scripts or running them concurrently
+msgid "Script Run Mode"
+msgstr "스크립트 실행 모드"
+
+#  Platforms: Apple, Android, Windows
 #  Alert title for scripts requesting system access
 msgid "Script System Access"
 msgstr "스크립트 시스템 접근"
@@ -2578,6 +2605,8 @@ msgid "Script System Access Policy"
 msgstr "스크립트 시스템 접근 정책"
 
 #  Platforms: Apple, Android, Windows
+#  Script settings section
+#  Script settings title
 msgid "Scripts"
 msgstr "스크립트"
 
@@ -2599,11 +2628,6 @@ msgstr "애드온 검색"
 #  Menu item to start searching
 msgid "Search…"
 msgstr "검색…"
-
-#  Platforms: Apple, Android, Windows
-#  Security settings title
-msgid "Security"
-msgstr "보안"
 
 #  Platforms: Apple, Android, Windows
 #  Select an object
@@ -3041,7 +3065,7 @@ msgstr "테세라(타일 모양 지형)"
 msgid "Texture Resolution"
 msgstr "해상도"
 
-#  Platforms: Apple, Android, Windows
+#  Platforms: Apple, Windows
 #  Texture rendering quality settings
 msgid "Textures"
 msgstr "텍스처"

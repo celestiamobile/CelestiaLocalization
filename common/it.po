@@ -840,6 +840,12 @@ msgstr "DEC: %@° %@′ %@″"
 msgid "DEC: %s° %s′ %s″"
 msgstr "DEC: %s° %s′ %s″"
 
+#  Platforms: Android
+#  Accessibility label for a camera control
+#, c-format
+msgid "Decrease %s"
+msgstr "Riduci: %s"
+
 #  Platforms: Apple, Android
 msgid "Deep Sky Objects"
 msgstr " oggetti dello spazio profondo"
@@ -1541,6 +1547,12 @@ msgstr ""
 "\n"
 "Pizzica per avvicinarti o allontanarti "
 "dall'oggetto."
+
+#  Platforms: Android
+#  Accessibility label for a camera control
+#, c-format
+msgid "Increase %s"
+msgstr "Aumenta: %s"
 
 #  Platforms: Apple, Windows
 msgid "Infinite Dragging"
@@ -2499,6 +2511,11 @@ msgid "Rendering stopped. Please restart Celestia."
 msgstr "Rendering interrotto. Riavvia Celestia."
 
 #  Platforms: Apple, Android, Windows
+#  Script run mode option
+msgid "Replace Existing Scripts"
+msgstr "Sostituisci gli script in esecuzione"
+
+#  Platforms: Apple, Android, Windows
 msgid "Report a Bug"
 msgstr "Segnala un errore"
 
@@ -2612,6 +2629,11 @@ msgid "Run"
 msgstr "Esegui"
 
 #  Platforms: Apple, Android, Windows
+#  Script run mode option
+msgid "Run Concurrently"
+msgstr "Esegui contemporaneamente"
+
+#  Platforms: Apple, Android, Windows
 msgid "Run Demo"
 msgstr "Lancia la demo "
 
@@ -2664,6 +2686,11 @@ msgid "Script Control"
 msgstr "Controllo degli script"
 
 #  Platforms: Apple, Android, Windows
+#  Setting for replacing scripts or running them concurrently
+msgid "Script Run Mode"
+msgstr "Modalità di esecuzione degli script"
+
+#  Platforms: Apple, Android, Windows
 #  Alert title for scripts requesting system access
 msgid "Script System Access"
 msgstr "Accesso dello script al sistema"
@@ -2674,6 +2701,8 @@ msgid "Script System Access Policy"
 msgstr "Criterio di accesso degli script al sistema"
 
 #  Platforms: Apple, Android, Windows
+#  Script settings section
+#  Script settings title
 msgid "Scripts"
 msgstr "Scripts"
 
@@ -2695,11 +2724,6 @@ msgstr "Cerca componenti aggiuntivi"
 #  Menu item to start searching
 msgid "Search…"
 msgstr "Cerca…"
-
-#  Platforms: Apple, Android, Windows
-#  Security settings title
-msgid "Security"
-msgstr "Sicurezza"
 
 #  Platforms: Apple, Android, Windows
 #  Select an object
@@ -3154,7 +3178,7 @@ msgstr "Tesserae (terreni a mosaico)"
 msgid "Texture Resolution"
 msgstr "Risoluzione mappe "
 
-#  Platforms: Apple, Android, Windows
+#  Platforms: Apple, Windows
 #  Texture rendering quality settings
 msgid "Textures"
 msgstr "Texture"

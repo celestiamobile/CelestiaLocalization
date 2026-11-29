@@ -804,6 +804,12 @@ msgstr "赤緯: %@° %@′ %@″"
 msgid "DEC: %s° %s′ %s″"
 msgstr "赤緯: %s° %s′ %s″"
 
+#  Platforms: Android
+#  Accessibility label for a camera control
+#, c-format
+msgid "Decrease %s"
+msgstr "%sの操作量を減らす"
+
 #  Platforms: Apple, Android
 msgid "Deep Sky Objects"
 msgstr " 個の深宇宙天体を読み込みました。"
@@ -1471,6 +1477,12 @@ msgstr ""
 "天体モードでは、ドラッグして天体の周りを移動できます。\n"
 "\n"
 "ピンチイン/アウトで天体を縮小/拡大できます。"
+
+#  Platforms: Android
+#  Accessibility label for a camera control
+#, c-format
+msgid "Increase %s"
+msgstr "%sの操作量を増やす"
 
 #  Platforms: Apple, Windows
 msgid "Infinite Dragging"
@@ -2391,6 +2403,11 @@ msgid "Rendering stopped. Please restart Celestia."
 msgstr "レンダリングが停止しました。Celestiaを再起動してください。"
 
 #  Platforms: Apple, Android, Windows
+#  Script run mode option
+msgid "Replace Existing Scripts"
+msgstr "実行中のスクリプトを置き換える"
+
+#  Platforms: Apple, Android, Windows
 msgid "Report a Bug"
 msgstr "バグを報告"
 
@@ -2502,6 +2519,11 @@ msgid "Run"
 msgstr "実行"
 
 #  Platforms: Apple, Android, Windows
+#  Script run mode option
+msgid "Run Concurrently"
+msgstr "同時に実行"
+
+#  Platforms: Apple, Android, Windows
 msgid "Run Demo"
 msgstr "デモを実行"
 
@@ -2554,6 +2576,11 @@ msgid "Script Control"
 msgstr "スクリプト制御"
 
 #  Platforms: Apple, Android, Windows
+#  Setting for replacing scripts or running them concurrently
+msgid "Script Run Mode"
+msgstr "スクリプトの実行モード"
+
+#  Platforms: Apple, Android, Windows
 #  Alert title for scripts requesting system access
 msgid "Script System Access"
 msgstr "スクリプトのシステムアクセス"
@@ -2564,6 +2591,8 @@ msgid "Script System Access Policy"
 msgstr "スクリプトのシステムアクセスポリシー"
 
 #  Platforms: Apple, Android, Windows
+#  Script settings section
+#  Script settings title
 msgid "Scripts"
 msgstr "スクリプト"
 
@@ -2585,11 +2614,6 @@ msgstr "アドオンを検索"
 #  Menu item to start searching
 msgid "Search…"
 msgstr "検索…"
-
-#  Platforms: Apple, Android, Windows
-#  Security settings title
-msgid "Security"
-msgstr "セキュリティ"
 
 #  Platforms: Apple, Android, Windows
 #  Select an object
@@ -3027,7 +3051,7 @@ msgstr "テッセラ地形（タイル状地形）"
 msgid "Texture Resolution"
 msgstr "テクスチャ解像度"
 
-#  Platforms: Apple, Android, Windows
+#  Platforms: Apple, Windows
 #  Texture rendering quality settings
 msgid "Textures"
 msgstr "テクスチャ"

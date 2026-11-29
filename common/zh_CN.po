@@ -802,6 +802,12 @@ msgstr "DEC: %@° %@′ %@″"
 msgid "DEC: %s° %s′ %s″"
 msgstr "DEC: %s° %s′ %s″"
 
+#  Platforms: Android
+#  Accessibility label for a camera control
+#, c-format
+msgid "Decrease %s"
+msgstr "减小%s"
+
 #  Platforms: Apple, Android
 msgid "Deep Sky Objects"
 msgstr "深空天体"
@@ -1468,6 +1474,12 @@ msgstr ""
 "在相对天体模式，拖拽以绕天体旋转。\n"
 "\n"
 "双指捏合以缩放天体。"
+
+#  Platforms: Android
+#  Accessibility label for a camera control
+#, c-format
+msgid "Increase %s"
+msgstr "增大%s"
 
 #  Platforms: Apple, Windows
 msgid "Infinite Dragging"
@@ -2385,6 +2397,11 @@ msgid "Rendering stopped. Please restart Celestia."
 msgstr "渲染已停止。请重启 Celestia。"
 
 #  Platforms: Apple, Android, Windows
+#  Script run mode option
+msgid "Replace Existing Scripts"
+msgstr "替换正在运行的脚本"
+
+#  Platforms: Apple, Android, Windows
 msgid "Report a Bug"
 msgstr "报告 Bug"
 
@@ -2496,6 +2513,11 @@ msgid "Run"
 msgstr "运行"
 
 #  Platforms: Apple, Android, Windows
+#  Script run mode option
+msgid "Run Concurrently"
+msgstr "同时运行"
+
+#  Platforms: Apple, Android, Windows
 msgid "Run Demo"
 msgstr "运行演示"
 
@@ -2548,6 +2570,11 @@ msgid "Script Control"
 msgstr "脚本控制"
 
 #  Platforms: Apple, Android, Windows
+#  Setting for replacing scripts or running them concurrently
+msgid "Script Run Mode"
+msgstr "脚本运行模式"
+
+#  Platforms: Apple, Android, Windows
 #  Alert title for scripts requesting system access
 msgid "Script System Access"
 msgstr "脚本系统访问"
@@ -2558,6 +2585,8 @@ msgid "Script System Access Policy"
 msgstr "脚本系统访问策略"
 
 #  Platforms: Apple, Android, Windows
+#  Script settings section
+#  Script settings title
 msgid "Scripts"
 msgstr "脚本"
 
@@ -2579,11 +2608,6 @@ msgstr "搜索插件"
 #  Menu item to start searching
 msgid "Search…"
 msgstr "查找…"
-
-#  Platforms: Apple, Android, Windows
-#  Security settings title
-msgid "Security"
-msgstr "安全"
 
 #  Platforms: Apple, Android, Windows
 #  Select an object
@@ -3021,7 +3045,7 @@ msgstr "镶嵌地块"
 msgid "Texture Resolution"
 msgstr "纹理分辨率"
 
-#  Platforms: Apple, Android, Windows
+#  Platforms: Apple, Windows
 #  Texture rendering quality settings
 msgid "Textures"
 msgstr "纹理"
