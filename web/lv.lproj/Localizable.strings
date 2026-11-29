@@ -4,6 +4,8 @@
 "COMMON_DOWNLOAD" = "Lejupielādēt";
 "ADDON_AUTHOR_TEMPLATE" = "Autors(-i): %@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Izlaišanas datums: %@";
+"ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Sākotnējās izlaišanas datums: %@";
+"ADDON_ORIGINAL_SOURCE" = "Sākotnējais avots";
 "ADDON_LAST_UPDATED_TEMPLATE" = "Pēdējoreiz atjaunināts: %@";
 "ADDON_INSTALL_HINT" = "Piezīme: lai izmantotu jebkuru jauni instalētu papildinājumu, jārestartē Celestia.";
 "ADDON_OPEN_IN_CELESTIA_OR_DOWNNLOAD_TEMPLATE" = "%@ vai %@";
@@ -107,3 +109,4 @@
 "UNKNOWN_FEATURED_ITEM_TITLE" = "Nezināms";
 "CELESTIA_FEATURED_LABEL" = "Ieteiktais";
 "PUSH_NOTIFICATION_WEEKLY_ADDON_TITLE_TEMPLATE" = "Nedēļas papildinājums: %@";
+"TITLE_WITH_SUBTITLE_TEMPLATE" = "%1$@ - %2$@";

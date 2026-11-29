@@ -797,6 +797,12 @@ msgstr ""
 msgid "DEC: %s° %s′ %s″"
 msgstr ""
 
+#  Platforms: Android
+#  Accessibility label for a camera control
+#, c-format
+msgid "Decrease %s"
+msgstr ""
+
 #  Platforms: Apple, Android
 msgid "Deep Sky Objects"
 msgstr "Аб'екты глыбокага космасу"
@@ -1456,6 +1462,12 @@ msgid ""
 "In object mode, drag to rotate around an object.\n"
 "\n"
 "Pinch to zoom in/out on an object."
+msgstr ""
+
+#  Platforms: Android
+#  Accessibility label for a camera control
+#, c-format
+msgid "Increase %s"
 msgstr ""
 
 #  Platforms: Apple, Windows
@@ -2373,6 +2385,11 @@ msgid "Rendering stopped. Please restart Celestia."
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
+#  Script run mode option
+msgid "Replace Existing Scripts"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
 msgid "Report a Bug"
 msgstr ""
 
@@ -2484,6 +2501,11 @@ msgid "Run"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
+#  Script run mode option
+msgid "Run Concurrently"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
 msgid "Run Demo"
 msgstr "Выканаць дэманстрацыю"
 
@@ -2536,6 +2558,11 @@ msgid "Script Control"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
+#  Setting for replacing scripts or running them concurrently
+msgid "Script Run Mode"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
 #  Alert title for scripts requesting system access
 msgid "Script System Access"
 msgstr ""
@@ -2546,6 +2573,8 @@ msgid "Script System Access Policy"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
+#  Script settings section
+#  Script settings title
 msgid "Scripts"
 msgstr "Сцэнары"
 
@@ -2566,11 +2595,6 @@ msgstr ""
 #  Platforms: Apple, Windows
 #  Menu item to start searching
 msgid "Search…"
-msgstr ""
-
-#  Platforms: Apple, Android, Windows
-#  Security settings title
-msgid "Security"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
@@ -3009,7 +3033,7 @@ msgstr ""
 msgid "Texture Resolution"
 msgstr "Разрозьненьне тэкстур"
 
-#  Platforms: Apple, Android, Windows
+#  Platforms: Apple, Windows
 #  Texture rendering quality settings
 msgid "Textures"
 msgstr ""

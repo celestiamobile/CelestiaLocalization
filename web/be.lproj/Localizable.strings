@@ -4,6 +4,8 @@
 "COMMON_DOWNLOAD" = "Спампаваць";
 "ADDON_AUTHOR_TEMPLATE" = "Аўтар(ы): %@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Дата выпуску: %@";
+"ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Дата першапачатковага выпуску: %@";
+"ADDON_ORIGINAL_SOURCE" = "Першакрыніца";
 "ADDON_LAST_UPDATED_TEMPLATE" = "Апошняе абнаўленне: %@";
 "ADDON_INSTALL_HINT" = "Заўвага: для выкарыстання любога нанава ўсталяванага дадатку трэба перазапусціць Celestia.";
 "ADDON_OPEN_IN_CELESTIA_OR_DOWNNLOAD_TEMPLATE" = "%@ або %@";
@@ -107,3 +109,4 @@
 "UNKNOWN_FEATURED_ITEM_TITLE" = "Невядома";
 "CELESTIA_FEATURED_LABEL" = "Рэкамендаванае";
 "PUSH_NOTIFICATION_WEEKLY_ADDON_TITLE_TEMPLATE" = "Дадатак тыдня: %@";
+"TITLE_WITH_SUBTITLE_TEMPLATE" = "%1$@ - %2$@";

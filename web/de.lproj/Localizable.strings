@@ -4,6 +4,8 @@
 "COMMON_DOWNLOAD" = "Herunterladen";
 "ADDON_AUTHOR_TEMPLATE" = "Author(en): %@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Veröffentlichungsdatum: %@";
+"ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Ursprüngliches Veröffentlichungsdatum: %@";
+"ADDON_ORIGINAL_SOURCE" = "Originalquelle";
 "ADDON_LAST_UPDATED_TEMPLATE" = "Last updated: %@";
 "ADDON_INSTALL_HINT" = "Notiz: Ein Neustart von Celestia ist nötig, um neu installiere Add-ons zu benutzen.";
 "ADDON_OPEN_IN_CELESTIA_OR_DOWNNLOAD_TEMPLATE" = "%@ oder %@";
@@ -104,3 +106,4 @@
 "UNKNOWN_FEATURED_ITEM_TITLE" = "Unbekannt";
 "CELESTIA_FEATURED_LABEL" = "Empfohlen";
 "PUSH_NOTIFICATION_WEEKLY_ADDON_TITLE_TEMPLATE" = "Wöchentliches Add-on: %@";
+"TITLE_WITH_SUBTITLE_TEMPLATE" = "%1$@ - %2$@";
