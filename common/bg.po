@@ -318,7 +318,7 @@ msgstr "Назад"
 
 #  Platforms: Apple, Android, Windows
 msgid "Barred Spiral Galaxies"
-msgstr "Спирални галактики с прът"
+msgstr "Спирални галактики с пресечка"
 
 #  Platforms: Windows
 msgid "Behind {}"
@@ -446,7 +446,7 @@ msgstr "Връзката не може да бъде споделена"
 #  Platforms: Apple, Windows
 #  Take a screenshot in Celestia
 msgid "Capture Image"
-msgstr "Направи екранна снимка"
+msgstr "Прихвани изображението"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
@@ -1095,7 +1095,7 @@ msgstr "Фаренхайт"
 
 #  Platforms: Windows
 msgid "Failed in capturing screenshot."
-msgstr "Неуспешно заснемане на екранна снимка."
+msgstr "Неуспешно прихващане на изображението."
 
 #  Platforms: Apple
 msgid "Failed to connect to the external screen."
@@ -1113,7 +1113,7 @@ msgstr "Неуспешно зареждане на страницата."
 #  Platforms: Apple, Android, Windows
 #  Control the faintest star that Celestia should display
 msgid "Faintest Stars"
-msgstr "Най-слаби звезди"
+msgstr "Най-бледи звезди"
 
 #  Platforms: Android
 #  The text FAQ found in other text where FAQ indicates the link
@@ -1682,7 +1682,7 @@ msgstr "LT / L2"
 #  Platforms: Apple, Android, Windows
 #  Note for Script System Access Policy
 msgid "Lua scripts' access to the file system"
-msgstr "Достъп на Lua скриптовете до файловата система"
+msgstr "Достъп на „Lua“ скриптовете до файловата система"
 
 #  Platforms: Apple, Android, Windows
 #  Lunar eclipses.
@@ -2189,7 +2189,7 @@ msgstr "Преглед на изображението от връзката"
 #  Platforms: Apple
 #  Privacy Policy and Service Agreement
 msgid "Privacy Policy and Service Agreement"
-msgstr "Политика за поверителност и споразумение за ползване"
+msgstr "Декларация за поверителност и Споразумение за ползване"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
