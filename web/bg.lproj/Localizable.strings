@@ -4,6 +4,8 @@
 "COMMON_DOWNLOAD" = "Изтегляне";
 "ADDON_AUTHOR_TEMPLATE" = "Автор(и): %@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Дата на излизане: %@";
+"ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Дата на първоначално излизане: %@";
+"ADDON_ORIGINAL_SOURCE" = "Първоизточник";
 "ADDON_LAST_UPDATED_TEMPLATE" = "Последно обновяване: %@";
 "ADDON_INSTALL_HINT" = "Забележка: Рестартирайте Celestia за да активирате новите инсталирани добавки.";
 "ADDON_OPEN_IN_CELESTIA_OR_DOWNNLOAD_TEMPLATE" = "%@ или %@";
@@ -19,9 +21,7 @@
 "ADDON_CATEGORY_DESCRIPTION" = "Добавки";
 "ADDON_MADE_BY_AUTHOR_TITLE_TEMPLATE" = "От: %@";
 "ADDON_FOR_OBJECT_TITLE_TEMPLATE" = "Добавки за %@";
-
 "EMPTY_ADDON_LIST_TITLE" = "Няма намерени добавки";
-
 "COMMON_ERROR_TITLE" = "Грешка";
 
 "ERROR_NOT_FOUND" = "Съдържанието не е намерено.";
@@ -106,3 +106,4 @@
 "UNKNOWN_FEATURED_ITEM_TITLE" = "Неизвестно";
 "CELESTIA_FEATURED_LABEL" = "Препоръчани";
 "PUSH_NOTIFICATION_WEEKLY_ADDON_TITLE_TEMPLATE" = "Добавка на седмицата: %@";
+"TITLE_WITH_SUBTITLE_TEMPLATE" = "%1$@ - %2$@";
