@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: celestia 1.7.0\n"
 "Report-Msgid-Bugs-To: team@celestia.space\n"
 "POT-Creation-Date: 2020-04-15 20:22+0800\n"
-"PO-Revision-Date: 2024-02-26 18:38+0200\n"
+"PO-Revision-Date: 2026-11-29 15:18+0200\n"
 "Last-Translator: Georgi Georgiev (RacerBG) <g.georgiev.shumen@gmail.com>\n"
 "Language-Team: Bulgarian <g.georgiev.shumen@gmail.com>\n"
 "Language: bg\n"
@@ -17,13 +17,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #  Platforms: Apple
 #  Subscription plan name when the plan is the current plan user owns
 #, c-format
 msgid "%@ (Current)"
-msgstr ""
+msgstr "%@ (Текущ)"
 
 #  Platforms: Apple
 #, c-format
@@ -68,7 +68,7 @@ msgstr "%@ ми"
 #  Subscription plan name when the plan is the current plan user owns
 #, c-format
 msgid "%s (Current)"
-msgstr ""
+msgstr "%s (Текущ)"
 
 #  Platforms: Android, Windows
 #, c-format
@@ -112,7 +112,7 @@ msgstr "%s ми"
 #  Platforms: Apple, Android
 #  Speed unit
 msgid "1 AU/s"
-msgstr "1 АЕ"
+msgstr "1 АЕ/с"
 
 #  Platforms: Apple, Android
 #  Speed unit
@@ -152,7 +152,7 @@ msgstr "A / X"
 #  Platforms: Android
 #, c-format
 msgid "A filename needed to be present for %s"
-msgstr ""
+msgstr "Необходимо е да се посочи име на файл за %s"
 
 #  Platforms: Apple, Android, Windows
 #  Shadow resolution setting footnote
@@ -161,6 +161,9 @@ msgid ""
 "values produce sharper shadows at a greater "
 "performance cost."
 msgstr ""
+"Стойността 0 изключва самозасенчването. "
+"По-високите стойности правят сенките по-резки, но "
+"натоварват повече системата."
 
 #  Platforms: Apple, Android, Windows
 #  About Celestia
@@ -175,7 +178,7 @@ msgstr "За „Celestia“"
 #  Platforms: Apple, Android, Windows
 #  Tone mapping mode
 msgid "ACES (fitted)"
-msgstr ""
+msgstr "ACES (адаптиран)"
 
 #  Platforms: Apple, Android
 #  Add a new item (bookmark)
@@ -195,7 +198,7 @@ msgstr "Добави бутон"
 #  Platforms: Apple, Android
 #  Description for addon updates video
 msgid "Add-on Updates"
-msgstr ""
+msgstr "Обновяване на добавките"
 
 #  Platforms: Apple, Android
 #  Hint for requirement for updating add-ons.
@@ -203,11 +206,13 @@ msgid ""
 "Add-on updates are only supported for add-ons "
 "installed on version 1.9.3 or above."
 msgstr ""
+"Обновяването на добавки се поддържа само за "
+"добавки, инсталирани във версия 1.9.3 или по-нова."
 
 #  Platforms: Apple, Android
 #  Add-ons for Celestia app
 msgid "Add-ons"
-msgstr ""
+msgstr "Добавки"
 
 #  Platforms: Apple
 #  Description for Pinch Zoom setting
@@ -215,6 +220,9 @@ msgid ""
 "Adjust view with pinch gestures by changing FOV "
 "or distance"
 msgstr ""
+"Настройте изгледа с жестове за приближаване и "
+"отдалечаване, като променяте зрителното поле или "
+"разстоянието"
 
 #  Platforms: Apple, Android, Windows
 #  Advanced setting items
@@ -224,12 +232,12 @@ msgstr "Разширено"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Albedo Features"
-msgstr ""
+msgstr "Албедни образувания"
 
 #  Platforms: Apple, Android, Windows
 #  Option to align camera to surface when landing
 msgid "Align to Surface on Landing"
-msgstr ""
+msgstr "Подравняване с повърхността при кацане"
 
 #  Platforms: Apple, Android, Windows
 #  Script system access policy option
@@ -244,7 +252,7 @@ msgstr "Алтернативни повърхности"
 #  Platforms: Apple, Android, Windows
 #  In setting
 msgid "Ambient Light"
-msgstr "Фонова светлина"
+msgstr "Околна светлина"
 
 #  Platforms: Apple, Android
 msgid ""
@@ -257,17 +265,17 @@ msgstr ""
 #  Platforms: Apple
 #  App icon customization entry in Settings
 msgid "App Icon"
-msgstr ""
+msgstr "Икона на приложението"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Arcus (Arc-Shaped Features)"
-msgstr ""
+msgstr "Arcus (дъговидни образувания)"
 
 #  Platforms: Android
 #  Alert content for the exit triggered by back button
 msgid "Are you sure you want to exit?"
-msgstr ""
+msgstr "Сигурни ли сте, че искате да излезете?"
 
 #  Platforms: Apple, Android, Windows
 #  Script system access policy option
@@ -281,17 +289,17 @@ msgstr "Астероиди"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Astra (Radial Features)"
-msgstr ""
+msgstr "Astra (радиални образувания)"
 
 #  Platforms: Apple, Android, Windows
 #  Atmosphere rendering quality settings
 msgid "Atmosphere"
-msgstr ""
+msgstr "Атмосфера"
 
 #  Platforms: Apple, Android, Windows
 #  Atmosphere rendering quality setting
 msgid "Atmosphere Segment Count"
-msgstr ""
+msgstr "Брой на атмосферните сегменти"
 
 #  Platforms: Apple, Android, Windows
 msgid "Atmospheres"
@@ -331,21 +339,21 @@ msgstr "Назад"
 
 #  Platforms: Apple, Android, Windows
 msgid "Barred Spiral Galaxies"
-msgstr ""
+msgstr "Спирални галактики с пресечка"
 
 #  Platforms: Windows
 msgid "Behind {}"
-msgstr ""
+msgstr "Зад {}"
 
 #  Platforms: Apple
 #, c-format
 msgid "Behind %@"
-msgstr ""
+msgstr "Зад %@"
 
 #  Platforms: Android
 #, c-format
 msgid "Behind %s"
-msgstr ""
+msgstr "Зад %s"
 
 #  Platforms: Apple, Android, Windows
 #  Star colors option
@@ -365,12 +373,12 @@ msgstr "Чернотелен D65"
 #  Platforms: Apple, Android, Windows
 #  Star colors option
 msgid "Blackbody Illuminant E"
-msgstr ""
+msgstr "Чернотелен излъчвател E"
 
 #  Platforms: Apple, Android, Windows
 #  PSF star setting
 msgid "Bloom Compactness"
-msgstr ""
+msgstr "Плътност на сиянието"
 
 #  Platforms: Apple, Android
 #  Bold font style
@@ -400,6 +408,9 @@ msgid ""
 "Brightness multiplier applied to every star, "
 "extending the visible magnitude limit."
 msgstr ""
+"Множител на яркостта, прилаган към всяка звезда, "
+"който увеличава пределната видима звездна "
+"величина."
 
 #  Platforms: Apple, Android, Windows
 #  Default email title for bug report
@@ -419,10 +430,15 @@ msgid ""
 "alive. You'll also receive timely feedback on "
 "feature requests and bug reports!"
 msgstr ""
+"С абонамент за „Celestia“ ПЛЮС подкрепяте пряко "
+"разработчиците и помагате на проекта да продължи "
+"да съществува. Освен това ще получавате "
+"своевременни отговори на предложенията за нови "
+"функции и докладите за грешки!"
 
 #  Platforms: Apple, Android
 msgid "c (lightspeed)"
-msgstr "c (светлинна скорост)"
+msgstr "c (скорост на светлината)"
 
 #  Platforms: Apple, Android
 #  Calculating for eclipses
@@ -432,7 +448,7 @@ msgstr "Изчисляване…"
 #  Platforms: Apple, Android, Windows
 #  Settings for camera control
 msgid "Camera"
-msgstr ""
+msgstr "Камера"
 
 #  Platforms: Apple, Android
 #  Observer control
@@ -470,17 +486,17 @@ msgstr "Прихвани изображението"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Catenae (Crater Chains)"
-msgstr ""
+msgstr "Catenae (вериги от кратери)"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Cavi (Hollows)"
-msgstr ""
+msgstr "Cavi (кухини)"
 
 #  Platforms: Android
 #, c-format
 msgid "Celestia does not know how to open %s"
-msgstr ""
+msgstr "„Celestia“ не може да отвори %s"
 
 #  Platforms: Windows
 msgid "Celestia Help"
@@ -506,6 +522,14 @@ msgid ""
 "operation cannot be undone, so please ensure you "
 "make a backup before you proceed."
 msgstr ""
+"„Celestia“ ще се затвори и ще извърши миграцията "
+"при следващото стартиране. Съдържанието на "
+"целевата папка ще бъде заменено със съдържанието "
+"на текущата папка. След копирането текущата папка "
+"ще бъде изчистена. Всички бъдещи добавки ще се "
+"изтеглят в целевата папка. Операцията не може да "
+"бъде отменена, затова непременно направете "
+"резервно копие, преди да продължите."
 
 #  Platforms: Apple, Android, Windows
 #  Temperature scale
@@ -534,16 +558,22 @@ msgid ""
 "Changes to data location settings take effect "
 "after a restart."
 msgstr ""
+"Промените в настройките за местоположението на "
+"данните ще влязат в сила след рестартиране."
 
 #  Platforms: Windows
 #  Frame rate setting restart notice
 msgid "Changes to frame rate take effect after a restart."
 msgstr ""
+"Промените в честотата на кадрите ще влязат в сила "
+"след рестартиране."
 
 #  Platforms: Windows
 #  Language setting restart notice
 msgid "Changes to language take effect after a restart."
 msgstr ""
+"Промените в езика ще влязат в сила след "
+"рестартиране."
 
 #  Platforms: Windows
 #  Selection sensitivity setting restart notice
@@ -551,6 +581,8 @@ msgid ""
 "Changes to sensitivity take effect after a "
 "restart."
 msgstr ""
+"Промените в чувствителността ще влязат в сила "
+"след рестартиране."
 
 #  Platforms: Apple, Android, Windows
 #  Output rendering settings footnote
@@ -558,11 +590,13 @@ msgid ""
 "Changes to sRGB rendering take effect after a "
 "restart."
 msgstr ""
+"Промените във визуализирането със sRGB ще влязат "
+"в сила след рестартиране."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Chaos (Chaotic Terrain)"
-msgstr ""
+msgstr "Chaos (хаотичен терен)"
 
 #  Platforms: Apple, Android, Windows
 msgid "Chase"
@@ -571,13 +605,15 @@ msgstr "Преследвай"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Chasmata (Canyons)"
-msgstr ""
+msgstr "Chasmata (каньони)"
 
 #  Platforms: Apple, Android
 msgid ""
 "Choose one of the plans below to get access to "
 "all the features."
 msgstr ""
+"Изберете един от плановете по-долу, за да "
+"получите достъп до всички функции."
 
 #  Platforms: Apple, Android, Windows
 #  Marker
@@ -591,7 +627,7 @@ msgstr "Градове"
 #  Platforms: Apple
 #  Display name for classic icon
 msgid "Classic"
-msgstr ""
+msgstr "Класическа"
 
 #  Platforms: Apple, Android, Windows
 #  Star colors option
@@ -605,7 +641,7 @@ msgstr "Затвори"
 #  Platforms: Apple, Android, Windows
 #  Cloud rendering quality setting
 msgid "Cloud Segment Count"
-msgstr ""
+msgstr "Брой на облачните сегменти"
 
 #  Platforms: Apple, Android, Windows
 msgid "Cloud Shadows"
@@ -618,12 +654,12 @@ msgstr "Облаци"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Colla (Necks)"
-msgstr ""
+msgstr "Colla (шийки)"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Colles (Small Hills)"
-msgstr ""
+msgstr "Colles (малки хълмове)"
 
 #  Platforms: Apple, Android, Windows
 msgid "Comet Tails"
@@ -658,6 +694,9 @@ msgid ""
 "Congratulations, you are a Celestia PLUS user. "
 "Restart Celestia for your purchase to take effect."
 msgstr ""
+"Поздравления, вече сте потребител на „Celestia“ "
+"ПЛЮС. Рестартирайте „Celestia“, за да влезе "
+"покупката ви в сила."
 
 #  Platforms: Apple, Android, Windows
 msgid "Constellations"
@@ -672,6 +711,8 @@ msgstr "Контекстно меню"
 #  Description for how a context menu is triggered
 msgid "Context menu by long press or context click"
 msgstr ""
+"Отваряне на контекстното меню с продължително "
+"натискане или с десния бутон на мишката"
 
 #  Platforms: Apple, Android
 #  Used in Flight Mode
@@ -701,12 +742,12 @@ msgstr "Копиране на данните…"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Coronae (Oval Features)"
-msgstr ""
+msgstr "Coronae (овални образувания)"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Cosmodromes"
-msgstr ""
+msgstr "Космодруми"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
@@ -738,36 +779,36 @@ msgstr "Персонализирано"
 #  Platforms: Apple
 #  Description for custom app icon video
 msgid "Custom App Icon"
-msgstr ""
+msgstr "Персонализирана икона на приложението"
 
 #  Platforms: Apple, Android
 #  Description for custom font video
 msgid "Custom Fonts"
-msgstr ""
+msgstr "Персонализирани шрифтове"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
 msgid "D-pad Down"
-msgstr ""
+msgstr "Кръстовиден бутон надолу"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
 msgid "D-pad Left"
-msgstr ""
+msgstr "Кръстовиден бутон наляво"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
 msgid "D-pad Right"
-msgstr ""
+msgstr "Кръстовиден бутон надясно"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
 msgid "D-pad Up"
-msgstr ""
+msgstr "Кръстовиден бутон нагоре"
 
 #  Platforms: Apple, Android, Windows
 msgid "Dark Nebulae"
-msgstr ""
+msgstr "Тъмни мъглявини"
 
 #  Platforms: Apple, Android, Windows
 #  Directory to load data from
@@ -804,7 +845,7 @@ msgstr "δ: %s° %s′ %s″"
 #  Accessibility label for a camera control
 #, c-format
 msgid "Decrease %s"
-msgstr ""
+msgstr "Намали %s"
 
 #  Platforms: Apple, Android
 msgid "Deep Sky Objects"
@@ -848,6 +889,8 @@ msgstr "Дестинации"
 #  Settings to support virtual display in external display
 msgid "Detect Virtual Display (Casting)"
 msgstr ""
+"Откриване на виртуален дисплей (предаване на "
+"екрана)"
 
 #  Platforms: Apple, Android, Windows
 #  Marker
@@ -857,7 +900,7 @@ msgstr "Диамант"
 #  Platforms: Apple, Android, Windows
 #  PSF star setting
 msgid "Dim Clip Factor"
-msgstr ""
+msgstr "Коефициент на ограничаване на слабите звезди"
 
 #  Platforms: Apple, Android, Windows
 #  Marker
@@ -899,7 +942,7 @@ msgstr "Готово"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Dorsa (Ridges)"
-msgstr ""
+msgstr "Dorsa (хребети)"
 
 #  Platforms: Apple, Android, Windows
 #  Marker
@@ -914,13 +957,15 @@ msgstr "Понижи"
 #  Platforms: Android
 #  Accessibility description for the drag handle for reorder
 msgid "Drag Handle"
-msgstr ""
+msgstr "Дръжка за преместване"
 
 #  Platforms: Apple, Android, Windows
 msgid ""
 "Dragging behavior based on change of pick rays "
 "instead of screen coordinates"
 msgstr ""
+"Плъзгане, базирано на промяната на лъчите за "
+"избор вместо на координатите на екрана"
 
 #  Platforms: Apple, Android, Windows
 #  Tab for deep sky objects in Star Browser
@@ -937,24 +982,24 @@ msgstr "Търсач на затъмнения"
 
 #  Platforms: Apple, Android, Windows
 msgid "Eclipse Shadows"
-msgstr "Сенки от затъмнеия"
+msgstr "Сенки от затъмнения"
 
 #  Platforms: Windows
 #  Eclipse finder result
 msgid "Eclipsed body: {}"
-msgstr ""
+msgstr "Затъмнено тяло: {}"
 
 #  Platforms: Apple
 #  Eclipse finder result
 #, c-format
 msgid "Eclipsed body: %@"
-msgstr ""
+msgstr "Затъмнено тяло: %@"
 
 #  Platforms: Android
 #  Eclipse finder result
 #, c-format
 msgid "Eclipsed body: %s"
-msgstr ""
+msgstr "Затъмнено тяло: %s"
 
 #  Platforms: Apple, Android, Windows
 #  Grids
@@ -973,32 +1018,32 @@ msgstr "Редактирай"
 
 #  Platforms: Apple, Android, Windows
 msgid "Elliptical Galaxies"
-msgstr ""
+msgstr "Елиптични галактики"
 
 #  Platforms: Apple, Android, Windows
 msgid "Emission Nebulae"
-msgstr ""
+msgstr "Емисионни мъглявини"
 
 #  Platforms: Apple, Android
 #  Enable gyroscope control for camera rotation
 msgid "Enable Gyroscope Control"
-msgstr ""
+msgstr "Активирай управлението с жироскоп"
 
 #  Platforms: Apple, Android, Windows
 #  Setting item to control whether left thumbstick should be enabled
 msgid "Enable Left Thumbstick"
-msgstr ""
+msgstr "Активирай левия аналогов стик"
 
 #  Platforms: Apple, Android, Windows
 #  Setting item to control whether right thumbstick should be enabled
 msgid "Enable Right Thumbstick"
-msgstr ""
+msgstr "Активирай десния аналогов стик"
 
 #  Platforms: Windows
 #  Template for displaying when end time cannot be correctly formatted by the system
 #, c-format
 msgid "End Julian day: %s"
-msgstr "Краен Юлиански ден: %s"
+msgstr "Краен юлиански ден: %s"
 
 #  Platforms: Apple, Android
 #  In eclipse finder, range of time to find eclipse in
@@ -1028,7 +1073,7 @@ msgstr "Лицензионно споразумение с крайния пот
 
 #  Platforms: Apple, Android, Windows
 msgid "Enhance Celestia with online add-ons"
-msgstr "Подобрете „Celestia“ с добавки от Интернет"
+msgstr "Подобрете „Celestia“ с добавки от интернет"
 
 #  Platforms: Apple, Android, Windows
 #  Grids
@@ -1048,44 +1093,48 @@ msgstr "Екваториален радиус: %s"
 #  Platforms: Apple, Android
 #  Encountered error while checking updates.
 msgid "Error checking updates"
-msgstr ""
+msgstr "Грешка при проверката за обновявания"
 
 #  Platforms: Apple, Android, Windows
 msgid "Error creating directory for add-on"
-msgstr ""
+msgstr "Грешка при създаването на директория за добавката"
 
 #  Platforms: Apple, Android, Windows
 msgid "Error downloading add-on"
-msgstr ""
+msgstr "Грешка при изтеглянето на добавката"
 
 #  Platforms: Apple, Android, Windows
 msgid "Error Loading Data"
-msgstr ""
+msgstr "Грешка при зареждането на данните"
 
 #  Platforms: Apple, Android, Windows
 msgid ""
 "Error loading data, fallback to original "
 "configuration."
 msgstr ""
-"Грешка при зареждане на данните, връщане към "
-"началната конфигурация."
+"Възникна грешка при зареждането на данните. "
+"Възстановява се първоначалната конфигурация."
 
 #  Platforms: Apple, Android, Windows
 msgid "Error opening file for saving add-on"
 msgstr ""
+"Грешка при отварянето на файла за запазване на "
+"добавката"
 
 #  Platforms: Apple, Android, Windows
 msgid "Error unzipping add-on"
-msgstr ""
+msgstr "Грешка при разархивирането на добавката"
 
 #  Platforms: Apple, Android, Windows
 msgid "Error writing data file for add-on"
 msgstr ""
+"Грешка при записването на файла с данни за "
+"добавката"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller action
 msgid "Esc"
-msgstr "Излизане"
+msgstr "Изход"
 
 #  Platforms: Android, Windows
 #  Exit Celestia
@@ -1095,18 +1144,18 @@ msgstr "Изход"
 #  Platforms: Android
 #  Alert title for the exit triggered by back button
 msgid "Exit Celestia"
-msgstr ""
+msgstr "Изход от „Celestia“"
 
 #  Platforms: Apple, Android, Windows
 #  Tone mapping mode
 msgid "Exponential"
-msgstr ""
+msgstr "Експоненциален"
 
 #  Platforms: Apple, Android, Windows
 #  Output rendering setting
 #  PSF star setting
 msgid "Exposure"
-msgstr ""
+msgstr "Експозиция"
 
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
@@ -1114,20 +1163,24 @@ msgid ""
 "Extent of the eye PSF glow around bright stars. "
 "Lower values widen the glow at higher GPU cost."
 msgstr ""
+"Обхват на сиянието около ярките звезди според "
+"функцията на разсейване на точката на човешкото "
+"око (PSF). По-ниските стойности разширяват "
+"сиянието, но натоварват повече графичния процесор."
 
 #  Platforms: Android
 #  Section header text for settings
 msgid "External Display"
-msgstr ""
+msgstr "Външен дисплей"
 
 #  Platforms: Apple, Android
 msgid "External screen connected"
-msgstr ""
+msgstr "Свързан е външен екран"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Faculae (Bright Spots)"
-msgstr ""
+msgstr "Faculae (светли петна)"
 
 #  Platforms: Apple, Android, Windows
 msgid "Fading Orbits"
@@ -1140,7 +1193,7 @@ msgstr "Фаренхайт"
 
 #  Platforms: Windows
 msgid "Failed in capturing screenshot."
-msgstr "Неуспешно прихващане на снимката."
+msgstr "Неуспешно прихващане на изображението."
 
 #  Platforms: Apple
 msgid "Failed to connect to the external screen."
@@ -1153,7 +1206,7 @@ msgstr "Неуспешно изтегляне или инсталиране на
 #  Platforms: Android
 #  WebView failed to load content
 msgid "Failed to load page."
-msgstr ""
+msgstr "Неуспешно зареждане на страницата."
 
 #  Platforms: Apple, Android, Windows
 #  Control the faintest star that Celestia should display
@@ -1163,12 +1216,12 @@ msgstr "Най-бледи звезди"
 #  Platforms: Android
 #  The text FAQ found in other text where FAQ indicates the link
 msgid "FAQ"
-msgstr ""
+msgstr "ЧЗВ"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Farra (Pancake-like Structures)"
-msgstr ""
+msgstr "Farra (палачинковидни структури)"
 
 #  Platforms: Apple, Android
 #  Make time go faster
@@ -1178,22 +1231,22 @@ msgstr "По-бързо"
 #  Platforms: Apple, Android, Windows
 #  Error for fatal error alert title
 msgid "Fatal Error"
-msgstr ""
+msgstr "Фатална грешка"
 
 #  Platforms: Apple, Android
 #  Favorites (currently bookmarks and scripts)
 msgid "Favorites"
-msgstr "Предпочитани"
+msgstr "Любими"
 
 #  Platforms: Apple, Android, Windows
 #  Default email title for feature suggestion
 msgid "Feature suggestion for Celestia"
-msgstr "Предлагане на идея за „Celestia“"
+msgstr "Предложение за нова функция на „Celestia“"
 
 #  Platforms: Apple, Android
 #  Push notification content type — featured add-on
 msgid "Featured Add-on"
-msgstr ""
+msgstr "Препоръчана добавка"
 
 #  Platforms: Apple, Android, Windows
 msgid "Features"
@@ -1222,12 +1275,12 @@ msgstr ""
 
 #  Platforms: Apple, Android
 msgid "Find stars, DSOs, and nearby objects"
-msgstr "Намерете звезди, ОДК и близки обекти"
+msgstr "Намерете звезди, ОДН и близки обекти"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Flexus (Cuspate Features)"
-msgstr ""
+msgstr "Flexus (заострени образувания)"
 
 #  Platforms: Apple, Android, Windows
 msgid "Flight Mode"
@@ -1238,16 +1291,18 @@ msgid ""
 "Flight mode decides how you move around in "
 "Celestia. Learn more…"
 msgstr ""
+"Летателният режим определя как се придвижвате в "
+"„Celestia“. Научете повече…"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Fluctus (Flow Terrain)"
-msgstr ""
+msgstr "Fluctus (потоци)"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Flumina (Channels)"
-msgstr ""
+msgstr "Flumina (канали)"
 
 #  Platforms: Apple, Android, Windows
 msgid "Focus Zooming"
@@ -1264,7 +1319,7 @@ msgstr "Следвай"
 
 #  Platforms: Apple, Windows
 msgid "Follow Selection"
-msgstr "Следвай селекцията"
+msgstr "Следвай избрания обект"
 
 #  Platforms: Apple, Android
 msgid "Font"
@@ -1273,13 +1328,13 @@ msgstr "Шрифт"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Fossae (Long Depressions)"
-msgstr ""
+msgstr "Fossae (дълги падини)"
 
 #  Platforms: Apple
 #  Pinch zoom setting option
 msgctxt "Pinch Zoom"
 msgid "FOV"
-msgstr ""
+msgstr "ЗП"
 
 #  Platforms: Apple, Android, Windows
 #  Frame rate of simulation
@@ -1289,7 +1344,7 @@ msgstr "Честота на кадрите"
 #  Platforms: Apple, Android
 #  Subscription price indicating the subscription is free
 msgid "Free"
-msgstr ""
+msgstr "Безплатен"
 
 #  Platforms: Apple, Android, Windows
 #  Flight mode, coordinate system
@@ -1304,26 +1359,26 @@ msgstr "Замрази"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Freta (Straits)"
-msgstr ""
+msgstr "Freta (проливи)"
 
 #  Platforms: Windows
 msgid "From surface of {}"
-msgstr ""
+msgstr "От повърхността на {}"
 
 #  Platforms: Apple
 #, c-format
 msgid "From surface of %@"
-msgstr ""
+msgstr "От повърхността на %@"
 
 #  Platforms: Android
 #, c-format
 msgid "From surface of %s"
-msgstr ""
+msgstr "От повърхността на %s"
 
 #  Platforms: Apple, Android, Windows
 #  Star style
 msgid "Fuzzy Points"
-msgstr "Неясни точки"
+msgstr "Размити точки"
 
 #  Platforms: Apple, Android, Windows
 #  Grids
@@ -1385,7 +1440,7 @@ msgstr "Отиди до селекцията"
 #  Platforms: Apple, Android
 #  Dismiss the hidden toolbar hint
 msgid "Got it"
-msgstr ""
+msgstr "Разбрах"
 
 #  Platforms: Apple, Android, Windows
 msgid "Grids"
@@ -1398,7 +1453,7 @@ msgstr "Водачи"
 
 #  Platforms: Apple, Android, Windows
 msgid "H II Regions"
-msgstr ""
+msgstr "Области H II"
 
 #  Platforms: Apple, Android, Windows
 #  Indicate that an object has atmosphere
@@ -1421,11 +1476,11 @@ msgstr "Скрий"
 
 #  Platforms: Apple, Windows
 msgid "Hide Cursor During Dragging"
-msgstr ""
+msgstr "Скрий курсора при влачене"
 
 #  Platforms: Apple, Windows
 msgid "Hide the mouse cursor during dragging"
-msgstr ""
+msgstr "Скрий курсора на мишката при влачене"
 
 #  Platforms: Apple, Android, Windows
 #  HiDPI support in display
@@ -1463,11 +1518,11 @@ msgid ""
 "\n"
 "Pinch to zoom in/out field of view."
 msgstr ""
-"В режим наблюдение, влачете за преместване на "
+"В режим на камерата плъзгайте, за да променяте "
 "зрителното поле.\n"
 "\n"
-"Влачете с два пръста за увеличаване или "
-"намаляване на зрителното поле."
+"Съберете или раздалечете два пръста, за да "
+"приближите или отдалечите зрителното поле."
 
 #  Platforms: Apple, Android
 msgid ""
@@ -1475,20 +1530,21 @@ msgid ""
 "\n"
 "Pinch to zoom in/out on an object."
 msgstr ""
-"В режим обекти, влачете за завъртане около обекта.\n"
+"В обектен режим плъзгайте, за да се завъртате "
+"около обекта.\n"
 "\n"
-"Влачете с два пръста за увеличаване или "
-"намаляване на обекта."
+"Съберете или раздалечете два пръста, за да "
+"приближите или отдалечите обекта."
 
 #  Platforms: Android
 #  Accessibility label for a camera control
 #, c-format
 msgid "Increase %s"
-msgstr ""
+msgstr "Увеличи %s"
 
 #  Platforms: Apple, Windows
 msgid "Infinite Dragging"
-msgstr ""
+msgstr "Безкрайно влачене"
 
 #  Platforms: Apple, Android, Windows
 #  HUD display
@@ -1508,12 +1564,12 @@ msgstr "Инсталирани"
 #  Platforms: Apple, Android, Windows
 #  Open a page for managing installed add-ons
 msgid "Installed Add-ons"
-msgstr "Управлявай инсталираните добавки"
+msgstr "Инсталирани добавки"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Insulae (Islands)"
-msgstr ""
+msgstr "Insulae (острови)"
 
 #  Platforms: Apple, Android, Windows
 #  Settings for interaction
@@ -1523,7 +1579,7 @@ msgstr "Взаимодействие"
 #  Platforms: Apple, Android, Windows
 #  The input of julian day is not valid
 msgid "Invalid Julian day string."
-msgstr "Невалиден низ на Юлианския ден."
+msgstr "Невалиден формат за юлианския ден."
 
 #  Platforms: Apple, Android, Windows
 #  Invert game controller thumbstick axis horizontally
@@ -1537,11 +1593,11 @@ msgstr "Обърни вертикално"
 
 #  Platforms: Apple, Android, Windows
 msgid "Irregular Galaxies"
-msgstr ""
+msgstr "Неправилни галактики"
 
 #  Platforms: Apple, Android, Windows
 msgid "ISO 8601"
-msgstr ""
+msgstr "ISO 8601"
 
 #  Platforms: Apple, Android, Windows
 #  Select time via entering Julian day
@@ -1578,22 +1634,22 @@ msgstr "Надписи"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Labes (Landslides)"
-msgstr ""
+msgstr "Labes (свлачища)"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Labyrinthi (Valley Complexes)"
-msgstr ""
+msgstr "Labyrinthi (долинни комплекси)"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Lacunae (Irregular Depressions)"
-msgstr ""
+msgstr "Lacunae (неправилни падини)"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Lacus (Lakes)"
-msgstr ""
+msgstr "Lacus (езера)"
 
 #  Platforms: Apple, Android, Windows
 #  Go to surface of an object
@@ -1603,7 +1659,7 @@ msgstr "Приземи се"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Landing Sites"
-msgstr "Места на приземяване"
+msgstr "Места за кацане"
 
 #  Platforms: Android, Windows
 #  Display language setting
@@ -1613,12 +1669,12 @@ msgstr "Език"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Large Ringed Features"
-msgstr ""
+msgstr "Големи пръстеновидни образувания"
 
 #  Platforms: Apple, Android
 #  Push notification content type — latest news
 msgid "Latest News"
-msgstr ""
+msgstr "Последни новини"
 
 #  Platforms: Apple, Android, Windows
 #  Coordinates
@@ -1652,22 +1708,22 @@ msgstr "Продължителност на деня: %s"
 
 #  Platforms: Apple, Android, Windows
 msgid "Lenticular Galaxies"
-msgstr ""
+msgstr "Лещовидни галактики"
 
 #  Platforms: Apple, Android
 #  Lifetime purchase
 msgid "Lifetime"
-msgstr ""
+msgstr "Доживотен"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Lineae (Elongate Markings)"
-msgstr ""
+msgstr "Lineae (продълговати белези)"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Lingulae (Tongue-Shaped Features)"
-msgstr ""
+msgstr "Lingulae (езиковидни образувания)"
 
 #  Platforms: Apple, Android, Windows
 #  Celestia loading failed
@@ -1689,7 +1745,7 @@ msgstr "Зареждане: %s"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Lobi (Lobate Features)"
-msgstr ""
+msgstr "Lobi (дялести образувания)"
 
 #  Platforms: Apple, Android, Windows
 msgid "Local Time"
@@ -1711,12 +1767,14 @@ msgstr "Заключи фазата"
 #  Platforms: Apple, Android
 msgid "Long press on stepper to change orientation."
 msgstr ""
-"Натиснете продължително бутона за промяна на "
-"ориентацията."
+"Натиснете продължително бутона със стрелки, за да "
+"промените ориентацията."
 
 #  Platforms: Apple, Android
 msgid "Long press on stepper to zoom in/out."
 msgstr ""
+"Натиснете продължително бутона за приближаване "
+"или отдалечаване."
 
 #  Platforms: Apple, Android, Windows
 #  Coordinates
@@ -1736,7 +1794,7 @@ msgstr "LT / L2"
 #  Platforms: Apple, Android, Windows
 #  Note for Script System Access Policy
 msgid "Lua scripts' access to the file system"
-msgstr "Достъп на скриптове на „Lua“ до файловата система"
+msgstr "Достъп на „Lua“ скриптовете до файловата система"
 
 #  Platforms: Apple, Android, Windows
 #  Lunar eclipses.
@@ -1746,7 +1804,7 @@ msgstr "Лунни"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Maculae (Dark Spots)"
-msgstr ""
+msgstr "Maculae (тъмни петна)"
 
 #  Platforms: Windows
 #  window title for add-on list
@@ -1774,7 +1832,7 @@ msgstr "Маркери"
 #  Platforms: Apple, Android, Windows
 #  PSF star setting
 msgid "Max Irradiance"
-msgstr ""
+msgstr "Максимална облъченост"
 
 #  Platforms: Apple
 #, c-format
@@ -1799,7 +1857,7 @@ msgstr "Средна"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Mensae (Flat-Topped Hills)"
-msgstr ""
+msgstr "Mensae (плосковърхи хълмове)"
 
 #  Platforms: Apple, Android
 #  Menu button
@@ -1814,22 +1872,22 @@ msgstr "Метрични"
 #  Platforms: Android
 #  Action to migrate data where the add-on is downloaded
 msgid "Migrate Add-on Data"
-msgstr ""
+msgstr "Премести данните на добавката"
 
 #  Platforms: Android
 #  Option to migrate add-on data to a directory. %s is the target directory
 #, c-format
 msgid "Migrate to %s"
-msgstr ""
+msgstr "Премести в %s"
 
 #  Platforms: Apple, Android, Windows
 #  Minimum feature size that we should display a label for
 msgid "Minimum Labeled Feature Size"
-msgstr "Минимален размер на характеристиките с надписи"
+msgstr "Минимален размер на обозначаваните образувания"
 
 #  Platforms: Apple, Android, Windows
 msgid "Minor Moons"
-msgstr "Астероидни спътници"
+msgstr "Малки спътници"
 
 #  Platforms: Windows
 msgid "Miscellaneous"
@@ -1852,7 +1910,7 @@ msgstr "Луни"
 #  Platforms: Apple, Android
 #  Button to show more actions to in the bottom toolbar
 msgid "More actions"
-msgstr ""
+msgstr "Още действия"
 
 #  Platforms: Apple, Windows
 msgid ""
@@ -1860,11 +1918,15 @@ msgid ""
 "dragging starts. Only effective when the cursor "
 "is hidden during dragging"
 msgstr ""
+"При започване на плъзгането курсорът на мишката "
+"се премества непосредствено до съответната "
+"позиция. Това действа само когато курсорът е "
+"скрит по време на плъзгане"
 
 #  Platforms: Apple, Android
 #  Guide to control Celestia with a mouse/keyboard
 msgid "Mouse/Keyboard Controls"
-msgstr "Контрол с мишка и клавиатура"
+msgstr "Контроли с мишка и клавиатура"
 
 #  Platforms: Apple, Windows
 #  Navigation menu
@@ -1873,17 +1935,17 @@ msgstr "Навигация"
 
 #  Platforms: Windows
 msgid "Near {}"
-msgstr ""
+msgstr "Близо до {}"
 
 #  Platforms: Apple
 #, c-format
 msgid "Near %@"
-msgstr ""
+msgstr "Близо до %@"
 
 #  Platforms: Android
 #, c-format
 msgid "Near %s"
-msgstr ""
+msgstr "Близо до %s"
 
 #  Platforms: Apple, Android, Windows
 msgid "Nearest Stars"
@@ -1906,7 +1968,7 @@ msgstr "Ново име"
 #  Platforms: Apple, Android
 #  Archive for updates and featured content
 msgid "News Archive"
-msgstr "Новини"
+msgstr "Архив на новините"
 
 #  Platforms: Apple, Android, Windows
 msgid "Night Lights"
@@ -1917,17 +1979,17 @@ msgid ""
 "No eclipse is found for the given object in the "
 "time range"
 msgstr ""
-"Няма намерено затъмнение за този обект в този "
-"времеви диапазон"
+"Няма намерено затъмнение за зададения обект в "
+"посочения период"
 
 #  Platforms: Apple, Android, Windows
 #  No overview for an object
 msgid "No overview available."
-msgstr "Общият преглед не е наличен."
+msgstr "Няма наличен общ преглед."
 
 #  Platforms: Apple, Android
 msgid "No result found"
-msgstr "Няма намерен резултат"
+msgstr "Няма намерени резултати"
 
 #  Platforms: Windows
 msgid "No saved bookmarks"
@@ -1936,7 +1998,7 @@ msgstr "Няма запазени отметки"
 #  Platforms: Apple, Android
 #  Hint that there is no update for installed add-ons.
 msgid "No Update Available"
-msgstr ""
+msgstr "Няма налични обновявания"
 
 #  Platforms: Apple, Android, Windows
 #  Empty HUD display
@@ -1951,7 +2013,7 @@ msgstr "Нормален"
 #  Platforms: Apple, Android
 #  Push notification settings entry
 msgid "Notifications"
-msgstr ""
+msgstr "Известия"
 
 #  Platforms: Apple, Android
 #  Push notification denied state explanation
@@ -1959,6 +2021,9 @@ msgid ""
 "Notifications are turned off for Celestia. Enable "
 "them in System Settings to subscribe to updates."
 msgstr ""
+"Известията за „Celestia“ са изключени. Разрешете "
+"ги в системните настройки, за да се абонирате за "
+"обновявания."
 
 #  Platforms: Apple, Android, Windows
 #  Atmosphere segment count setting description
@@ -1967,6 +2032,10 @@ msgid ""
 "scattering. Higher values improve quality at a "
 "greater performance cost."
 msgstr ""
+"Брой на сегментите, използвани за изчисляване на "
+"атмосферното разсейване. По-високите стойности "
+"подобряват качеството, но натоварват повече "
+"системата."
 
 #  Platforms: Apple, Android, Windows
 #  Cloud segment count setting description
@@ -1975,6 +2044,9 @@ msgid ""
 "values improve quality at a greater performance "
 "cost."
 msgstr ""
+"Брой на сегментите, използвани за визуализиране "
+"на облаците. По-високите стойности подобряват "
+"качеството, но натоварват повече системата."
 
 #  Platforms: Apple, Android, Windows
 #  In eclipse finder, object to find eclipse with, or in go to
@@ -2006,29 +2078,29 @@ msgstr "Обсерватории"
 #  Platforms: Windows
 #  Eclipse finder result
 msgid "Occulter: {}"
-msgstr ""
+msgstr "Затъмняващ обект: {}"
 
 #  Platforms: Apple
 #  Eclipse finder result
 #, c-format
 msgid "Occulter: %@"
-msgstr ""
+msgstr "Затъмняващ обект: %@"
 
 #  Platforms: Android
 #  Eclipse finder result
 #, c-format
 msgid "Occulter: %s"
-msgstr ""
+msgstr "Затъмняващ обект: %s"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Oceani (Oceans)"
-msgstr ""
+msgstr "Oceani (океани)"
 
 #  Platforms: Apple, Android, Windows
 #  Tone mapping mode
 msgid "Off"
-msgstr ""
+msgstr "Изключено"
 
 #  Platforms: Apple, Android, Windows
 msgid "OK"
@@ -2037,7 +2109,7 @@ msgstr "Добре"
 #  Platforms: Apple, Windows
 #  Open the folder for add-ons
 msgid "Open Add-on Folder"
-msgstr ""
+msgstr "Отвори папката с добавки"
 
 #  Platforms: Apple, Android, Windows
 msgid "Open Clusters"
@@ -2051,12 +2123,12 @@ msgstr "Отвори персонализираната папка"
 #  Platforms: Apple, Windows
 #  Open the folder for scripts
 msgid "Open Script Folder"
-msgstr ""
+msgstr "Отвори папката със скриптове"
 
 #  Platforms: Apple, Android
 #  Push notification denied state action
 msgid "Open System Settings"
-msgstr ""
+msgstr "Отвори системните настройки"
 
 #  Platforms: Apple, Android, Windows
 #  Request user consent to open a URL
@@ -2073,7 +2145,7 @@ msgstr "Отваряне на външен файл или връзка…"
 
 #  Platforms: Apple
 msgid "Operation not permitted."
-msgstr "Операцията не е позволена."
+msgstr "Операцията не е разрешена."
 
 #  Platforms: Apple, Android, Windows
 msgid "Orbits"
@@ -2091,17 +2163,17 @@ msgstr "Други"
 #  Platforms: Apple, Android, Windows
 #  Output rendering settings
 msgid "Output"
-msgstr ""
+msgstr "Изход"
 
 #  Platforms: Apple, Android, Windows
 #  Anti-aliasing for labels, markers, and other overlays
 msgid "Overlay anti-aliasing"
-msgstr ""
+msgstr "Заглаждане на наслагванията"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Paludes (Swamps)"
-msgstr ""
+msgstr "Paludes (блата)"
 
 #  Platforms: Apple, Android, Windows
 msgid "Partial Trajectories"
@@ -2115,7 +2187,7 @@ msgstr "Постави връзката"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Paterae (Irregular Craters)"
-msgstr ""
+msgstr "Paterae (неправилни кратери)"
 
 #  Platforms: Apple, Android, Windows
 #  Flight mode, coordinate system
@@ -2125,12 +2197,12 @@ msgstr "Фазово заключване"
 #  Platforms: Windows
 #  Select time via picker
 msgid "Picker"
-msgstr ""
+msgstr "Избирач"
 
 #  Platforms: Apple
 #  Settings for whether to pinch to zoom by FOV or by distance
 msgid "Pinch Zoom"
-msgstr ""
+msgstr "Мащабиране с щипване"
 
 #  Platforms: Apple, Android
 #  Camera control
@@ -2151,11 +2223,13 @@ msgstr "Наклон нагоре"
 #  PSF star setting footnote
 msgid "Pixel radius of a unit-irradiance star sprite."
 msgstr ""
+"Радиус в пиксели на изображението на звезда с "
+"единична облъченост."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Plana (Plateaus)"
-msgstr ""
+msgstr "Plana (плата)"
 
 #  Platforms: Apple, Android, Windows
 msgid "Planet Rings"
@@ -2163,7 +2237,7 @@ msgstr "Пръстени на планетите"
 
 #  Platforms: Apple, Android, Windows
 msgid "Planetary Nebulae"
-msgstr ""
+msgstr "Планетарни мъглявини"
 
 #  Platforms: Apple, Android, Windows
 msgid "Planets"
@@ -2172,7 +2246,7 @@ msgstr "Планети"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Planitiae (Plains)"
-msgstr ""
+msgstr "Planitiae (равнини)"
 
 #  Platforms: Apple, Android
 #  In eclipse finder, choose an object to find eclipse wth
@@ -2191,7 +2265,9 @@ msgstr "Моля, опишете Вашата идея за „Celestia“."
 msgid ""
 "Please describe the issue and repro steps, if "
 "known."
-msgstr "Моля, опишете проблема."
+msgstr ""
+"Моля, опишете проблема и стъпките за "
+"възпроизвеждането му, ако е възможно."
 
 #  Platforms: Android
 #  Custom config/data directory path have to be under a specific path
@@ -2207,6 +2283,8 @@ msgid ""
 "Please ensure you have a valid Celestia PLUS "
 "subscription or check again later."
 msgstr ""
+"Моля, уверете се, че имате валиден абонамент за "
+"„Celestia“ ПЛЮС, или опитайте отново по-късно."
 
 #  Platforms: Apple
 #  Message for renaming a favorite item (currently bookmark)
@@ -2221,7 +2299,7 @@ msgstr "Моля, въведете името на обекта."
 #  Platforms: Apple, Android
 #  In time settings, enter Julian day for the simulation
 msgid "Please enter Julian day."
-msgstr "Моля, въведете Юлианския ден."
+msgstr "Моля, въведете юлианския ден."
 
 #  Platforms: Apple
 #, c-format
@@ -2236,7 +2314,7 @@ msgstr "Моля, въведете времето във формат „%s“."
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Plumes"
-msgstr ""
+msgstr "Струи"
 
 #  Platforms: Apple, Android, Windows
 #  Marker
@@ -2246,12 +2324,12 @@ msgstr "Плюс"
 #  Platforms: Apple, Android, Windows
 #  PSF star setting
 msgid "Point Radius"
-msgstr ""
+msgstr "Радиус на точките"
 
 #  Platforms: Apple, Android, Windows
 #  Star style
 msgid "Point Spread Function"
-msgstr ""
+msgstr "Функция на разсейване на точката"
 
 #  Platforms: Apple, Android, Windows
 #  Star style
@@ -2261,23 +2339,23 @@ msgstr "Точки"
 #  Platforms: Android
 #  Image preview of the selected link
 msgid "Preview image of the link"
-msgstr ""
+msgstr "Преглед на изображението от връзката"
 
 #  Platforms: Apple
 #  Privacy Policy and Service Agreement
 msgid "Privacy Policy and Service Agreement"
 msgstr ""
 "Декларация за поверителност и Споразумение за "
-"обслужване"
+"ползване"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Promontoria (Capes)"
-msgstr ""
+msgstr "Promontoria (носове)"
 
 #  Platforms: Apple, Android, Windows
 msgid "Protoplanetary Nebulae"
-msgstr ""
+msgstr "Протопланетарни мъглявини"
 
 #  Platforms: Android
 msgid ""
@@ -2288,11 +2366,18 @@ msgid ""
 "each week (for Weekly). Cancel at anytime in "
 "Subscriptions on Google Play."
 msgstr ""
+"Покупката ще бъде достъпна веднага. Абонаментът "
+"ще се подновява автоматично и ще ви бъде "
+"начислявана посочената цена всяка година (за "
+"годишен план), всеки месец (за месечен план) или "
+"всяка седмица (за седмичен план). Можете да "
+"отмените абонамента по всяко време от раздела "
+"„Абонаменти“ в „Google Play“."
 
 #  Platforms: Apple, Android, Windows
 #  Rendering quality settings
 msgid "Quality"
-msgstr ""
+msgstr "Качество"
 
 #  Platforms: Apple
 #  Equatorial coordinate
@@ -2313,7 +2398,7 @@ msgstr "радиуси"
 
 #  Platforms: Apple, Android, Windows
 msgid "Ray-Based Dragging"
-msgstr ""
+msgstr "Плъзгане чрез лъчи за избор"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
@@ -2332,10 +2417,13 @@ msgid ""
 "the latest news. You can change which kinds you "
 "receive in Settings."
 msgstr ""
+"Получавайте известия за представени добавки и "
+"последните новини. Можете да промените видовете "
+"известия в „Настройки“."
 
 #  Platforms: Apple, Android, Windows
 msgid "Recent Searches"
-msgstr ""
+msgstr "Последни търсения"
 
 #  Platforms: Apple, Android, Windows
 #  Used in Flight Mode
@@ -2357,7 +2445,7 @@ msgstr ""
 
 #  Platforms: Apple, Android, Windows
 msgid "Reflection Nebulae"
-msgstr ""
+msgstr "Отразяващи мъглявини"
 
 #  Platforms: Apple, Android
 #  Button to refresh this list
@@ -2372,17 +2460,17 @@ msgstr "Регион"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Regiones (Regions)"
-msgstr ""
+msgstr "Regiones (региони)"
 
 #  Platforms: Apple, Android, Windows
 #  Tone mapping mode
 msgid "Reinhard"
-msgstr ""
+msgstr "Райнхард"
 
 #  Platforms: Apple, Android
 #  Alert title for add-ons that are related to an object
 msgid "Related Add-ons"
-msgstr ""
+msgstr "Свързани добавки"
 
 #  Platforms: Apple, Android, Windows
 #  Rename a favorite item (currently bookmark)
@@ -2392,26 +2480,28 @@ msgstr "Преименувай"
 #  Platforms: Apple, Android
 #  Information about renderer
 msgid "Render Info"
-msgstr "Информация за възпроизвеждането"
+msgstr "Информация за графичния процесор"
 
 #  Platforms: Apple, Android, Windows
 #  In settings
 msgid "Renderer"
-msgstr "Възпроизвеждане"
+msgstr "Модул за визуализиране"
 
 #  Platforms: Apple, Android, Windows
 #  Rendering settings
 msgid "Rendering"
-msgstr ""
+msgstr "Визуализиране"
 
 #  Platforms: Windows
 msgid "Rendering stopped. Please restart Celestia."
 msgstr ""
+"Визуализирането е спряно. Моля, рестартирайте "
+"„Celestia“."
 
 #  Platforms: Apple, Android, Windows
 #  Script run mode option
 msgid "Replace Existing Scripts"
-msgstr ""
+msgstr "Замени съществуващите скриптове"
 
 #  Platforms: Apple, Android, Windows
 msgid "Report a Bug"
@@ -2420,17 +2510,17 @@ msgstr "Докладвай неизправност"
 #  Platforms: Windows
 #  Reset a value to default
 msgid "Reset"
-msgstr ""
+msgstr "Нулирай"
 
 #  Platforms: Apple, Android
 #  Reset celestia.cfg, data directory location
 msgid "Reset to Default"
-msgstr "По подразбиране"
+msgstr "Възстанови настройките по подразбиране"
 
 #  Platforms: Apple
 #  Refresh purchase status
 msgid "Restore Purchase"
-msgstr "Опресни покупката"
+msgstr "Възстанови покупката"
 
 #  Platforms: Android
 #  Resume or pause time/script
@@ -2444,7 +2534,7 @@ msgstr "Продължи/Спри"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Reticula (Reticular Patterns)"
-msgstr ""
+msgstr "Reticula (мрежовидни структури)"
 
 #  Platforms: Android
 #  Reverse time or travel direction
@@ -2482,7 +2572,7 @@ msgstr "Стрелка надясно"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Rimae (Fissures)"
-msgstr ""
+msgstr "Rimae (пукнатини)"
 
 #  Platforms: Apple, Android, Windows
 msgid "Ring Shadows"
@@ -2491,7 +2581,7 @@ msgstr "Сенки от пръстени"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Rings"
-msgstr ""
+msgstr "Пръстени"
 
 #  Platforms: Apple, Android
 #  Camera control
@@ -2513,6 +2603,8 @@ msgid ""
 "Rotate and pan with two fingers. Pinch zoom "
 "remains enabled."
 msgstr ""
+"Завъртайте и премествайте изгледа с два пръста. "
+"Мащабирането с щипване остава включено."
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
@@ -2527,7 +2619,7 @@ msgstr "Изпълни"
 #  Platforms: Apple, Android, Windows
 #  Script run mode option
 msgid "Run Concurrently"
-msgstr ""
+msgstr "Изпълни едновременно"
 
 #  Platforms: Apple, Android, Windows
 msgid "Run Demo"
@@ -2540,27 +2632,27 @@ msgstr "Изпълни скрипта?"
 
 #  Platforms: Apple, Windows
 msgid "Run Script…"
-msgstr "Изпълняване скрипта…"
+msgstr "Изпълни скрипт…"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Rupes (Scarps)"
-msgstr ""
+msgstr "Rupes (откоси)"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Satellite Features"
-msgstr ""
+msgstr "Спътникови образувания"
 
 #  Platforms: Apple, Android
 #  Save push notification preferences
 msgid "Save"
-msgstr ""
+msgstr "Запази"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Saxa (Boulders)"
-msgstr ""
+msgstr "Saxa (скални блокове)"
 
 #  Platforms: Apple, Android, Windows
 #  Star style
@@ -2570,12 +2662,12 @@ msgstr "Мащабирани дискове"
 #  Platforms: Apple, Android, Windows
 #  Anti-aliasing for the rendered scene
 msgid "Scene anti-aliasing"
-msgstr ""
+msgstr "Заглаждане на сцената"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Scopuli (Irregular Scarps)"
-msgstr ""
+msgstr "Scopuli (неправилни откоси)"
 
 #  Platforms: Apple, Android
 msgid "Script Control"
@@ -2584,17 +2676,17 @@ msgstr "Контрол на скриптовете"
 #  Platforms: Apple, Android, Windows
 #  Setting for replacing scripts or running them concurrently
 msgid "Script Run Mode"
-msgstr ""
+msgstr "Режим на изпълнение на скриптовете"
 
 #  Platforms: Apple, Android, Windows
 #  Alert title for scripts requesting system access
 msgid "Script System Access"
-msgstr ""
+msgstr "Достъп на скрипта до системата"
 
 #  Platforms: Apple, Android, Windows
 #  Policy for managing lua script's access to the system
 msgid "Script System Access Policy"
-msgstr ""
+msgstr "Политика за достъп на скриптовете до системата"
 
 #  Platforms: Apple, Android, Windows
 #  Script settings section
@@ -2614,12 +2706,12 @@ msgstr "Търси"
 #  Platforms: Apple, Android
 #  Description for search add-ons video
 msgid "Search Add-ons"
-msgstr ""
+msgstr "Търсене на добавки"
 
 #  Platforms: Apple, Windows
 #  Menu item to start searching
 msgid "Search…"
-msgstr ""
+msgstr "Търсене…"
 
 #  Platforms: Apple, Android, Windows
 #  Select an object
@@ -2633,7 +2725,7 @@ msgstr "Избери Слънцето"
 #  Platforms: Apple, Android
 #  Select simulation time
 msgid "Select Time"
-msgstr "Избери времето"
+msgstr "Избери време"
 
 #  Platforms: Windows
 #  Select a destination in tour guide
@@ -2647,7 +2739,7 @@ msgstr "Избраното време е извън обхвата."
 
 #  Platforms: Apple, Android
 msgid "Send Feedback"
-msgstr "Обратна връзка"
+msgstr "Изпрати обратна връзка"
 
 #  Platforms: Apple, Android, Windows
 #  Setting for sensitivity for selecting an object
@@ -2662,12 +2754,12 @@ msgstr "Чувствителност при избора на обект"
 #  Platforms: Apple, Android, Windows
 #  Atmosphere rendering quality setting
 msgid "Separate Rayleigh and Mie Scale Heights"
-msgstr ""
+msgstr "Разделни мащабни височини на Релей и Ми"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Serpentes (Serpentine Features)"
-msgstr ""
+msgstr "Serpentes (змиевидни образувания)"
 
 #  Platforms: Windows
 #  Button to confirm selected simulation time
@@ -2676,7 +2768,7 @@ msgstr "Задай времето"
 
 #  Platforms: Apple, Android, Windows
 msgid "Set time to mid-eclipse"
-msgstr ""
+msgstr "Задай времето в средата на затъмнението"
 
 #  Platforms: Apple, Windows
 #  Select simulation time
@@ -2686,7 +2778,7 @@ msgstr "Задаване на времето…"
 #  Platforms: Apple, Android, Windows
 #  Set simulation time to device
 msgid "Set to Current Time"
-msgstr "Задай към текущото време"
+msgstr "Задай текущото време"
 
 #  Platforms: Apple, Android, Windows
 msgid "Settings"
@@ -2699,7 +2791,7 @@ msgstr "Настройки…"
 #  Platforms: Apple, Android, Windows
 #  Resolution of shadow maps
 msgid "Shadow Resolution"
-msgstr ""
+msgstr "Разделителна способност на сенките"
 
 #  Platforms: Apple, Android, Windows
 #  Change requires a restart
@@ -2707,11 +2799,13 @@ msgid ""
 "Shadow resolution changes take effect after a "
 "restart."
 msgstr ""
+"Промените в разделителната способност на сенките "
+"ще влязат в сила след рестартиране."
 
 #  Platforms: Apple, Android, Windows
 #  Shadow rendering quality settings
 msgid "Shadows"
-msgstr ""
+msgstr "Сенки"
 
 #  Platforms: Apple, Android
 msgid "Share"
@@ -2735,7 +2829,7 @@ msgstr "Покажи диаграмите"
 #  Platforms: Apple, Android, Windows
 #  Reference vector
 msgid "Show Frame Axes"
-msgstr "Покажи осите на кадъра"
+msgstr "Покажи осите на координатната система"
 
 #  Platforms: Apple, Android, Windows
 #  Constellation labels
@@ -2758,7 +2852,7 @@ msgstr "Покажи маркерите"
 #  Platforms: Apple, Android, Windows
 #  Menu action to indicate that more items that are not shown in the menu
 msgid "Show More…"
-msgstr ""
+msgstr "Покажи повече…"
 
 #  Platforms: Apple, Android, Windows
 msgid "Show Orbits"
@@ -2782,12 +2876,12 @@ msgstr "Покажи терминатора"
 #  Platforms: Apple, Android
 #  Title for the hidden toolbar hint
 msgid "Show the toolbar"
-msgstr ""
+msgstr "Покажи лентата с инструменти"
 
 #  Platforms: Apple, Android, Windows
 #  Reference vector
 msgid "Show Velocity Vector"
-msgstr "Покажи вектора на ускорението"
+msgstr "Покажи вектора на скоростта"
 
 #  Platforms: Apple
 #, c-format
@@ -2802,7 +2896,7 @@ msgstr "Звезден ден: %s"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Sinus (Bays)"
-msgstr ""
+msgstr "Sinus (заливи)"
 
 #  Platforms: Apple
 #  Size of an object
@@ -2832,6 +2926,9 @@ msgid ""
 "Soft upper limit on per-star peak irradiance to "
 "prevent bloom saturation."
 msgstr ""
+"Мека горна граница на пиковата облъченост на "
+"всяка звезда, която предотвратява насищането на "
+"сиянието."
 
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
@@ -2839,6 +2936,8 @@ msgid ""
 "Soft-clips dim stars below this multiple of the "
 "perceptual visibility floor."
 msgstr ""
+"Плавно ограничава яркостта на слабите звезди под "
+"този множител на прага на възприеманата видимост."
 
 #  Platforms: Apple, Android, Windows
 #  Solar eclipses.
@@ -2880,7 +2979,7 @@ msgstr "Контрол на скоростта"
 
 #  Platforms: Apple, Android, Windows
 msgid "Spiral Galaxies"
-msgstr ""
+msgstr "Спирални галактики"
 
 #  Platforms: Apple, Windows
 #  Split view
@@ -2899,11 +2998,11 @@ msgstr "Квадрат"
 
 #  Platforms: Apple, Android, Windows
 msgid "sRGB Rendering (Experimental)"
-msgstr ""
+msgstr "Визуализиране с sRGB (експериментално)"
 
 #  Platforms: Apple, Android, Windows
 msgid "Star Browser"
-msgstr "Търсачка"
+msgstr "Каталог на звездите"
 
 #  Platforms: Apple, Android, Windows
 msgid "Star Colors"
@@ -2927,7 +3026,7 @@ msgstr "Звезди с планети"
 #  Template for displaying when start time cannot be correctly formatted by the system
 #, c-format
 msgid "Start Julian day: %s"
-msgstr "Начален Юлиански ден: %s"
+msgstr "Начален юлиански ден: %s"
 
 #  Platforms: Apple, Android
 #  In eclipse finder, range of time to find eclipse in
@@ -2954,7 +3053,7 @@ msgstr "Начално време: %s"
 #  Platforms: Apple, Android
 #  Push notification opt-in dialog title
 msgid "Stay Updated"
-msgstr ""
+msgstr "Следете новостите"
 
 #  Platforms: Apple, Android, Windows
 #  Interupt the process of finding eclipse/Set traveling speed to 0
@@ -2973,16 +3072,16 @@ msgstr "Предложи идея"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Sulci (Parallel Grooves)"
-msgstr ""
+msgstr "Sulci (успоредни бразди)"
 
 #  Platforms: Apple, Android, Windows
 msgid "Supernova Remnants"
-msgstr ""
+msgstr "Остатъци от свръхнови"
 
 #  Platforms: Apple, Android
 #  Description for support project card
 msgid "Support the Project"
-msgstr ""
+msgstr "Подкрепи проекта"
 
 #  Platforms: Apple
 #  Hint shown the first time the toolbar is hidden in a right-to-left layout
@@ -2990,6 +3089,8 @@ msgid ""
 "Swipe inward from the left edge of the screen to "
 "show the toolbar."
 msgstr ""
+"Плъзнете навътре от левия край на екрана, за да "
+"покажете лентата с инструменти."
 
 #  Platforms: Apple
 #  Hint shown the first time the toolbar is hidden in a left-to-right layout
@@ -2997,16 +3098,18 @@ msgid ""
 "Swipe inward from the right edge of the screen to "
 "show the toolbar."
 msgstr ""
+"Плъзнете навътре от десния край на екрана, за да "
+"покажете лентата с инструменти."
 
 #  Platforms: Apple, Android
 #  Move/zoom camera FOV
 msgid "Switched to camera mode"
-msgstr "Наблюдателен режим"
+msgstr "Превключено към режим на камерата"
 
 #  Platforms: Apple, Android
 #  Move/zoom on an object
 msgid "Switched to object mode"
-msgstr "Обектен режим"
+msgstr "Превключено към обектен режим"
 
 #  Platforms: Apple, Android, Windows
 msgid "Sync Orbit"
@@ -3023,15 +3126,16 @@ msgstr "Системни шрифтове"
 #  Platforms: Apple, Android, Windows
 #  Game controller action
 msgid "Tap Center"
-msgstr ""
+msgstr "Докосни центъра"
 
 #  Platforms: Apple, Android
 msgid ""
 "Tap the mode button on the sidebar to switch "
 "between object mode and camera mode."
 msgstr ""
-"Докоснете бутона в страничната лента за "
-"превключване между режимите."
+"Докоснете бутона за режим в страничната лента, за "
+"да превключвате между обектен режим и режим на "
+"камерата."
 
 #  Platforms: Apple, Android, Windows
 #  Used in Flight Mode
@@ -3055,7 +3159,7 @@ msgstr "Сбито"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Tesserae (Tile-like Terrain)"
-msgstr ""
+msgstr "Tesserae (плочковиден терен)"
 
 #  Platforms: Apple, Android, Windows
 msgid "Texture Resolution"
@@ -3064,7 +3168,7 @@ msgstr "Резолюция на текстурите"
 #  Platforms: Apple, Windows
 #  Texture rendering quality settings
 msgid "Textures"
-msgstr ""
+msgstr "Текстури"
 
 #  Platforms: Android
 #  Hint shown the first time the toolbar is hidden
@@ -3074,6 +3178,10 @@ msgid ""
 "gesture navigation, swipe inward from either side "
 "of the screen instead."
 msgstr ""
+"Лентата с инструменти е скрита. Натиснете бутона "
+"„Назад“ на устройството, за да я покажете отново. "
+"Ако използвате навигация с жестове, плъзнете "
+"навътре от някой от двата края на екрана."
 
 #  Platforms: Android
 msgid "This feature is not supported."
@@ -3093,16 +3201,21 @@ msgid ""
 "this can be dangerous.\n"
 "Do you trust the script and want to allow this?"
 msgstr ""
+"Този скрипт иска разрешение да чете и записва "
+"файлове и да изпълнява външни програми. Това може "
+"да бъде опасно.\n"
+"Доверявате ли се на скрипта и искате ли да "
+"разрешите това?"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Tholi (Small Domes)"
-msgstr ""
+msgstr "Tholi (малки куполи)"
 
 #  Platforms: Apple, Android, Windows
 #  Settings for game controller thumbsticks
 msgid "Thumbsticks"
-msgstr "Ръкохватки за палци"
+msgstr "Аналогови стикове"
 
 #  Platforms: Apple, Windows
 msgid "Time"
@@ -3139,6 +3252,9 @@ msgid ""
 "To access related add-ons, you need to have an "
 "active Celestia PLUS subscription."
 msgstr ""
+"За да получите достъп до свързаните добавки, "
+"трябва да имате активен абонамент за „Celestia“ "
+"ПЛЮС."
 
 #  Platforms: Apple, Android
 #  Toggle console log display on overlay
@@ -3157,12 +3273,12 @@ msgstr "Превключи на цял екран"
 #  Platforms: Apple, Android
 #  Touch interaction mode
 msgid "Toggle Interaction Mode"
-msgstr ""
+msgstr "Превключване на режима на взаимодействие"
 
 #  Platforms: Apple, Android, Windows
 #  Tone mapping setting
 msgid "Tone Mapping"
-msgstr ""
+msgstr "Тоново картографиране"
 
 #  Platforms: Apple, Android
 #  Toolbar customization entry in Settings
@@ -3172,7 +3288,7 @@ msgstr "Лента с инструменти"
 #  Platforms: Apple, Android
 #  Description for toolbar customization video
 msgid "Toolbar Customization"
-msgstr ""
+msgstr "Персонализиране на лентата с инструменти"
 
 #  Platforms: Apple, Windows
 #  Tools menu title
@@ -3191,7 +3307,7 @@ msgstr "Следвай"
 #  Platforms: Apple, Windows
 #  Track selected object
 msgid "Track Selection"
-msgstr "Следвай селекцията"
+msgstr "Следвай избрания обект"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller action
@@ -3211,11 +3327,11 @@ msgstr "Триъгълник"
 #  Platforms: Apple, Android
 #  Free trial on subscription service
 msgid "Try for Free"
-msgstr ""
+msgstr "Опитайте безплатно"
 
 #  Platforms: Apple, Android
 msgid "Two-Finger Rotation and Pan"
-msgstr ""
+msgstr "Завъртане и панорамиране с два пръста"
 
 #  Platforms: Apple, Android
 #  Failed to generate an image for sharing
@@ -3234,7 +3350,7 @@ msgstr "Добавката не може да се премахне."
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Undae (Dunes)"
-msgstr ""
+msgstr "Undae (дюни)"
 
 #  Platforms: Apple, Android, Windows
 #  Uninstall an add-on
@@ -3251,7 +3367,7 @@ msgstr "Неизвестна грешка"
 
 #  Platforms: Apple, Android, Windows
 msgid "Unknown Nebulae"
-msgstr ""
+msgstr "Неизвестна мъглявина"
 
 #  Platforms: Apple, Android, Windows
 #  Unmark an object
@@ -3279,12 +3395,12 @@ msgstr "Стрелка нагоре"
 
 #  Platforms: Apple, Android, Windows
 msgid "Update"
-msgstr ""
+msgstr "Обнови"
 
 #  Platforms: Apple, Android
 #  View the list of add-ons that have pending updates.
 msgid "Updates"
-msgstr ""
+msgstr "Обновявания"
 
 #  Platforms: Apple, Android
 #  Upgrade subscription service
@@ -3299,12 +3415,12 @@ msgstr "Връзка"
 #  Platforms: Apple, Android
 #  URL for Use Add-ons and Scripts wiki
 msgid "Use Add-ons and Scripts"
-msgstr "Добавки и скриптове"
+msgstr "Използване на добавки и скриптове"
 
 #  Platforms: Apple, Android, Windows
 #  Option to use a spacecraft as cockpit
 msgid "Use as Cockpit"
-msgstr ""
+msgstr "Използвай като кабина"
 
 #  Platforms: Apple, Android, Windows
 msgid "UTC"
@@ -3322,7 +3438,7 @@ msgstr "Valles (долини)"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Vastitates (Widespread Lowlands)"
-msgstr ""
+msgstr "Vastitates (обширни низини)"
 
 #  Platforms: Apple, Android, Windows
 #  Verbose HUD display
@@ -3331,7 +3447,7 @@ msgstr "Подробно"
 
 #  Platforms: Apple, Windows
 msgid "View Eclipse"
-msgstr ""
+msgstr "Виж затъмнението"
 
 #  Platforms: Windows
 #  Menu for split views
@@ -3341,7 +3457,7 @@ msgstr "Изгледи"
 #  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Virgae (Streaks)"
-msgstr ""
+msgstr "Virgae (ивици)"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
@@ -3360,7 +3476,7 @@ msgstr "Възникна грешка."
 #  Platforms: Apple, Android
 #  Web info for an object
 msgid "Web Info"
-msgstr "Интернет информация"
+msgstr "Уеб информация"
 
 #  Platforms: Android, Windows
 #  WebView component is missing or disabled
@@ -3370,12 +3486,12 @@ msgstr "Приложението „WebView“ не е налично."
 #  Platforms: Apple, Android
 #  Weekly subscription
 msgid "Weekly"
-msgstr ""
+msgstr "Седмичен"
 
 #  Platforms: Apple, Android
 #  Push notification content type — weekly featured add-on
 msgid "Weekly Add-on"
-msgstr ""
+msgstr "Добавка на седмицата"
 
 #  Platforms: Apple, Android
 #  Welcome message
@@ -3389,6 +3505,10 @@ msgid ""
 "after disconnecting. If casting fails, please "
 "check the FAQ."
 msgstr ""
+"Безжичните дисплеи понякога може да останат "
+"„активни“ след прекъсване на връзката. Ако "
+"предаването на екрана не работи, вижте често "
+"задаваните въпроси (ЧЗВ)."
 
 #  Platforms: Apple, Android, Windows
 #  Marker
@@ -3427,7 +3547,7 @@ msgstr "Годишен"
 
 #  Platforms: Apple, Android
 msgid "Your purchase is pending"
-msgstr "Вашата покупка е в процес на изчакване"
+msgstr "Покупката ви е в изчакване"
 
 #  Platforms: Apple, Android, Windows
 msgid "YYYY MMM DD HH:MM:SS TZ"
@@ -3436,7 +3556,7 @@ msgstr "ГГГГ МММ ДД ЧЧ:ММ:СС ЧЗ"
 #  Platforms: Apple, Android
 #  Zoom in/out in Camera Control, this changes the relative distance to the object
 msgid "Zoom (Distance)"
-msgstr "Мащабиране (Разстояние)"
+msgstr "Мащабиране (разстояние)"
 
 #  Platforms: Apple, Android
 msgid "Zoom In"
@@ -3451,3 +3571,5 @@ msgid ""
 "Zooming behavior keeping the original focus "
 "location on screen"
 msgstr ""
+"Мащабиране със запазване на първоначалната точка "
+"на фокус на екрана"
