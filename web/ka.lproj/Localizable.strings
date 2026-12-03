@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "გახსნა Celestia-ში (რეკომენდებული)";
 "COMMON_DOWNLOAD" = "ჩამოტვირთვა";
 "ADDON_AUTHOR_TEMPLATE" = "ავტორ(ებ)ი: %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "თავსებადობა: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "საჭიროა Celestia-ს %@ ან უფრო ახალი ვერსია";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "საჭიროა Celestia-ს %@ ან უფრო ძველი ვერსია";
+"ADDON_REQUIRES_VERSION_RANGE" = "საჭიროა Celestia-ს ვერსია %1$@-დან %2$@-მდე";
 "ADDON_RELEASE_DATE_TEMPLATE" = "გამოშვების თარიღი: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "თავდაპირველი გამოშვების თარიღი: %@";
 "ADDON_ORIGINAL_SOURCE" = "პირველწყარო";

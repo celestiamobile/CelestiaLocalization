@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "Celestia で開く（推奨）";
 "COMMON_DOWNLOAD" = "ダウンロード";
 "ADDON_AUTHOR_TEMPLATE" = "作者: %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "互換性：%@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "Celestia %@ 以降が必要です";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "Celestia %@ 以前が必要です";
+"ADDON_REQUIRES_VERSION_RANGE" = "Celestia %1$@ から %2$@ までのバージョンが必要です";
 "ADDON_RELEASE_DATE_TEMPLATE" = "公開日: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "初回公開日: %@";
 "ADDON_ORIGINAL_SOURCE" = "元の公開元";

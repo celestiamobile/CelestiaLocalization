@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "Celestia에서 열기 (권장)";
 "COMMON_DOWNLOAD" = "다운로드";
 "ADDON_AUTHOR_TEMPLATE" = "작성자: %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "호환성: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "Celestia %@ 이상이 필요합니다";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "Celestia %@ 이하가 필요합니다";
+"ADDON_REQUIRES_VERSION_RANGE" = "Celestia %1$@ 이상 %2$@ 이하가 필요합니다";
 "ADDON_RELEASE_DATE_TEMPLATE" = "출시일: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "최초 출시일: %@";
 "ADDON_ORIGINAL_SOURCE" = "원본 출처";

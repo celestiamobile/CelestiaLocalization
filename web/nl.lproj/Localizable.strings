@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "Openen in Celestia (aanbevolen)";
 "COMMON_DOWNLOAD" = "Downloaden";
 "ADDON_AUTHOR_TEMPLATE" = "Auteur(s): %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "Compatibiliteit: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "Vereist Celestia %@ of nieuwer";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "Vereist Celestia %@ of ouder";
+"ADDON_REQUIRES_VERSION_RANGE" = "Vereist een Celestia-versie van %1$@ tot en met %2$@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Releasedatum: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Oorspronkelijke releasedatum: %@";
 "ADDON_ORIGINAL_SOURCE" = "Oorspronkelijke bron";

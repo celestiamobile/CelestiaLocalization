@@ -3197,6 +3197,12 @@ msgstr ""
 "scorri invece verso l’interno dal bordo sinistro "
 "o destro dello schermo."
 
+#  Platforms: Apple, Android, Windows
+msgid ""
+"This add-on is not compatible with this version "
+"of Celestia."
+msgstr "Questo componente aggiuntivo non è compatibile con questa versione di Celestia."
+
 #  Platforms: Android
 msgid "This feature is not supported."
 msgstr "Questa funzionalità non è supportata."

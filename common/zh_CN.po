@@ -3059,6 +3059,12 @@ msgid ""
 "of the screen instead."
 msgstr "工具栏已隐藏。按设备的返回按钮可重新显示工具栏。如果使用手势导航，请从屏幕左边缘或右边缘向内轻扫。"
 
+#  Platforms: Apple, Android, Windows
+msgid ""
+"This add-on is not compatible with this version "
+"of Celestia."
+msgstr "此插件与当前版本的 Celestia 不兼容。"
+
 #  Platforms: Android
 msgid "This feature is not supported."
 msgstr "不支持的功能"

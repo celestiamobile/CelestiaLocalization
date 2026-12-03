@@ -3059,6 +3059,12 @@ msgid ""
 msgstr ""
 "工具欄已隱藏。按下裝置的返回按鈕即可再次顯示工具欄。如果使用手勢導覽，請從螢幕左邊緣或右邊緣向內滑動。"
 
+#  Platforms: Apple, Android, Windows
+msgid ""
+"This add-on is not compatible with this version "
+"of Celestia."
+msgstr "此外掛與目前版本的 Celestia 不相容。"
+
 #  Platforms: Android
 msgid "This feature is not supported."
 msgstr "不支援的功能"

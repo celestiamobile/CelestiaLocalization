@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "Відкрити в Celestia (рекомендовано)";
 "COMMON_DOWNLOAD" = "Завантажити";
 "ADDON_AUTHOR_TEMPLATE" = "Автор(и): %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "Сумісність: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "Потрібна Celestia версії %@ або новішої";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "Потрібна Celestia версії %@ або старішої";
+"ADDON_REQUIRES_VERSION_RANGE" = "Потрібна Celestia версії від %1$@ до %2$@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Дата випуску: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Дата першого випуску: %@";
 "ADDON_ORIGINAL_SOURCE" = "Першоджерело";

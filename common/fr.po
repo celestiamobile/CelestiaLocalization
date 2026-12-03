@@ -3210,6 +3210,12 @@ msgstr ""
 "gestes, balayez plutôt vers l’intérieur depuis le "
 "bord gauche ou droit de l’écran."
 
+#  Platforms: Apple, Android, Windows
+msgid ""
+"This add-on is not compatible with this version "
+"of Celestia."
+msgstr "Ce module complémentaire n’est pas compatible avec cette version de Celestia."
+
 #  Platforms: Android
 msgid "This feature is not supported."
 msgstr "Cette fonctionnalité n’est pas prise en charge."

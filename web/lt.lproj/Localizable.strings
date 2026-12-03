@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "Atidaryti naudojant Celestia (rekomenduojama)";
 "COMMON_DOWNLOAD" = "Atsisiųsti";
 "ADDON_AUTHOR_TEMPLATE" = "Autorius (-iai): %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "Suderinamumas: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "Reikalinga „Celestia“ %@ arba naujesnė versija";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "Reikalinga „Celestia“ %@ arba senesnė versija";
+"ADDON_REQUIRES_VERSION_RANGE" = "Reikalinga „Celestia“ versija nuo %1$@ iki %2$@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Išleidimo data: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Pradinio išleidimo data: %@";
 "ADDON_ORIGINAL_SOURCE" = "Pirminis šaltinis";

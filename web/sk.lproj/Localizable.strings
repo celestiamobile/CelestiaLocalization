@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "Otvoriť v Celestii (odporúčané)";
 "COMMON_DOWNLOAD" = "Prevziať";
 "ADDON_AUTHOR_TEMPLATE" = "Autor(i): %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "Kompatibilita: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "Vyžaduje sa Celestia verzie %@ alebo novšej";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "Vyžaduje sa Celestia verzie %@ alebo staršej";
+"ADDON_REQUIRES_VERSION_RANGE" = "Vyžaduje sa Celestia vo verzii od %1$@ do %2$@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Dátum vydania: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Dátum pôvodného vydania: %@";
 "ADDON_ORIGINAL_SOURCE" = "Pôvodný zdroj";

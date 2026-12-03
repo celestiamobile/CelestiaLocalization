@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "Άνοιγμα στο Celestia (Συνιστάται)";
 "COMMON_DOWNLOAD" = "Λήψη";
 "ADDON_AUTHOR_TEMPLATE" = "Συντάκτης(-ες): %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "Συμβατότητα: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "Απαιτείται Celestia έκδοσης %@ ή νεότερης";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "Απαιτείται Celestia έκδοσης %@ ή παλαιότερης";
+"ADDON_REQUIRES_VERSION_RANGE" = "Απαιτείται Celestia έκδοσης από %1$@ έως %2$@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Ημερομηνία κυκλοφορίας: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Αρχική ημερομηνία κυκλοφορίας: %@";
 "ADDON_ORIGINAL_SOURCE" = "Αρχική πηγή";

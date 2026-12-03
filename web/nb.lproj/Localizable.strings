@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "Åpne i Celestia (anbefales)";
 "COMMON_DOWNLOAD" = "Last ned";
 "ADDON_AUTHOR_TEMPLATE" = "Forfatter(e): %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "Kompatibilitet: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "Krever Celestia %@ eller nyere";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "Krever Celestia %@ eller eldre";
+"ADDON_REQUIRES_VERSION_RANGE" = "Krever en Celestia-versjon fra %1$@ til %2$@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Utgivelsesdato: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Opprinnelig utgivelsesdato: %@";
 "ADDON_ORIGINAL_SOURCE" = "Opprinnelig kilde";

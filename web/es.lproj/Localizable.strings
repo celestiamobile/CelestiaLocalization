@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "Abrir en Celestia (recomendado)";
 "COMMON_DOWNLOAD" = "Descargar";
 "ADDON_AUTHOR_TEMPLATE" = "Autor(es): %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "Compatibilidad: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "Requiere Celestia %@ o posterior";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "Requiere Celestia %@ o anterior";
+"ADDON_REQUIRES_VERSION_RANGE" = "Requiere una versión de Celestia entre %1$@ y %2$@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Fecha de lanzamiento: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Fecha de lanzamiento original: %@";
 "ADDON_ORIGINAL_SOURCE" = "Fuente original";

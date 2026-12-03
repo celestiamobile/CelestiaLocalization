@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "Celestia'da aç (önerilen)";
 "COMMON_DOWNLOAD" = "İndir";
 "ADDON_AUTHOR_TEMPLATE" = "Yazar(lar): %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "Uyumluluk: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "Celestia %@ veya daha yeni bir sürüm gerekir";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "Celestia %@ veya daha eski bir sürüm gerekir";
+"ADDON_REQUIRES_VERSION_RANGE" = "Celestia sürümünün %1$@ ile %2$@ arasında olması gerekir (bu sürümler dahil)";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Yayın tarihi: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "İlk yayın tarihi: %@";
 "ADDON_ORIGINAL_SOURCE" = "Özgün kaynak";

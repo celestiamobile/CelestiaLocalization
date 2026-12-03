@@ -3198,6 +3198,12 @@ msgstr ""
 "verwenden, wischen Sie stattdessen vom linken "
 "oder rechten Bildschirmrand nach innen."
 
+#  Platforms: Apple, Android, Windows
+msgid ""
+"This add-on is not compatible with this version "
+"of Celestia."
+msgstr "Dieses Add-on ist mit dieser Version von Celestia nicht kompatibel."
+
 #  Platforms: Android
 msgid "This feature is not supported."
 msgstr "Diese Funktion wird nicht unterstützt."

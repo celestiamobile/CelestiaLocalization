@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "Atvērt programmā Celestia (ieteicams)";
 "COMMON_DOWNLOAD" = "Lejupielādēt";
 "ADDON_AUTHOR_TEMPLATE" = "Autors(-i): %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "Saderība: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "Nepieciešama Celestia versija %@ vai jaunāka";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "Nepieciešama Celestia versija %@ vai vecāka";
+"ADDON_REQUIRES_VERSION_RANGE" = "Nepieciešama Celestia versija no %1$@ līdz %2$@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Izlaišanas datums: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Sākotnējās izlaišanas datums: %@";
 "ADDON_ORIGINAL_SOURCE" = "Sākotnējais avots";

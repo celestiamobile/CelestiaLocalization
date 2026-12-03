@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "Megnyitás a Celestiában (ajánlott)";
 "COMMON_DOWNLOAD" = "Letöltés";
 "ADDON_AUTHOR_TEMPLATE" = "Szerző(k): %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "Kompatibilitás: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "A Celestia %@ vagy újabb verziója szükséges";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "A Celestia %@ vagy régebbi verziója szükséges";
+"ADDON_REQUIRES_VERSION_RANGE" = "A Celestia %1$@ és %2$@ közötti verziója szükséges (a határértékeket is beleértve)";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Megjelenés dátuma: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Eredeti megjelenés dátuma: %@";
 "ADDON_ORIGINAL_SOURCE" = "Eredeti forrás";

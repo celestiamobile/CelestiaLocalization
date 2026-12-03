@@ -3183,6 +3183,12 @@ msgstr ""
 "Ако използвате навигация с жестове, плъзнете "
 "навътре от някой от двата края на екрана."
 
+#  Platforms: Apple, Android, Windows
+msgid ""
+"This add-on is not compatible with this version "
+"of Celestia."
+msgstr "Тази добавка не е съвместима с тази версия на Celestia."
+
 #  Platforms: Android
 msgid "This feature is not supported."
 msgstr "Тази функция не се поддържа."

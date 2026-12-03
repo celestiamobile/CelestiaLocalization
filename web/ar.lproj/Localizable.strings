@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "فتح في Celestia (مستحسن)";
 "COMMON_DOWNLOAD" = "تنزيل";
 "ADDON_AUTHOR_TEMPLATE" = "المؤلف: %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "التوافق: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "يتطلب Celestia بالإصدار %@ أو أحدث";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "يتطلب Celestia بالإصدار %@ أو أقدم";
+"ADDON_REQUIRES_VERSION_RANGE" = "يتطلب Celestia بإصدار من %1$@ إلى %2$@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "تاريخ الإصدار: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "تاريخ الإصدار الأصلي: %@";
 "ADDON_ORIGINAL_SOURCE" = "المصدر الأصلي";

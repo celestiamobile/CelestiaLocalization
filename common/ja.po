@@ -3066,6 +3066,12 @@ msgid ""
 msgstr ""
 "ツールバーは非表示になっています。もう一度表示するには、端末の戻るボタンを押してください。ジェスチャーナビゲーションを使用している場合は、代わりに画面の左右いずれかの端から内側にスワイプしてください。"
 
+#  Platforms: Apple, Android, Windows
+msgid ""
+"This add-on is not compatible with this version "
+"of Celestia."
+msgstr "このアドオンは、このバージョンの Celestia には対応していません。"
+
 #  Platforms: Android
 msgid "This feature is not supported."
 msgstr "この機能はサポートされていません。"

@@ -3,6 +3,10 @@
 "COMMON_OPEN_IN_CELESTIA_RECOMMENDED" = "Öppna i Celestia (rekommenderas)";
 "COMMON_DOWNLOAD" = "Hämta";
 "ADDON_AUTHOR_TEMPLATE" = "Författare: %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "Kompatibilitet: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "Kräver Celestia %@ eller senare";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "Kräver Celestia %@ eller tidigare";
+"ADDON_REQUIRES_VERSION_RANGE" = "Kräver en Celestia-version från %1$@ till %2$@";
 "ADDON_RELEASE_DATE_TEMPLATE" = "Utgivningsdatum: %@";
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Ursprungligt utgivningsdatum: %@";
 "ADDON_ORIGINAL_SOURCE" = "Ursprunglig källa";

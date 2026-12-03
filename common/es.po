@@ -3186,6 +3186,12 @@ msgstr ""
 "desliza el dedo hacia dentro desde cualquiera de "
 "los bordes laterales de la pantalla."
 
+#  Platforms: Apple, Android, Windows
+msgid ""
+"This add-on is not compatible with this version "
+"of Celestia."
+msgstr "Este complemento no es compatible con esta versión de Celestia."
+
 #  Platforms: Android
 msgid "This feature is not supported."
 msgstr "Esta función no es compatible."

@@ -7,6 +7,10 @@
 "ADDON_ORIGINAL_RELEASE_DATE_TEMPLATE" = "Original release date: %@";
 "ADDON_ORIGINAL_SOURCE" = "Original source";
 "ADDON_LAST_UPDATED_TEMPLATE" = "Last updated: %@";
+"ADDON_COMPATIBILITY_TEMPLATE" = "Compatibility: %@";
+"ADDON_REQUIRES_VERSION_OR_LATER" = "Requires Celestia %@ or later";
+"ADDON_REQUIRES_VERSION_OR_EARLIER" = "Requires Celestia %@ or earlier";
+"ADDON_REQUIRES_VERSION_RANGE" = "Requires Celestia %1$@ to %2$@";
 "ADDON_INSTALL_HINT" = "Note: restarting Celestia is needed to use any new installed add-on.";
 "ADDON_OPEN_IN_CELESTIA_OR_DOWNNLOAD_TEMPLATE" = "%@ or %@";
 "ADDON_INSTALL_ADDON_HELP_TEMPLATE" = "How to install add-ons? Find out %@.";

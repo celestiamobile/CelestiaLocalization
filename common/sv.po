@@ -3047,6 +3047,12 @@ msgid ""
 "of the screen instead."
 msgstr ""
 
+#  Platforms: Apple, Android, Windows
+msgid ""
+"This add-on is not compatible with this version "
+"of Celestia."
+msgstr ""
+
 #  Platforms: Android
 msgid "This feature is not supported."
 msgstr ""
