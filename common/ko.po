@@ -681,6 +681,10 @@ msgstr "상황에 맞는 메뉴"
 msgid "Context menu by long press or context click"
 msgstr "길게 누르거나 보조 클릭하여 상황에 맞는 메뉴 표시"
 
+#  Platforms: Apple, Android, Windows
+msgid "Continue camera movement after releasing a drag"
+msgstr "드래그를 놓은 후에도 카메라 이동 계속"
+
 #  Platforms: Apple, Android
 #  Used in Flight Mode
 msgid "Coordinate System"
@@ -1522,6 +1526,10 @@ msgstr "섬(Insulae)"
 #  Settings for interaction
 msgid "Interaction"
 msgstr "상호작용"
+
+#  Platforms: Apple, Android, Windows
+msgid "Interaction Inertia"
+msgstr "상호작용 관성"
 
 #  Platforms: Apple, Android, Windows
 #  The input of julian day is not valid

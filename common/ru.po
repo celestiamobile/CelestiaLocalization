@@ -708,6 +708,12 @@ msgstr ""
 "Контекстное меню при долгом нажатии или "
 "контекстном клике"
 
+#  Platforms: Apple, Android, Windows
+msgid "Continue camera movement after releasing a drag"
+msgstr ""
+"Продолжать движение камеры после "
+"завершения перетаскивания"
+
 #  Platforms: Apple, Android
 #  Used in Flight Mode
 msgid "Coordinate System"
@@ -1563,6 +1569,10 @@ msgstr "Острова"
 #  Settings for interaction
 msgid "Interaction"
 msgstr "Взаимодействие"
+
+#  Platforms: Apple, Android, Windows
+msgid "Interaction Inertia"
+msgstr "Инерция взаимодействия"
 
 #  Platforms: Apple, Android, Windows
 #  The input of julian day is not valid
@@ -3170,7 +3180,9 @@ msgstr ""
 msgid ""
 "This add-on is not compatible with this version "
 "of Celestia."
-msgstr "Это дополнение несовместимо с этой версией Celestia."
+msgstr ""
+"Это дополнение несовместимо с этой версией "
+"Celestia."
 
 #  Platforms: Android
 msgid "This feature is not supported."

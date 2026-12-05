@@ -677,6 +677,10 @@ msgstr "コンテキストメニュー"
 msgid "Context menu by long press or context click"
 msgstr "長押しまたは右クリックなどでコンテキストメニューを表示"
 
+#  Platforms: Apple, Android, Windows
+msgid "Continue camera movement after releasing a drag"
+msgstr "ドラッグを離した後もカメラの移動を継続する"
+
 #  Platforms: Apple, Android
 #  Used in Flight Mode
 msgid "Coordinate System"
@@ -1517,6 +1521,10 @@ msgstr "島（Insulae）"
 #  Settings for interaction
 msgid "Interaction"
 msgstr "操作"
+
+#  Platforms: Apple, Android, Windows
+msgid "Interaction Inertia"
+msgstr "操作の慣性"
 
 #  Platforms: Apple, Android, Windows
 #  The input of julian day is not valid

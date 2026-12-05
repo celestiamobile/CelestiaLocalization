@@ -675,6 +675,10 @@ msgstr "快捷菜单"
 msgid "Context menu by long press or context click"
 msgstr "长按或右键点按（按住 Control 键点按）显示快捷菜单"
 
+#  Platforms: Apple, Android, Windows
+msgid "Continue camera movement after releasing a drag"
+msgstr "松开拖拽后继续移动镜头"
+
 #  Platforms: Apple, Android
 #  Used in Flight Mode
 msgid "Coordinate System"
@@ -1514,6 +1518,10 @@ msgstr "岛"
 #  Settings for interaction
 msgid "Interaction"
 msgstr "交互"
+
+#  Platforms: Apple, Android, Windows
+msgid "Interaction Inertia"
+msgstr "交互惯性"
 
 #  Platforms: Apple, Android, Windows
 #  The input of julian day is not valid

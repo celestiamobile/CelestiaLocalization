@@ -713,6 +713,12 @@ msgstr ""
 "Menu contestuale tramite pressione prolungata o "
 "clic contestuale"
 
+#  Platforms: Apple, Android, Windows
+msgid "Continue camera movement after releasing a drag"
+msgstr ""
+"Continua il movimento della camera al termine "
+"del trascinamento"
+
 #  Platforms: Apple, Android
 #  Used in Flight Mode
 msgid "Coordinate System"
@@ -1587,6 +1593,10 @@ msgstr "Insulae (isole)"
 #  Settings for interaction
 msgid "Interaction"
 msgstr "Interazione"
+
+#  Platforms: Apple, Android, Windows
+msgid "Interaction Inertia"
+msgstr "Inerzia dell'interazione"
 
 #  Platforms: Apple, Android, Windows
 #  The input of julian day is not valid
@@ -3201,7 +3211,9 @@ msgstr ""
 msgid ""
 "This add-on is not compatible with this version "
 "of Celestia."
-msgstr "Questo componente aggiuntivo non è compatibile con questa versione di Celestia."
+msgstr ""
+"Questo componente aggiuntivo non è compatibile "
+"con questa versione di Celestia."
 
 #  Platforms: Android
 msgid "This feature is not supported."

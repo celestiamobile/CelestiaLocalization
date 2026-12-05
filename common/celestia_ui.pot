@@ -669,6 +669,10 @@ msgstr ""
 msgid "Context menu by long press or context click"
 msgstr ""
 
+#  Platforms: Apple, Android, Windows
+msgid "Continue camera movement after releasing a drag"
+msgstr ""
+
 #  Platforms: Apple, Android
 #  Used in Flight Mode
 msgid "Coordinate System"
@@ -1501,6 +1505,10 @@ msgstr ""
 #  Platforms: Apple, Android, Windows
 #  Settings for interaction
 msgid "Interaction"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
+msgid "Interaction Inertia"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows

@@ -718,6 +718,12 @@ msgstr ""
 "Abrir o menu de contexto com um toque longo ou "
 "clique de contexto"
 
+#  Platforms: Apple, Android, Windows
+msgid "Continue camera movement after releasing a drag"
+msgstr ""
+"Continuar o movimento da câmera após soltar "
+"o arraste"
+
 #  Platforms: Apple, Android
 #  Used in Flight Mode
 msgid "Coordinate System"
@@ -1575,6 +1581,10 @@ msgstr "Insulae (Ilhas)"
 #  Settings for interaction
 msgid "Interaction"
 msgstr "Interação"
+
+#  Platforms: Apple, Android, Windows
+msgid "Interaction Inertia"
+msgstr "Inércia de Interação"
 
 #  Platforms: Apple, Android, Windows
 #  The input of julian day is not valid
@@ -3188,7 +3198,9 @@ msgstr ""
 msgid ""
 "This add-on is not compatible with this version "
 "of Celestia."
-msgstr "Este complemento não é compatível com esta versão do Celestia."
+msgstr ""
+"Este complemento não é compatível com esta versão "
+"do Celestia."
 
 #  Platforms: Android
 msgid "This feature is not supported."
