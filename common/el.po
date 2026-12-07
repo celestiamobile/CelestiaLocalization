@@ -1435,8 +1435,8 @@ msgid "High"
 msgstr "Υψηλό"
 
 #  Platforms: Apple, Android
-#  Home object, sun.
-msgid "Home (Sol)"
+#  Configured home object
+msgid "Home"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
@@ -2611,8 +2611,9 @@ msgid "Select"
 msgstr "Επιλογή"
 
 #  Platforms: Apple, Windows
-msgid "Select Sol"
-msgstr "Επιλογή Ήλιου"
+#  Select the configured home object
+msgid "Select Home"
+msgstr ""
 
 #  Platforms: Apple, Android
 #  Select simulation time
@@ -3434,14 +3435,4 @@ msgstr ""
 msgid ""
 "Zooming behavior keeping the original focus "
 "location on screen"
-msgstr ""
-
-#  Platforms: Apple, Android
-#  Configured home object
-msgid "Home"
-msgstr ""
-
-#  Platforms: Apple, Windows
-#  Select the configured home object
-msgid "Select Home"
 msgstr ""
