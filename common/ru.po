@@ -711,8 +711,8 @@ msgstr ""
 #  Platforms: Apple, Android, Windows
 msgid "Continue camera movement after releasing a drag"
 msgstr ""
-"Продолжать движение камеры после "
-"завершения перетаскивания"
+"Продолжать движение камеры после завершения "
+"перетаскивания"
 
 #  Platforms: Apple, Android
 #  Used in Flight Mode
@@ -1489,9 +1489,9 @@ msgid "High"
 msgstr "Высокое"
 
 #  Platforms: Apple, Android
-#  Home object, sun.
-msgid "Home (Sol)"
-msgstr "Выбрать Солнце"
+#  Configured home object
+msgid "Home"
+msgstr "Домашний объект"
 
 #  Platforms: Apple, Android, Windows
 #  Grids
@@ -2709,8 +2709,9 @@ msgid "Select"
 msgstr "Выбрать"
 
 #  Platforms: Apple, Windows
-msgid "Select Sol"
-msgstr "Выбрать Солнце"
+#  Select the configured home object
+msgid "Select Home"
+msgstr "Выбрать домашний объект"
 
 #  Platforms: Apple, Android
 #  Select simulation time

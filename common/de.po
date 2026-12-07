@@ -1507,9 +1507,9 @@ msgid "High"
 msgstr "Hoch"
 
 #  Platforms: Apple, Android
-#  Home object, sun.
-msgid "Home (Sol)"
-msgstr "Home (Sol)"
+#  Configured home object
+msgid "Home"
+msgstr "Heimatobjekt"
 
 #  Platforms: Apple, Android, Windows
 #  Grids
@@ -2740,8 +2740,9 @@ msgid "Select"
 msgstr "Auswahl"
 
 #  Platforms: Apple, Windows
-msgid "Select Sol"
-msgstr "Sonne auswählen"
+#  Select the configured home object
+msgid "Select Home"
+msgstr "Heimatobjekt auswählen"
 
 #  Platforms: Apple, Android
 #  Select simulation time

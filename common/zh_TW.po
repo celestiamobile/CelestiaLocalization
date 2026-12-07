@@ -1439,9 +1439,9 @@ msgid "High"
 msgstr "高"
 
 #  Platforms: Apple, Android
-#  Home object, sun.
-msgid "Home (Sol)"
-msgstr "主地點 (太陽)"
+#  Configured home object
+msgid "Home"
+msgstr "主天體"
 
 #  Platforms: Apple, Android, Windows
 #  Grids
@@ -2622,8 +2622,9 @@ msgid "Select"
 msgstr "選取"
 
 #  Platforms: Apple, Windows
-msgid "Select Sol"
-msgstr "選擇解答"
+#  Select the configured home object
+msgid "Select Home"
+msgstr "選取主天體"
 
 #  Platforms: Apple, Android
 #  Select simulation time
