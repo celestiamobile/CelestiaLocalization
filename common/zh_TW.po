@@ -3449,3 +3449,13 @@ msgid ""
 "Zooming behavior keeping the original focus "
 "location on screen"
 msgstr "縮放過程中保持焦點在螢幕上的位置"
+
+#  Platforms: Apple, Android
+#  Configured home object
+msgid "Home"
+msgstr "主天體"
+
+#  Platforms: Apple, Windows
+#  Select the configured home object
+msgid "Select Home"
+msgstr "選取主天體"

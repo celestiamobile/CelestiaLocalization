@@ -3474,3 +3474,13 @@ msgid ""
 "Zooming behavior keeping the original focus "
 "location on screen"
 msgstr "화면의 원래 초점 위치를 유지하며 확대/축소"
+
+#  Platforms: Apple, Android
+#  Configured home object
+msgid "Home"
+msgstr "기본 천체"
+
+#  Platforms: Apple, Windows
+#  Select the configured home object
+msgid "Select Home"
+msgstr "기본 천체 선택"

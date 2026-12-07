@@ -3591,3 +3591,13 @@ msgid ""
 msgstr ""
 "Мащабиране със запазване на първоначалната точка "
 "на фокус на екрана"
+
+#  Platforms: Apple, Android
+#  Configured home object
+msgid "Home"
+msgstr "Начален обект"
+
+#  Platforms: Apple, Windows
+#  Select the configured home object
+msgid "Select Home"
+msgstr "Избор на начален обект"

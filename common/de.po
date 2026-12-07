@@ -3608,3 +3608,13 @@ msgid ""
 msgstr ""
 "Beim Zoomen bleibt der ursprüngliche Fokuspunkt "
 "auf dem Bildschirm erhalten"
+
+#  Platforms: Apple, Android
+#  Configured home object
+msgid "Home"
+msgstr "Heimatobjekt"
+
+#  Platforms: Apple, Windows
+#  Select the configured home object
+msgid "Select Home"
+msgstr "Heimatobjekt auswählen"

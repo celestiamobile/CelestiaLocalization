@@ -3590,3 +3590,13 @@ msgid ""
 "Zooming behavior keeping the original focus "
 "location on screen"
 msgstr "Zoom que mantém o ponto de foco original na tela"
+
+#  Platforms: Apple, Android
+#  Configured home object
+msgid "Home"
+msgstr "Objeto inicial"
+
+#  Platforms: Apple, Windows
+#  Select the configured home object
+msgid "Select Home"
+msgstr "Selecionar objeto inicial"

@@ -3574,3 +3574,13 @@ msgid ""
 msgstr ""
 "Приближает/отдаляет выбранную область вместо "
 "центра поля зрения."
+
+#  Platforms: Apple, Android
+#  Configured home object
+msgid "Home"
+msgstr "Домашний объект"
+
+#  Platforms: Apple, Windows
+#  Select the configured home object
+msgid "Select Home"
+msgstr "Выбрать домашний объект"

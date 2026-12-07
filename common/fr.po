@@ -3625,3 +3625,13 @@ msgid ""
 msgstr ""
 "Zoom conservant la position initiale du point "
 "visé à l’écran"
+
+#  Platforms: Apple, Android
+#  Configured home object
+msgid "Home"
+msgstr "Objet d’accueil"
+
+#  Platforms: Apple, Windows
+#  Select the configured home object
+msgid "Select Home"
+msgstr "Sélectionner l’objet d’accueil"
