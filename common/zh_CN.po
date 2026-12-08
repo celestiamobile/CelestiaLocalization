@@ -1000,6 +1000,11 @@ msgstr "启用左摇杆"
 msgid "Enable Right Thumbstick"
 msgstr "启用右摇杆"
 
+#  Platforms: Apple, Android, Windows
+#  Whether a hook add-on is enabled
+msgid "Enabled"
+msgstr "已启用"
+
 #  Platforms: Windows
 #  Template for displaying when end time cannot be correctly formatted by the system
 #, c-format
@@ -3229,6 +3234,10 @@ msgstr "无法获取路径"
 #  Platforms: Apple, Android
 msgid "Unable to uninstall add-on."
 msgstr "无法卸载插件。"
+
+#  Platforms: Windows
+msgid "Unable to update add-on settings."
+msgstr "无法更新插件设置。"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels

@@ -1006,6 +1006,11 @@ msgstr "왼쪽 스틱 활성화"
 msgid "Enable Right Thumbstick"
 msgstr "오른쪽 스틱 활성화"
 
+#  Platforms: Apple, Android, Windows
+#  Whether a hook add-on is enabled
+msgid "Enabled"
+msgstr "활성화"
+
 #  Platforms: Windows
 #  Template for displaying when end time cannot be correctly formatted by the system
 #, c-format
@@ -3252,6 +3257,10 @@ msgstr "경로를 확인할 수 없습니다"
 #  Platforms: Apple, Android
 msgid "Unable to uninstall add-on."
 msgstr "애드온을 제거할 수 없습니다."
+
+#  Platforms: Windows
+msgid "Unable to update add-on settings."
+msgstr "애드온 설정을 업데이트할 수 없습니다."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels

@@ -1002,6 +1002,11 @@ msgstr "左スティックを有効にする"
 msgid "Enable Right Thumbstick"
 msgstr "右スティックを有効にする"
 
+#  Platforms: Apple, Android, Windows
+#  Whether a hook add-on is enabled
+msgid "Enabled"
+msgstr "有効"
+
 #  Platforms: Windows
 #  Template for displaying when end time cannot be correctly formatted by the system
 #, c-format
@@ -3236,6 +3241,10 @@ msgstr "パスを解決できません"
 #  Platforms: Apple, Android
 msgid "Unable to uninstall add-on."
 msgstr "アドオンをアンインストールできません。"
+
+#  Platforms: Windows
+msgid "Unable to update add-on settings."
+msgstr "アドオンの設定を更新できません。"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels

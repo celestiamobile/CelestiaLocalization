@@ -1043,6 +1043,11 @@ msgstr "Abilita la levetta sinistra"
 msgid "Enable Right Thumbstick"
 msgstr "Abilita la levetta destra"
 
+#  Platforms: Apple, Android, Windows
+#  Whether a hook add-on is enabled
+msgid "Enabled"
+msgstr "Abilitato"
+
 #  Platforms: Windows
 #  Template for displaying when end time cannot be correctly formatted by the system
 #, c-format
@@ -3382,6 +3387,10 @@ msgid "Unable to uninstall add-on."
 msgstr ""
 "Impossibile disinstallare il componente "
 "aggiuntivo."
+
+#  Platforms: Windows
+msgid "Unable to update add-on settings."
+msgstr "Impossibile aggiornare le impostazioni del componente aggiuntivo."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels

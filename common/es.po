@@ -1040,6 +1040,11 @@ msgstr "Activar palanca izquierda"
 msgid "Enable Right Thumbstick"
 msgstr "Activar palanca derecha"
 
+#  Platforms: Apple, Android, Windows
+#  Whether a hook add-on is enabled
+msgid "Enabled"
+msgstr "Activado"
+
 #  Platforms: Windows
 #  Template for displaying when end time cannot be correctly formatted by the system
 #, c-format
@@ -3369,6 +3374,10 @@ msgstr "No se puede resolver la ruta"
 #  Platforms: Apple, Android
 msgid "Unable to uninstall add-on."
 msgstr "No se puede desinstalar el complemento."
+
+#  Platforms: Windows
+msgid "Unable to update add-on settings."
+msgstr "No se pueden actualizar las preferencias del complemento."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels

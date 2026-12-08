@@ -1049,6 +1049,11 @@ msgstr "Activer le stick gauche"
 msgid "Enable Right Thumbstick"
 msgstr "Activer le stick droit"
 
+#  Platforms: Apple, Android, Windows
+#  Whether a hook add-on is enabled
+msgid "Enabled"
+msgstr "Activé"
+
 #  Platforms: Windows
 #  Template for displaying when end time cannot be correctly formatted by the system
 #, c-format
@@ -3398,6 +3403,10 @@ msgid "Unable to uninstall add-on."
 msgstr ""
 "Impossible de désinstaller le module "
 "complémentaire."
+
+#  Platforms: Windows
+msgid "Unable to update add-on settings."
+msgstr "Impossible de mettre à jour la configuration du module complémentaire."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels

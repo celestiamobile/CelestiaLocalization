@@ -1037,6 +1037,11 @@ msgstr "Включить левый аналоговый стик"
 msgid "Enable Right Thumbstick"
 msgstr "Включить правый аналоговый стик"
 
+#  Platforms: Apple, Android, Windows
+#  Whether a hook add-on is enabled
+msgid "Enabled"
+msgstr "Включено"
+
 #  Platforms: Windows
 #  Template for displaying when end time cannot be correctly formatted by the system
 #, c-format
@@ -3349,6 +3354,10 @@ msgstr "Не удалось определить путь"
 #  Platforms: Apple, Android
 msgid "Unable to uninstall add-on."
 msgstr "Не удалось удалить дополнение."
+
+#  Platforms: Windows
+msgid "Unable to update add-on settings."
+msgstr "Не удалось обновить настройки дополнения."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels

@@ -999,6 +999,11 @@ msgstr "啟用左搖桿"
 msgid "Enable Right Thumbstick"
 msgstr "啟用右搖桿"
 
+#  Platforms: Apple, Android, Windows
+#  Whether a hook add-on is enabled
+msgid "Enabled"
+msgstr "已啟用"
+
 #  Platforms: Windows
 #  Template for displaying when end time cannot be correctly formatted by the system
 #, c-format
@@ -3229,6 +3234,10 @@ msgstr "無法獲取路徑"
 #  Platforms: Apple, Android
 msgid "Unable to uninstall add-on."
 msgstr "無法解除安裝外掛。"
+
+#  Platforms: Windows
+msgid "Unable to update add-on settings."
+msgstr "無法更新外掛設定。"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels

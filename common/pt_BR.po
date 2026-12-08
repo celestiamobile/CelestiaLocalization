@@ -1047,6 +1047,11 @@ msgstr "Ativar Analógico Esquerdo"
 msgid "Enable Right Thumbstick"
 msgstr "Ativar Analógico Direito"
 
+#  Platforms: Apple, Android, Windows
+#  Whether a hook add-on is enabled
+msgid "Enabled"
+msgstr "Ativado"
+
 #  Platforms: Windows
 #  Template for displaying when end time cannot be correctly formatted by the system
 #, c-format
@@ -3367,6 +3372,10 @@ msgstr "Não foi possível resolver o caminho"
 #  Platforms: Apple, Android
 msgid "Unable to uninstall add-on."
 msgstr "Não foi possível desinstalar o complemento."
+
+#  Platforms: Windows
+msgid "Unable to update add-on settings."
+msgstr "Não foi possível atualizar as configurações do complemento."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
