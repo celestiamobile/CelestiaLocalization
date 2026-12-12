@@ -1744,6 +1744,11 @@ msgstr "낮음"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
+msgid "LS / L3"
+msgstr "LS / L3"
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
 msgid "LT / L2"
 msgstr "LT / L2"
 
@@ -2441,7 +2446,7 @@ msgstr "버그 보고"
 msgid "Reset"
 msgstr "초기화"
 
-#  Platforms: Apple, Android
+#  Platforms: Apple, Android, Windows
 #  Reset celestia.cfg, data directory location
 msgid "Reset to Default"
 msgstr "기본값으로 초기화"
@@ -2534,6 +2539,11 @@ msgid ""
 msgstr ""
 "두 손가락으로 화면을 회전하고 이동합니다. 손가락을 벌리거나 오므려 확대·축소하는 기능은 "
 "계속 사용할 수 있습니다."
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
+msgid "RS / R3"
+msgstr "RS / R3"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button

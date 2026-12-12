@@ -1801,6 +1801,11 @@ msgstr "Baja"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
+msgid "LS / L3"
+msgstr "LS / L3"
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
 msgid "LT / L2"
 msgstr "LT / L2"
 
@@ -2524,7 +2529,7 @@ msgstr "Informar de un error"
 msgid "Reset"
 msgstr "Restablecer"
 
-#  Platforms: Apple, Android
+#  Platforms: Apple, Android, Windows
 #  Reset celestia.cfg, data directory location
 msgid "Reset to Default"
 msgstr "Restablecer valores predeterminados"
@@ -2617,6 +2622,11 @@ msgid ""
 msgstr ""
 "Gira y desplaza la vista con dos dedos. El zoom "
 "con el gesto de pellizco sigue activado."
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
+msgid "RS / R3"
+msgstr "RS / R3"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
@@ -3377,7 +3387,9 @@ msgstr "No se puede desinstalar el complemento."
 
 #  Platforms: Windows
 msgid "Unable to update add-on settings."
-msgstr "No se pueden actualizar las preferencias del complemento."
+msgstr ""
+"No se pueden actualizar las preferencias del "
+"complemento."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels

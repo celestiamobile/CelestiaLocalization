@@ -1725,6 +1725,11 @@ msgstr "Redus"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
+msgid "LS / L3"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
 msgid "LT / L2"
 msgstr ""
 
@@ -2411,7 +2416,7 @@ msgstr ""
 msgid "Reset"
 msgstr ""
 
-#  Platforms: Apple, Android
+#  Platforms: Apple, Android, Windows
 #  Reset celestia.cfg, data directory location
 msgid "Reset to Default"
 msgstr ""
@@ -2501,6 +2506,11 @@ msgstr ""
 msgid ""
 "Rotate and pan with two fingers. Pinch zoom "
 "remains enabled."
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
+msgid "RS / R3"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows

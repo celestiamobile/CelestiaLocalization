@@ -1803,6 +1803,11 @@ msgstr "Ниска"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
+msgid "LS / L3"
+msgstr "LS / L3"
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
 msgid "LT / L2"
 msgstr "LT / L2"
 
@@ -2527,7 +2532,7 @@ msgstr "Докладвай неизправност"
 msgid "Reset"
 msgstr "Нулирай"
 
-#  Platforms: Apple, Android
+#  Platforms: Apple, Android, Windows
 #  Reset celestia.cfg, data directory location
 msgid "Reset to Default"
 msgstr "Възстанови настройките по подразбиране"
@@ -2620,6 +2625,11 @@ msgid ""
 msgstr ""
 "Завъртайте и премествайте изгледа с два пръста. "
 "Мащабирането с щипване остава включено."
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
+msgid "RS / R3"
+msgstr "RS / R3"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button

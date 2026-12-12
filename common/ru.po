@@ -1787,6 +1787,11 @@ msgstr "Низкое"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
+msgid "LS / L3"
+msgstr "LS / L3"
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
 msgid "LT / L2"
 msgstr "LT / L2"
 
@@ -2506,7 +2511,7 @@ msgstr "Сообщить о баге"
 msgid "Reset"
 msgstr "Сбросить"
 
-#  Platforms: Apple, Android
+#  Platforms: Apple, Android, Windows
 #  Reset celestia.cfg, data directory location
 msgid "Reset to Default"
 msgstr "Вернуть настройки по умолчанию"
@@ -2600,6 +2605,11 @@ msgstr ""
 "Поворачивайте и перемещайте вид двумя пальцами. "
 "Масштабирование сведением и разведением пальцев "
 "остаётся доступным."
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
+msgid "RS / R3"
+msgstr "RS / R3"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button

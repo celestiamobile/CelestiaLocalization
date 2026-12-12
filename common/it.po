@@ -1815,6 +1815,11 @@ msgstr "Bassa"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
+msgid "LS / L3"
+msgstr "LS / L3"
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
 msgid "LT / L2"
 msgstr "LT / L2"
 
@@ -2539,7 +2544,7 @@ msgstr "Segnala un errore"
 msgid "Reset"
 msgstr "Ripristina"
 
-#  Platforms: Apple, Android
+#  Platforms: Apple, Android, Windows
 #  Reset celestia.cfg, data directory location
 msgid "Reset to Default"
 msgstr "Ripristina impostazioni predefinite"
@@ -2632,6 +2637,11 @@ msgid ""
 msgstr ""
 "Ruota e sposta la vista con due dita. Lo zoom con "
 "il gesto di pizzicamento rimane attivo."
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
+msgid "RS / R3"
+msgstr "RS / R3"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
@@ -3390,7 +3400,9 @@ msgstr ""
 
 #  Platforms: Windows
 msgid "Unable to update add-on settings."
-msgstr "Impossibile aggiornare le impostazioni del componente aggiuntivo."
+msgstr ""
+"Impossibile aggiornare le impostazioni del "
+"componente aggiuntivo."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels

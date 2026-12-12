@@ -1735,6 +1735,11 @@ msgstr "低"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
+msgid "LS / L3"
+msgstr "LS / L3"
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
 msgid "LT / L2"
 msgstr "LT / L2"
 
@@ -2422,7 +2427,7 @@ msgstr "報告 Bug"
 msgid "Reset"
 msgstr "重置"
 
-#  Platforms: Apple, Android
+#  Platforms: Apple, Android, Windows
 #  Reset celestia.cfg, data directory location
 msgid "Reset to Default"
 msgstr "恢復預設"
@@ -2513,6 +2518,11 @@ msgid ""
 "Rotate and pan with two fingers. Pinch zoom "
 "remains enabled."
 msgstr "使用雙指旋轉和平移視圖。雙指捏合縮放仍然可用。"
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
+msgid "RS / R3"
+msgstr "RS / R3"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button

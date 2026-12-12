@@ -1811,6 +1811,11 @@ msgstr "Gering"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
+msgid "LS / L3"
+msgstr "LS / L3"
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
 msgid "LT / L2"
 msgstr "LT / L2"
 
@@ -2538,7 +2543,7 @@ msgstr "Fehler melden"
 msgid "Reset"
 msgstr "Zurücksetzen"
 
-#  Platforms: Apple, Android
+#  Platforms: Apple, Android, Windows
 #  Reset celestia.cfg, data directory location
 msgid "Reset to Default"
 msgstr "Standardeinstellung wiederherstellen"
@@ -2631,6 +2636,11 @@ msgid ""
 msgstr ""
 "Drehen und verschieben Sie die Ansicht mit zwei "
 "Fingern. Zoomen mit zwei Fingern bleibt aktiviert."
+
+#  Platforms: Apple, Android, Windows
+#  Game controller button
+msgid "RS / R3"
+msgstr "RS / R3"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
@@ -3391,7 +3401,9 @@ msgstr "Add-on konnte nicht deinstalliert werden."
 
 #  Platforms: Windows
 msgid "Unable to update add-on settings."
-msgstr "Add-on-Einstellungen konnten nicht aktualisiert werden."
+msgstr ""
+"Add-on-Einstellungen konnten nicht aktualisiert "
+"werden."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
