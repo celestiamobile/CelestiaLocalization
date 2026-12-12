@@ -3493,11 +3493,6 @@ msgstr ""
 "scripts"
 
 #  Platforms: Apple, Android, Windows
-#  Option to use a spacecraft as cockpit
-msgid "Use as Cockpit"
-msgstr "Utiliser comme cockpit"
-
-#  Platforms: Apple, Android, Windows
 msgid "UTC"
 msgstr "UTC"
 

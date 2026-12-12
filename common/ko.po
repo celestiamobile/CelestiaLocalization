@@ -3343,11 +3343,6 @@ msgid "Use Add-ons and Scripts"
 msgstr "애드온 및 스크립트 사용"
 
 #  Platforms: Apple, Android, Windows
-#  Option to use a spacecraft as cockpit
-msgid "Use as Cockpit"
-msgstr "조종석으로 사용"
-
-#  Platforms: Apple, Android, Windows
 msgid "UTC"
 msgstr "세계표준시"
 

@@ -3476,11 +3476,6 @@ msgid "Use Add-ons and Scripts"
 msgstr "Add-ons und Skripte verwenden"
 
 #  Platforms: Apple, Android, Windows
-#  Option to use a spacecraft as cockpit
-msgid "Use as Cockpit"
-msgstr "Als Cockpit verwenden"
-
-#  Platforms: Apple, Android, Windows
 msgid "UTC"
 msgstr "UTC"
 
