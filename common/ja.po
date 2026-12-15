@@ -206,6 +206,20 @@ msgstr "アドオンの更新は、バージョン1.9.3以降でインストー�
 msgid "Add-ons"
 msgstr "アドオン"
 
+#  Platforms: Android
+#  Auto exposure description
+msgid ""
+"Adjust exposure automatically as the scene "
+"changes."
+msgstr "シーンの変化に応じて露出を自動調整します。"
+
+#  Platforms: Android
+#  Legacy exposure description
+msgid ""
+"Adjust star brightness separately from the rest "
+"of the scene."
+msgstr "恒星の明るさをシーンの他の部分とは別に調整します。"
+
 #  Platforms: Apple
 #  Description for Pinch Zoom setting
 msgid "Adjust view with pinch gestures by changing FOV or distance"
@@ -294,6 +308,11 @@ msgstr "大気"
 #  Astronomical unit
 msgid "au"
 msgstr "天文単位"
+
+#  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Auto"
+msgstr "自動"
 
 #  Platforms: Apple, Android, Windows
 #  Auto mag for star display
@@ -432,6 +451,16 @@ msgstr "カメラ"
 #  Observer control
 msgid "Camera Control"
 msgstr "カメラコントロール"
+
+#  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Camera Exposure (EV)"
+msgstr "カメラの露出（EV）"
+
+#  Platforms: Apple, Android, Windows
+#  Output rendering settings
+msgid "Camera Exposure (Experimental)"
+msgstr "カメラの露出（実験的）"
 
 #  Platforms: Apple
 #  Interaction mode for touch
@@ -1098,6 +1127,16 @@ msgid "Exposure"
 msgstr "露出"
 
 #  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Exposure Compensation (EV)"
+msgstr "露出補正（EV）"
+
+#  Platforms: Windows
+#  Camera exposure setting
+msgid "Exposure Mode"
+msgstr "露出モード"
+
+#  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
 "Extent of the eye PSF glow around bright stars. Lower values widen the glow "
@@ -1440,6 +1479,14 @@ msgid "Horizontal"
 msgstr "地平座標"
 
 #  Platforms: Apple, Android, Windows
+#  Metering rate description
+msgid ""
+"How often to measure scene brightness. Higher "
+"rates detect changes sooner but use more GPU "
+"power."
+msgstr "シーンの明るさを測定する頻度です。高くすると変化をより早く検出できますが、GPU の負荷が増えます。"
+
+#  Platforms: Apple, Android, Windows
 #  Sharing option, image
 msgid "Image"
 msgstr "画像"
@@ -1541,6 +1588,11 @@ msgstr "ISO 8601"
 msgid "Julian Day"
 msgstr "ユリウス日"
 
+#  Platforms: Android
+#  Manual exposure mode description
+msgid "Keep exposure fixed as the scene changes."
+msgstr "シーンが変化しても露出を一定に保ちます。"
+
 #  Platforms: Apple, Android, Windows
 #  Temperature scale
 msgid "Kelvin"
@@ -1633,6 +1685,11 @@ msgstr "詳しく見る…"
 #  Marker
 msgid "Left Arrow"
 msgstr "左矢印(←)"
+
+#  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Legacy"
+msgstr "従来方式"
 
 #  Platforms: Apple
 #, c-format
@@ -1755,6 +1812,11 @@ msgid "Manage Subscription"
 msgstr "サブスクリプションを管理"
 
 #  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Manual"
+msgstr "手動"
+
+#  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Maria (Seas)"
 msgstr "海洋"
@@ -1802,6 +1864,11 @@ msgstr "卓状台地（Mensae）"
 #  Menu button
 msgid "Menu"
 msgstr "メニュー"
+
+#  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Metering Rate (Hz)"
+msgstr "測光頻度（Hz）"
 
 #  Platforms: Apple, Android, Windows
 #  Metric measurement system
@@ -2659,6 +2726,13 @@ msgstr "レイリー散乱とミー散乱のスケールハイトを分離"
 msgid "Serpentes (Serpentine Features)"
 msgstr "蛇行地形（Serpentes）"
 
+#  Platforms: Apple, Android, Windows
+#  Manual exposure description
+msgid ""
+"Set exposure for the entire scene. Each increase "
+"of 1 EV doubles the exposure."
+msgstr "シーン全体の露出を設定します。1 EV 上げるごとに露出は 2 倍になります。"
+
 #  Platforms: Windows
 #  Button to confirm selected simulation time
 msgid "Set Time"
@@ -2900,8 +2974,8 @@ msgid "Square"
 msgstr "正方形(□)"
 
 #  Platforms: Apple, Android, Windows
-msgid "sRGB Rendering (Experimental)"
-msgstr "sRGBレンダリング（実験的）"
+msgid "sRGB Rendering"
+msgstr "sRGBレンダリング"
 
 #  Platforms: Apple, Android, Windows
 msgid "Star Browser"
@@ -3302,6 +3376,13 @@ msgstr "URL"
 #  URL for Use Add-ons and Scripts wiki
 msgid "Use Add-ons and Scripts"
 msgstr "アドオンとスクリプトの使い方"
+
+#  Platforms: Apple, Android, Windows
+#  Exposure compensation description
+msgid ""
+"Use positive values to brighten the automatic "
+"exposure or negative values to darken it."
+msgstr "自動露出時に、正の値で画像を明るくし、負の値で暗くします。"
 
 #  Platforms: Apple, Android, Windows
 msgid "UTC"

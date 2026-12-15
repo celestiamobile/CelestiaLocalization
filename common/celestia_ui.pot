@@ -207,6 +207,20 @@ msgstr ""
 msgid "Add-ons"
 msgstr ""
 
+#  Platforms: Android
+#  Auto exposure description
+msgid ""
+"Adjust exposure automatically as the scene "
+"changes."
+msgstr ""
+
+#  Platforms: Android
+#  Legacy exposure description
+msgid ""
+"Adjust star brightness separately from the rest "
+"of the scene."
+msgstr ""
+
 #  Platforms: Apple
 #  Description for Pinch Zoom setting
 msgid ""
@@ -296,6 +310,11 @@ msgstr ""
 #  Platforms: Apple, Android, Windows
 #  Astronomical unit
 msgid "au"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Auto"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
@@ -433,6 +452,16 @@ msgstr ""
 #  Platforms: Apple, Android
 #  Observer control
 msgid "Camera Control"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Camera Exposure (EV)"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
+#  Output rendering settings
+msgid "Camera Exposure (Experimental)"
 msgstr ""
 
 #  Platforms: Apple
@@ -1112,6 +1141,16 @@ msgid "Exposure"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Exposure Compensation (EV)"
+msgstr ""
+
+#  Platforms: Windows
+#  Camera exposure setting
+msgid "Exposure Mode"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
 "Extent of the eye PSF glow around bright stars. "
@@ -1455,6 +1494,14 @@ msgid "Horizontal"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
+#  Metering rate description
+msgid ""
+"How often to measure scene brightness. Higher "
+"rates detect changes sooner but use more GPU "
+"power."
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
 #  Sharing option, image
 msgid "Image"
 msgstr ""
@@ -1550,6 +1597,11 @@ msgstr ""
 msgid "Julian Day"
 msgstr ""
 
+#  Platforms: Android
+#  Manual exposure mode description
+msgid "Keep exposure fixed as the scene changes."
+msgstr ""
+
 #  Platforms: Apple, Android, Windows
 #  Temperature scale
 msgid "Kelvin"
@@ -1640,6 +1692,11 @@ msgstr ""
 #  Platforms: Apple, Android, Windows
 #  Marker
 msgid "Left Arrow"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Legacy"
 msgstr ""
 
 #  Platforms: Apple
@@ -1763,6 +1820,11 @@ msgid "Manage Subscription"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Manual"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Maria (Seas)"
 msgstr ""
@@ -1809,6 +1871,11 @@ msgstr ""
 #  Platforms: Apple, Android
 #  Menu button
 msgid "Menu"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Metering Rate (Hz)"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
@@ -2679,6 +2746,13 @@ msgstr ""
 msgid "Serpentes (Serpentine Features)"
 msgstr ""
 
+#  Platforms: Apple, Android, Windows
+#  Manual exposure description
+msgid ""
+"Set exposure for the entire scene. Each increase "
+"of 1 EV doubles the exposure."
+msgstr ""
+
 #  Platforms: Windows
 #  Button to confirm selected simulation time
 msgid "Set Time"
@@ -2926,7 +3000,7 @@ msgid "Square"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
-msgid "sRGB Rendering (Experimental)"
+msgid "sRGB Rendering"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
@@ -3333,6 +3407,13 @@ msgstr ""
 #  Platforms: Apple, Android
 #  URL for Use Add-ons and Scripts wiki
 msgid "Use Add-ons and Scripts"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
+#  Exposure compensation description
+msgid ""
+"Use positive values to brighten the automatic "
+"exposure or negative values to darken it."
 msgstr ""
 
 #  Platforms: Apple, Android, Windows

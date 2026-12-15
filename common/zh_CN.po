@@ -206,6 +206,20 @@ msgstr "插件更新仅支持版本 1.9.3 及更高版本安装的插件。"
 msgid "Add-ons"
 msgstr "插件"
 
+#  Platforms: Android
+#  Auto exposure description
+msgid ""
+"Adjust exposure automatically as the scene "
+"changes."
+msgstr "随场景变化自动调整曝光。"
+
+#  Platforms: Android
+#  Legacy exposure description
+msgid ""
+"Adjust star brightness separately from the rest "
+"of the scene."
+msgstr "单独调整恒星亮度，不影响场景的其他部分。"
+
 #  Platforms: Apple
 #  Description for Pinch Zoom setting
 msgid "Adjust view with pinch gestures by changing FOV or distance"
@@ -294,6 +308,11 @@ msgstr "大气"
 #  Astronomical unit
 msgid "au"
 msgstr "天文单位"
+
+#  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Auto"
+msgstr "自动"
 
 #  Platforms: Apple, Android, Windows
 #  Auto mag for star display
@@ -430,6 +449,16 @@ msgstr "镜头"
 #  Observer control
 msgid "Camera Control"
 msgstr "镜头控制"
+
+#  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Camera Exposure (EV)"
+msgstr "相机曝光（EV）"
+
+#  Platforms: Apple, Android, Windows
+#  Output rendering settings
+msgid "Camera Exposure (Experimental)"
+msgstr "相机曝光（实验性）"
 
 #  Platforms: Apple
 #  Interaction mode for touch
@@ -1097,6 +1126,16 @@ msgid "Exposure"
 msgstr "曝光"
 
 #  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Exposure Compensation (EV)"
+msgstr "曝光补偿（EV）"
+
+#  Platforms: Windows
+#  Camera exposure setting
+msgid "Exposure Mode"
+msgstr "曝光模式"
+
+#  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
 "Extent of the eye PSF glow around bright stars. Lower values widen the glow "
@@ -1438,6 +1477,14 @@ msgid "Horizontal"
 msgstr "地平座标系"
 
 #  Platforms: Apple, Android, Windows
+#  Metering rate description
+msgid ""
+"How often to measure scene brightness. Higher "
+"rates detect changes sooner but use more GPU "
+"power."
+msgstr "测量场景亮度的频率。频率越高，检测到变化的速度越快，但 GPU 负载也越高。"
+
+#  Platforms: Apple, Android, Windows
 #  Sharing option, image
 msgid "Image"
 msgstr "图片"
@@ -1539,6 +1586,11 @@ msgstr "ISO 8601"
 msgid "Julian Day"
 msgstr "儒略日"
 
+#  Platforms: Android
+#  Manual exposure mode description
+msgid "Keep exposure fixed as the scene changes."
+msgstr "场景变化时保持曝光不变。"
+
 #  Platforms: Apple, Android, Windows
 #  Temperature scale
 msgid "Kelvin"
@@ -1631,6 +1683,11 @@ msgstr "了解详情…"
 #  Marker
 msgid "Left Arrow"
 msgstr "左箭头"
+
+#  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Legacy"
+msgstr "传统"
 
 #  Platforms: Apple
 #, c-format
@@ -1753,6 +1810,11 @@ msgid "Manage Subscription"
 msgstr "管理订阅"
 
 #  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Manual"
+msgstr "手动"
+
+#  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Maria (Seas)"
 msgstr "海洋"
@@ -1800,6 +1862,11 @@ msgstr "平顶山"
 #  Menu button
 msgid "Menu"
 msgstr "菜单"
+
+#  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Metering Rate (Hz)"
+msgstr "测光频率（Hz）"
 
 #  Platforms: Apple, Android, Windows
 #  Metric measurement system
@@ -2657,6 +2724,13 @@ msgstr "分别设置瑞利和米氏尺度高度"
 msgid "Serpentes (Serpentine Features)"
 msgstr "蛇形地貌"
 
+#  Platforms: Apple, Android, Windows
+#  Manual exposure description
+msgid ""
+"Set exposure for the entire scene. Each increase "
+"of 1 EV doubles the exposure."
+msgstr "设置整个场景的曝光量。每增加 1 EV，曝光量就会翻倍。"
+
 #  Platforms: Windows
 #  Button to confirm selected simulation time
 msgid "Set Time"
@@ -2898,8 +2972,8 @@ msgid "Square"
 msgstr "正方形"
 
 #  Platforms: Apple, Android, Windows
-msgid "sRGB Rendering (Experimental)"
-msgstr "sRGB 渲染（实验性）"
+msgid "sRGB Rendering"
+msgstr "sRGB 渲染"
 
 #  Platforms: Apple, Android, Windows
 msgid "Star Browser"
@@ -3299,6 +3373,13 @@ msgstr "URL"
 #  URL for Use Add-ons and Scripts wiki
 msgid "Use Add-ons and Scripts"
 msgstr "使用插件和脚本"
+
+#  Platforms: Apple, Android, Windows
+#  Exposure compensation description
+msgid ""
+"Use positive values to brighten the automatic "
+"exposure or negative values to darken it."
+msgstr "自动曝光时，正值使画面变亮，负值使画面变暗。"
 
 #  Platforms: Apple, Android, Windows
 msgid "UTC"

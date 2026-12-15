@@ -209,6 +209,20 @@ msgstr ""
 msgid "Add-ons"
 msgstr "Modules complémentaires"
 
+#  Platforms: Android
+#  Auto exposure description
+msgid ""
+"Adjust exposure automatically as the scene "
+"changes."
+msgstr "Adapter automatiquement l’exposition aux changements de la scène."
+
+#  Platforms: Android
+#  Legacy exposure description
+msgid ""
+"Adjust star brightness separately from the rest "
+"of the scene."
+msgstr "Régler la luminosité des étoiles indépendamment du reste de la scène."
+
 #  Platforms: Apple
 #  Description for Pinch Zoom setting
 msgid "Adjust view with pinch gestures by changing FOV or distance"
@@ -298,6 +312,11 @@ msgstr "Atmosphères"
 #  Astronomical unit
 msgid "au"
 msgstr "ua"
+
+#  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Auto"
+msgstr "Automatique"
 
 #  Platforms: Apple, Android, Windows
 #  Auto mag for star display
@@ -439,6 +458,16 @@ msgstr "Caméra"
 #  Observer control
 msgid "Camera Control"
 msgstr "Contrôle de la caméra"
+
+#  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Camera Exposure (EV)"
+msgstr "Exposition de la caméra (EV)"
+
+#  Platforms: Apple, Android, Windows
+#  Output rendering settings
+msgid "Camera Exposure (Experimental)"
+msgstr "Exposition de la caméra (expérimental)"
 
 #  Platforms: Apple
 #  Interaction mode for touch
@@ -1126,6 +1155,16 @@ msgid "Exposure"
 msgstr "Exposition"
 
 #  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Exposure Compensation (EV)"
+msgstr "Correction d’exposition (EV)"
+
+#  Platforms: Windows
+#  Camera exposure setting
+msgid "Exposure Mode"
+msgstr "Mode d’exposition"
+
+#  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
 "Extent of the eye PSF glow around bright stars. Lower values widen the glow "
@@ -1471,6 +1510,14 @@ msgid "Horizontal"
 msgstr "Horizontale"
 
 #  Platforms: Apple, Android, Windows
+#  Metering rate description
+msgid ""
+"How often to measure scene brightness. Higher "
+"rates detect changes sooner but use more GPU "
+"power."
+msgstr "Fréquence de mesure de la luminosité de la scène. Une fréquence plus élevée permet de détecter les changements plus tôt, mais sollicite davantage le processeur graphique."
+
+#  Platforms: Apple, Android, Windows
 #  Sharing option, image
 msgid "Image"
 msgstr "Image"
@@ -1572,6 +1619,11 @@ msgstr "ISO 8601"
 msgid "Julian Day"
 msgstr "Jour julien"
 
+#  Platforms: Android
+#  Manual exposure mode description
+msgid "Keep exposure fixed as the scene changes."
+msgstr "Garder une exposition fixe lorsque la scène change."
+
 #  Platforms: Apple, Android, Windows
 #  Temperature scale
 msgid "Kelvin"
@@ -1664,6 +1716,11 @@ msgstr "En savoir plus…"
 #  Marker
 msgid "Left Arrow"
 msgstr "Flèche vers la gauche"
+
+#  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Legacy"
+msgstr "Classique"
 
 #  Platforms: Apple
 #, c-format
@@ -1786,6 +1843,11 @@ msgid "Manage Subscription"
 msgstr "Gérer l’abonnement"
 
 #  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Manual"
+msgstr "Manuel"
+
+#  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Maria (Seas)"
 msgstr "Mare"
@@ -1833,6 +1895,11 @@ msgstr "Mensae (collines à sommet plat)"
 #  Menu button
 msgid "Menu"
 msgstr "Menu"
+
+#  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Metering Rate (Hz)"
+msgstr "Fréquence de mesure (Hz)"
 
 #  Platforms: Apple, Android, Windows
 #  Metric measurement system
@@ -2715,6 +2782,13 @@ msgstr "Séparer les hauteurs d’échelle de Rayleigh et de Mie"
 msgid "Serpentes (Serpentine Features)"
 msgstr "Serpentes (formations sinueuses)"
 
+#  Platforms: Apple, Android, Windows
+#  Manual exposure description
+msgid ""
+"Set exposure for the entire scene. Each increase "
+"of 1 EV doubles the exposure."
+msgstr "Règle l’exposition de toute la scène. Chaque augmentation de 1 EV double l’exposition."
+
 #  Platforms: Windows
 #  Button to confirm selected simulation time
 msgid "Set Time"
@@ -2962,8 +3036,8 @@ msgid "Square"
 msgstr "Carré"
 
 #  Platforms: Apple, Android, Windows
-msgid "sRGB Rendering (Experimental)"
-msgstr "Rendu sRGB (expérimental)"
+msgid "sRGB Rendering"
+msgstr "Rendu sRGB"
 
 #  Platforms: Apple, Android, Windows
 msgid "Star Browser"
@@ -3379,6 +3453,13 @@ msgstr "URL"
 #  URL for Use Add-ons and Scripts wiki
 msgid "Use Add-ons and Scripts"
 msgstr "Utiliser des modules complémentaires et des scripts"
+
+#  Platforms: Apple, Android, Windows
+#  Exposure compensation description
+msgid ""
+"Use positive values to brighten the automatic "
+"exposure or negative values to darken it."
+msgstr "En exposition automatique, les valeurs positives éclaircissent l’image et les valeurs négatives l’assombrissent."
 
 #  Platforms: Apple, Android, Windows
 msgid "UTC"

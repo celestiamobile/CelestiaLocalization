@@ -205,6 +205,20 @@ msgstr "애드온 업데이트는 버전 1.9.3 이상에서 설치한 애드온�
 msgid "Add-ons"
 msgstr "애드온"
 
+#  Platforms: Android
+#  Auto exposure description
+msgid ""
+"Adjust exposure automatically as the scene "
+"changes."
+msgstr "장면 변화에 따라 노출을 자동으로 조절합니다."
+
+#  Platforms: Android
+#  Legacy exposure description
+msgid ""
+"Adjust star brightness separately from the rest "
+"of the scene."
+msgstr "별의 밝기를 장면의 나머지 부분과 별도로 조절합니다."
+
 #  Platforms: Apple
 #  Description for Pinch Zoom setting
 msgid "Adjust view with pinch gestures by changing FOV or distance"
@@ -293,6 +307,11 @@ msgstr "대기"
 #  Astronomical unit
 msgid "au"
 msgstr "AU"
+
+#  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Auto"
+msgstr "자동"
 
 #  Platforms: Apple, Android, Windows
 #  Auto mag for star display
@@ -431,6 +450,16 @@ msgstr "카메라"
 #  Observer control
 msgid "Camera Control"
 msgstr "카메라 제어"
+
+#  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Camera Exposure (EV)"
+msgstr "카메라 노출(EV)"
+
+#  Platforms: Apple, Android, Windows
+#  Output rendering settings
+msgid "Camera Exposure (Experimental)"
+msgstr "카메라 노출(실험적)"
 
 #  Platforms: Apple
 #  Interaction mode for touch
@@ -1099,6 +1128,16 @@ msgid "Exposure"
 msgstr "노출"
 
 #  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Exposure Compensation (EV)"
+msgstr "노출 보정(EV)"
+
+#  Platforms: Windows
+#  Camera exposure setting
+msgid "Exposure Mode"
+msgstr "노출 모드"
+
+#  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
 "Extent of the eye PSF glow around bright stars. Lower values widen the glow "
@@ -1442,6 +1481,14 @@ msgid "Horizontal"
 msgstr "수평분할"
 
 #  Platforms: Apple, Android, Windows
+#  Metering rate description
+msgid ""
+"How often to measure scene brightness. Higher "
+"rates detect changes sooner but use more GPU "
+"power."
+msgstr "장면의 밝기를 측정하는 빈도입니다. 빈도가 높을수록 변화를 더 빨리 감지하지만 GPU 부하가 커집니다."
+
+#  Platforms: Apple, Android, Windows
 #  Sharing option, image
 msgid "Image"
 msgstr "이미지"
@@ -1543,6 +1590,11 @@ msgstr "ISO 8601"
 msgid "Julian Day"
 msgstr "율리우스일"
 
+#  Platforms: Android
+#  Manual exposure mode description
+msgid "Keep exposure fixed as the scene changes."
+msgstr "장면이 바뀌어도 노출을 일정하게 유지합니다."
+
 #  Platforms: Apple, Android, Windows
 #  Temperature scale
 msgid "Kelvin"
@@ -1635,6 +1687,11 @@ msgstr "자세히 알아보기…"
 #  Marker
 msgid "Left Arrow"
 msgstr "왼쪽화살표(←)"
+
+#  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Legacy"
+msgstr "기존 방식"
 
 #  Platforms: Apple
 #, c-format
@@ -1757,6 +1814,11 @@ msgid "Manage Subscription"
 msgstr "구독 관리"
 
 #  Platforms: Apple, Android, Windows
+#  Exposure mode
+msgid "Manual"
+msgstr "수동"
+
+#  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Maria (Seas)"
 msgstr "바다"
@@ -1804,6 +1866,11 @@ msgstr "정상이 평평한 언덕(Mensae)"
 #  Menu button
 msgid "Menu"
 msgstr "메뉴"
+
+#  Platforms: Apple, Android, Windows
+#  Camera exposure setting
+msgid "Metering Rate (Hz)"
+msgstr "측광 빈도(Hz)"
 
 #  Platforms: Apple, Android, Windows
 #  Metric measurement system
@@ -2661,6 +2728,13 @@ msgstr "레일리 산란과 미 산란의 척도 높이 분리"
 msgid "Serpentes (Serpentine Features)"
 msgstr "구불구불한 지형(Serpentes)"
 
+#  Platforms: Apple, Android, Windows
+#  Manual exposure description
+msgid ""
+"Set exposure for the entire scene. Each increase "
+"of 1 EV doubles the exposure."
+msgstr "장면 전체의 노출을 설정합니다. 1 EV씩 올릴 때마다 노출이 두 배가 됩니다."
+
 #  Platforms: Windows
 #  Button to confirm selected simulation time
 msgid "Set Time"
@@ -2902,8 +2976,8 @@ msgid "Square"
 msgstr "사각형(□)"
 
 #  Platforms: Apple, Android, Windows
-msgid "sRGB Rendering (Experimental)"
-msgstr "sRGB 렌더링(실험적)"
+msgid "sRGB Rendering"
+msgstr "sRGB 렌더링"
 
 #  Platforms: Apple, Android, Windows
 msgid "Star Browser"
@@ -3305,6 +3379,13 @@ msgstr "URL"
 #  URL for Use Add-ons and Scripts wiki
 msgid "Use Add-ons and Scripts"
 msgstr "애드온 및 스크립트 사용"
+
+#  Platforms: Apple, Android, Windows
+#  Exposure compensation description
+msgid ""
+"Use positive values to brighten the automatic "
+"exposure or negative values to darken it."
+msgstr "자동 노출에서 양수로 설정하면 화면이 밝아지고 음수로 설정하면 어두워집니다."
 
 #  Platforms: Apple, Android, Windows
 msgid "UTC"
