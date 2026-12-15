@@ -1,8 +1,6 @@
-#
 # Copyright (C) 2023-present Celestia Development Team
 # This file is distributed under the same license as the celestia package.
 #
-
 #, fuzzy
 msgid ""
 msgstr ""
@@ -156,9 +154,8 @@ msgstr "%s 中需要包含一個檔名"
 #  Platforms: Apple, Android, Windows
 #  Shadow resolution setting footnote
 msgid ""
-"A value of 0 disables self-shadowing. Higher "
-"values produce sharper shadows at a greater "
-"performance cost."
+"A value of 0 disables self-shadowing. Higher values produce sharper shadows "
+"at a greater performance cost."
 msgstr "數值為 0 時停用自陰影。數值越大，陰影越銳利，但效能開銷也越大。"
 
 #  Platforms: Apple, Android, Windows
@@ -199,8 +196,8 @@ msgstr "外掛更新"
 #  Platforms: Apple, Android
 #  Hint for requirement for updating add-ons.
 msgid ""
-"Add-on updates are only supported for add-ons "
-"installed on version 1.9.3 or above."
+"Add-on updates are only supported for add-ons installed on version 1.9.3 or "
+"above."
 msgstr "外掛更新僅支援版本 1.9.3 及更高版本安裝的外掛。"
 
 #  Platforms: Apple, Android
@@ -210,9 +207,7 @@ msgstr "外掛"
 
 #  Platforms: Apple
 #  Description for Pinch Zoom setting
-msgid ""
-"Adjust view with pinch gestures by changing FOV "
-"or distance"
+msgid "Adjust view with pinch gestures by changing FOV or distance"
 msgstr "使用捏拉手勢調整視場角或距離"
 
 #  Platforms: Apple, Android, Windows
@@ -247,8 +242,8 @@ msgstr "環境光"
 
 #  Platforms: Apple, Android
 msgid ""
-"An external screen is connected, do you want to "
-"display Celestia on the external screen?"
+"An external screen is connected, do you want to display Celestia on the "
+"external screen?"
 msgstr "檢測到已連線新的螢幕，您是否想在外接螢幕上顯示 Celestia ？"
 
 #  Platforms: Apple
@@ -394,8 +389,8 @@ msgstr "最亮的恆星（絕對星等）"
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
-"Brightness multiplier applied to every star, "
-"extending the visible magnitude limit."
+"Brightness multiplier applied to every star, extending the visible magnitude"
+" limit."
 msgstr "套用於所有恆星的亮度倍率，會延伸可見星等極限。"
 
 #  Platforms: Apple, Android, Windows
@@ -411,13 +406,10 @@ msgstr "按鈕"
 #  Platforms: Apple, Android
 #  Message on support project card
 msgid ""
-"By subscribing to Celestia PLUS, you directly "
-"support the developers and keep this project "
-"alive. You'll also receive timely feedback on "
-"feature requests and bug reports!"
-msgstr ""
-"訂閱 Celestia "
-"PLUS，您將直接支援開發團隊，保持該專案的活力。您還將收到有關功能請求和錯誤報告的及時反饋！"
+"By subscribing to Celestia PLUS, you directly support the developers and "
+"keep this project alive. You'll also receive timely feedback on feature "
+"requests and bug reports!"
+msgstr "訂閱 Celestia PLUS，您將直接支援開發團隊，保持該專案的活力。您還將收到有關功能請求和錯誤報告的及時反饋！"
 
 #  Platforms: Apple, Android
 msgid "c (lightspeed)"
@@ -496,14 +488,11 @@ msgstr "Celestia 截圖"
 
 #  Platforms: Android
 msgid ""
-"Celestia will exit and perform migration the next "
-"time it is opened. Target directory will be "
-"replaced with content in the current directory. "
-"The current directory will be cleared after the "
-"content is copied. Future add-ons will be "
-"downloaded to the target directory. This "
-"operation cannot be undone, so please ensure you "
-"make a backup before you proceed."
+"Celestia will exit and perform migration the next time it is opened. Target "
+"directory will be replaced with content in the current directory. The "
+"current directory will be cleared after the content is copied. Future add-"
+"ons will be downloaded to the target directory. This operation cannot be "
+"undone, so please ensure you make a backup before you proceed."
 msgstr ""
 "Celestia "
 "將會退出並在下一次啟動時進行資料遷移。目標資料夾中的內容會被替換成當前使用的資料夾的內容。當前資料夾在其內容被複製後刪除。新的外掛會被下載到目標資料夾中。這個操作無法撤銷，請在繼續之前確保你進行了資料備份。"
@@ -531,9 +520,7 @@ msgstr "修改"
 
 #  Platforms: Windows
 #  Data location settings restart notice
-msgid ""
-"Changes to data location settings take effect "
-"after a restart."
+msgid "Changes to data location settings take effect after a restart."
 msgstr "資料位置設定的變更會在重啟後生效。"
 
 #  Platforms: Windows
@@ -548,16 +535,12 @@ msgstr "語言設定的變更會在重啟後生效。"
 
 #  Platforms: Windows
 #  Selection sensitivity setting restart notice
-msgid ""
-"Changes to sensitivity take effect after a "
-"restart."
+msgid "Changes to sensitivity take effect after a restart."
 msgstr "靈敏度設定的變更會在重啟後生效。"
 
 #  Platforms: Apple, Android, Windows
 #  Output rendering settings footnote
-msgid ""
-"Changes to sRGB rendering take effect after a "
-"restart."
+msgid "Changes to sRGB rendering take effect after a restart."
 msgstr "sRGB 渲染的變更會在重啟後生效。"
 
 #  Platforms: Apple, Android, Windows
@@ -575,9 +558,7 @@ msgid "Chasmata (Canyons)"
 msgstr "峽谷"
 
 #  Platforms: Apple, Android
-msgid ""
-"Choose one of the plans below to get access to "
-"all the features."
+msgid "Choose one of the plans below to get access to all the features."
 msgstr "選擇其中一個方案以獲取所有功能。"
 
 #  Platforms: Apple, Android, Windows
@@ -656,8 +637,8 @@ msgstr "恭喜，您擁有 Celestia PLUS"
 #  Platforms: Apple, Android
 #  Purchase success message with restart guidance
 msgid ""
-"Congratulations, you are a Celestia PLUS user. "
-"Restart Celestia for your purchase to take effect."
+"Congratulations, you are a Celestia PLUS user. Restart Celestia for your "
+"purchase to take effect."
 msgstr "恭喜，您擁有 Celestia PLUS。請重新啟動 Celestia，讓您的購買生效。"
 
 #  Platforms: Apple, Android, Windows
@@ -923,8 +904,7 @@ msgstr "拖拽把手"
 
 #  Platforms: Apple, Android, Windows
 msgid ""
-"Dragging behavior based on change of pick rays "
-"instead of screen coordinates"
+"Dragging behavior based on change of pick rays instead of screen coordinates"
 msgstr "拖拽行為基於拾取射線而非螢幕座標變化"
 
 #  Platforms: Apple, Android, Windows
@@ -1005,7 +985,8 @@ msgid "Enabled"
 msgstr "已啟用"
 
 #  Platforms: Windows
-#  Template for displaying when end time cannot be correctly formatted by the system
+#  Template for displaying when end time cannot be correctly formatted by the
+# system
 #, c-format
 msgid "End Julian day: %s"
 msgstr "結束儒略日：%s"
@@ -1073,9 +1054,7 @@ msgid "Error Loading Data"
 msgstr "載入資料錯誤"
 
 #  Platforms: Apple, Android, Windows
-msgid ""
-"Error loading data, fallback to original "
-"configuration."
+msgid "Error loading data, fallback to original configuration."
 msgstr "載入資料失敗，嘗試載入預設配置。"
 
 #  Platforms: Apple, Android, Windows
@@ -1119,8 +1098,8 @@ msgstr "曝光"
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
-"Extent of the eye PSF glow around bright stars. "
-"Lower values widen the glow at higher GPU cost."
+"Extent of the eye PSF glow around bright stars. Lower values widen the glow "
+"at higher GPU cost."
 msgstr "亮星周圍的眼睛點擴散函數輝光範圍。數值越小，輝光越大，GPU 開銷也越高。"
 
 #  Platforms: Android
@@ -1240,9 +1219,7 @@ msgid "Flight Mode"
 msgstr "飛航模式"
 
 #  Platforms: Apple, Android, Windows
-msgid ""
-"Flight mode decides how you move around in "
-"Celestia. Learn more…"
+msgid "Flight mode decides how you move around in Celestia. Learn more…"
 msgstr "飛航模式決定您在 Celestia 的移動方式。瞭解詳情⋯"
 
 #  Platforms: Apple, Android, Windows
@@ -1397,6 +1374,11 @@ msgstr "知道了"
 msgid "Grids"
 msgstr "格子"
 
+#  Platforms: Apple
+#  Fallback navigation title for a guide
+msgid "Guide"
+msgstr "指南"
+
 #  Platforms: Windows
 #  Grids, labels, orbits, markers
 msgid "Guides"
@@ -1417,6 +1399,7 @@ msgid "Has rings"
 msgstr "存在星環"
 
 #  Platforms: Apple, Android, Windows
+#  Navigation title for help
 msgid "Help"
 msgstr "說明"
 
@@ -1638,7 +1621,8 @@ msgid "LB / L1"
 msgstr "LB / L1"
 
 #  Platforms: Apple, Android, Windows
-#  Text for the link in Flight mode decides how you move around in Celestia. Learn more…
+#  Text for the link in Flight mode decides how you move around in Celestia.
+# Learn more…
 msgid "Learn more…"
 msgstr "瞭解詳情⋯"
 
@@ -1866,9 +1850,8 @@ msgstr "更多操作"
 
 #  Platforms: Apple, Windows
 msgid ""
-"Mouse cursor is warped to the location when the "
-"dragging starts. Only effective when the cursor "
-"is hidden during dragging"
+"Mouse cursor is warped to the location when the dragging starts. Only "
+"effective when the cursor is hidden during dragging"
 msgstr "拖拽開始時滑鼠游標會被傳送到當前位置。僅在拖拽時隱藏游標的情況下生效"
 
 #  Platforms: Apple, Android
@@ -1913,6 +1896,11 @@ msgstr "新資料夾"
 msgid "New name"
 msgstr "新名稱"
 
+#  Platforms: Apple
+#  Fallback navigation title for news
+msgid "News"
+msgstr "新聞"
+
 #  Platforms: Apple, Android
 #  Archive for updates and featured content
 msgid "News Archive"
@@ -1923,9 +1911,7 @@ msgid "Night Lights"
 msgstr "夜間照明"
 
 #  Platforms: Apple, Android, Windows
-msgid ""
-"No eclipse is found for the given object in the "
-"time range"
+msgid "No eclipse is found for the given object in the time range"
 msgstr "對於給定天體和時間段未找到日月食"
 
 #  Platforms: Apple, Android, Windows
@@ -1964,24 +1950,22 @@ msgstr "通知"
 #  Platforms: Apple, Android
 #  Push notification denied state explanation
 msgid ""
-"Notifications are turned off for Celestia. Enable "
-"them in System Settings to subscribe to updates."
+"Notifications are turned off for Celestia. Enable them in System Settings to"
+" subscribe to updates."
 msgstr "Celestia 的通知已關閉。請在系統設定中啟用通知以訂閱更新。"
 
 #  Platforms: Apple, Android, Windows
 #  Atmosphere segment count setting description
 msgid ""
-"Number of segments used to integrate atmospheric "
-"scattering. Higher values improve quality at a "
-"greater performance cost."
+"Number of segments used to integrate atmospheric scattering. Higher values "
+"improve quality at a greater performance cost."
 msgstr "用於積分大氣散射的分段數。數值越高，品質越好，但效能開銷也越大。"
 
 #  Platforms: Apple, Android, Windows
 #  Cloud segment count setting description
 msgid ""
-"Number of segments used to render clouds. Higher "
-"values improve quality at a greater performance "
-"cost."
+"Number of segments used to render clouds. Higher values improve quality at a"
+" greater performance cost."
 msgstr "用於渲染雲層的分段數。數值越高，品質越好，但效能開銷也越大。"
 
 #  Platforms: Apple, Android, Windows
@@ -2092,7 +2076,8 @@ msgid "Organize Bookmarks…"
 msgstr "管理書籤⋯"
 
 #  Platforms: Apple, Android, Windows
-#  Other location labels; Android/iOS, Other objects to choose from in Eclipse Finder
+#  Other location labels; Android/iOS, Other objects to choose from in Eclipse
+# Finder
 msgid "Other"
 msgstr "其他"
 
@@ -2189,31 +2174,25 @@ msgstr "請選擇一個天體。"
 
 #  Platforms: Apple, Android, Windows
 #  Default email body for feature suggestion
-msgid ""
-"Please describe the feature you want to see in "
-"Celestia."
+msgid "Please describe the feature you want to see in Celestia."
 msgstr "請描述您希望在 Celestia 中看到的功能。"
 
 #  Platforms: Apple, Android, Windows
 #  Default email body for bug report
-msgid ""
-"Please describe the issue and repro steps, if "
-"known."
+msgid "Please describe the issue and repro steps, if known."
 msgstr "請描述您看到的問題，如果您知道如何復現此問題，請描述復現方法。"
 
 #  Platforms: Android
 #  Custom config/data directory path have to be under a specific path
 #, c-format
-msgid ""
-"Please ensure that you have selected a path under "
-"%s."
+msgid "Please ensure that you have selected a path under %s."
 msgstr "請確保您選擇的路徑在%s下。"
 
 #  Platforms: Apple, Android
 #  Encountered error while checking updates, possible recovery instruction.
 msgid ""
-"Please ensure you have a valid Celestia PLUS "
-"subscription or check again later."
+"Please ensure you have a valid Celestia PLUS subscription or check again "
+"later."
 msgstr "請確保您擁有有效的 Celestia PLUS 訂閱，或稍後再試。"
 
 #  Platforms: Apple
@@ -2287,14 +2266,13 @@ msgstr "原行星雲"
 
 #  Platforms: Android
 msgid ""
-"Purchase will be available immediately. "
-"Subscription will be automatically renewed and "
-"you will be charged the price listed here each "
-"year (for Yearly), each month (for Monthly), or "
-"each week (for Weekly). Cancel at anytime in "
-"Subscriptions on Google Play."
+"Purchase will be available immediately. Subscription will be automatically "
+"renewed and you will be charged the price listed here each year (for "
+"Yearly), each month (for Monthly), or each week (for Weekly). Cancel at "
+"anytime in Subscriptions on Google Play."
 msgstr ""
-"付款將立即生效。訂閱會在每月（月付），每年（年付）或者每週（週付）會自動續費，價格如上所示。您可以在任意時間在 Google Play 的訂閱頁面取消訂閱。"
+"付款將立即生效。訂閱會在每月（月付），每年（年付）或者每週（週付）會自動續費，價格如上所示。您可以在任意時間在 Google Play "
+"的訂閱頁面取消訂閱。"
 
 #  Platforms: Apple, Android, Windows
 #  Rendering quality settings
@@ -2335,9 +2313,8 @@ msgstr "實時"
 #  Platforms: Apple, Android
 #  Push notification opt-in dialog message
 msgid ""
-"Receive notifications about featured add-ons and "
-"the latest news. You can change which kinds you "
-"receive in Settings."
+"Receive notifications about featured add-ons and the latest news. You can "
+"change which kinds you receive in Settings."
 msgstr "接收有關精選外掛和最新資訊的通知。您可以在設定中更改要接收的通知型別。"
 
 #  Platforms: Apple, Android, Windows
@@ -2356,8 +2333,8 @@ msgstr "參考標記"
 
 #  Platforms: Apple, Android
 msgid ""
-"Reference vectors are only visible for the "
-"current selected solar system object."
+"Reference vectors are only visible for the current selected solar system "
+"object."
 msgstr "參考向量只對當前選中的太陽系天體有效。"
 
 #  Platforms: Apple, Android, Windows
@@ -2514,9 +2491,7 @@ msgid "Roll Right"
 msgstr "Roll Right"
 
 #  Platforms: Apple, Android
-msgid ""
-"Rotate and pan with two fingers. Pinch zoom "
-"remains enabled."
+msgid "Rotate and pan with two fingers. Pinch zoom remains enabled."
 msgstr "使用雙指旋轉和平移視圖。雙指捏合縮放仍然可用。"
 
 #  Platforms: Apple, Android, Windows
@@ -2652,7 +2627,8 @@ msgid "Select your destination:"
 msgstr "選擇您的目標:"
 
 #  Platforms: Windows
-#  Error message, the time in the picker is considered out of range by the system
+#  Error message, the time in the picker is considered out of range by the
+# system
 msgid "Selected time is out of range."
 msgstr "選定的時間超出範圍。"
 
@@ -2714,9 +2690,7 @@ msgstr "陰影解析度"
 
 #  Platforms: Apple, Android, Windows
 #  Change requires a restart
-msgid ""
-"Shadow resolution changes take effect after a "
-"restart."
+msgid "Shadow resolution changes take effect after a restart."
 msgstr "陰影解析度的變更會在重啟後生效。"
 
 #  Platforms: Apple, Android, Windows
@@ -2727,6 +2701,26 @@ msgstr "陰影"
 #  Platforms: Apple, Android
 msgid "Share"
 msgstr "分享"
+
+#  Platforms: Apple, Android
+#  Share a screenshot
+msgid "Share Image"
+msgstr "分享圖片"
+
+#  Platforms: Apple, Android
+#  Share a screenshot with a transparent background
+msgid "Share Transparent PNG"
+msgstr "分享透明 PNG"
+
+#  Platforms: Apple, Android
+#  Share the current view URL
+msgid "Share URL"
+msgstr "分享 URL"
+
+#  Platforms: Android
+#  Menu for sharing images or a URL
+msgid "Sharing Options"
+msgstr "分享選項"
 
 #  Platforms: Apple, Android, Windows
 #  Reference vector
@@ -2840,15 +2834,13 @@ msgstr " 線性平滑"
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
-"Soft upper limit on per-star peak irradiance to "
-"prevent bloom saturation."
+"Soft upper limit on per-star peak irradiance to prevent bloom saturation."
 msgstr "對單顆恆星峰值輻照度的軟上限，以防止輝光飽和。"
 
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
-"Soft-clips dim stars below this multiple of the "
-"perceptual visibility floor."
+"Soft-clips dim stars below this multiple of the perceptual visibility floor."
 msgstr "對低於該可視感知下限倍數的暗弱恆星進行軟裁剪。"
 
 #  Platforms: Apple, Android, Windows
@@ -2862,9 +2854,7 @@ msgid "Solar System"
 msgstr "太陽系"
 
 #  Platforms: Apple, Android
-msgid ""
-"Some configurations will take effect after a "
-"restart."
+msgid "Some configurations will take effect after a restart."
 msgstr "一些配置將在重啟後生效。"
 
 #  Platforms: Apple, Android, Windows
@@ -2933,7 +2923,8 @@ msgid "Stars with Planets"
 msgstr "有行星的恆星"
 
 #  Platforms: Windows
-#  Template for displaying when start time cannot be correctly formatted by the system
+#  Template for displaying when start time cannot be correctly formatted by
+# the system
 #, c-format
 msgid "Start Julian day: %s"
 msgstr "開始儒略日：%s"
@@ -2995,16 +2986,12 @@ msgstr "支援該專案"
 
 #  Platforms: Apple
 #  Hint shown the first time the toolbar is hidden in a right-to-left layout
-msgid ""
-"Swipe inward from the left edge of the screen to "
-"show the toolbar."
+msgid "Swipe inward from the left edge of the screen to show the toolbar."
 msgstr "從螢幕左邊緣向內滑動以顯示工具欄。"
 
 #  Platforms: Apple
 #  Hint shown the first time the toolbar is hidden in a left-to-right layout
-msgid ""
-"Swipe inward from the right edge of the screen to "
-"show the toolbar."
+msgid "Swipe inward from the right edge of the screen to show the toolbar."
 msgstr "從螢幕右邊緣向內滑動以顯示工具欄。"
 
 #  Platforms: Apple, Android
@@ -3036,8 +3023,8 @@ msgstr "點選中央"
 
 #  Platforms: Apple, Android
 msgid ""
-"Tap the mode button on the sidebar to switch "
-"between object mode and camera mode."
+"Tap the mode button on the sidebar to switch between object mode and camera "
+"mode."
 msgstr "輕按邊欄的模式按鈕以在相對天體模式和相機模式之間切換。"
 
 #  Platforms: Apple, Android, Windows
@@ -3076,17 +3063,13 @@ msgstr "紋理"
 #  Platforms: Android
 #  Hint shown the first time the toolbar is hidden
 msgid ""
-"The toolbar is hidden. Press your device's Back "
-"button to show the toolbar again. If you use "
-"gesture navigation, swipe inward from either side "
-"of the screen instead."
-msgstr ""
-"工具欄已隱藏。按下裝置的返回按鈕即可再次顯示工具欄。如果使用手勢導覽，請從螢幕左邊緣或右邊緣向內滑動。"
+"The toolbar is hidden. Press your device's Back button to show the toolbar "
+"again. If you use gesture navigation, swipe inward from either side of the "
+"screen instead."
+msgstr "工具欄已隱藏。按下裝置的返回按鈕即可再次顯示工具欄。如果使用手勢導覽，請從螢幕左邊緣或右邊緣向內滑動。"
 
 #  Platforms: Apple, Android, Windows
-msgid ""
-"This add-on is not compatible with this version "
-"of Celestia."
+msgid "This add-on is not compatible with this version of Celestia."
 msgstr "此外掛與目前版本的 Celestia 不相容。"
 
 #  Platforms: Android
@@ -3094,17 +3077,13 @@ msgid "This feature is not supported."
 msgstr "不支援的功能"
 
 #  Platforms: Apple, Android
-msgid ""
-"This feature is only available to Celestia PLUS "
-"users."
+msgid "This feature is only available to Celestia PLUS users."
 msgstr "需要開通 Celestia PLUS 使用此功能"
 
 #  Platforms: Apple, Android, Windows
 #  Alert message for scripts requesting system access
 msgid ""
-"This script requests permission to read/write "
-"files and execute external programs. Allowing "
-"this can be dangerous.\n"
+"This script requests permission to read/write files and execute external programs. Allowing this can be dangerous.\n"
 "Do you trust the script and want to allow this?"
 msgstr ""
 "此指令碼請求訪問許可權以讀取/寫入檔案和執行外部程式。允許此操作可能會有危險。\n"
@@ -3143,15 +3122,16 @@ msgstr "有色照明飽和度"
 
 #  Platforms: Apple, Android, Windows
 msgid ""
-"Tinted illumination saturation setting is only "
-"effective with Blackbody star colors."
+"Tinted illumination saturation setting is only effective with Blackbody star"
+" colors."
 msgstr "有色照明飽和度設定僅在黑體恆星色彩時生效。"
 
 #  Platforms: Apple, Android
-#  Alert message for requiring Celestia PLUS to access add-ons that are related to an object
+#  Alert message for requiring Celestia PLUS to access add-ons that are
+# related to an object
 msgid ""
-"To access related add-ons, you need to have an "
-"active Celestia PLUS subscription."
+"To access related add-ons, you need to have an active Celestia PLUS "
+"subscription."
 msgstr "需要開通 Celestia PLUS 訪問相關外掛。"
 
 #  Platforms: Apple, Android
@@ -3398,9 +3378,8 @@ msgstr "歡迎使用Celestia"
 #  Platforms: Android
 #  Warning text for using virtual display in Celestia
 msgid ""
-"Wireless displays can sometimes stay 'active' "
-"after disconnecting. If casting fails, please "
-"check the FAQ."
+"Wireless displays can sometimes stay 'active' after disconnecting. If "
+"casting fails, please check the FAQ."
 msgstr "無線顯示器在斷開連線後有時會保持'啟用'狀態。如果投屏失敗，請檢視常見問題。"
 
 #  Platforms: Apple, Android, Windows
@@ -3447,7 +3426,8 @@ msgid "YYYY MMM DD HH:MM:SS TZ"
 msgstr "YYYY MMM DD HH:MM:SS TZ"
 
 #  Platforms: Apple, Android
-#  Zoom in/out in Camera Control, this changes the relative distance to the object
+#  Zoom in/out in Camera Control, this changes the relative distance to the
+# object
 msgid "Zoom (Distance)"
 msgstr "縮放（距離）"
 
@@ -3460,7 +3440,5 @@ msgid "Zoom Out"
 msgstr "縮小"
 
 #  Platforms: Apple, Android, Windows
-msgid ""
-"Zooming behavior keeping the original focus "
-"location on screen"
+msgid "Zooming behavior keeping the original focus location on screen"
 msgstr "縮放過程中保持焦點在螢幕上的位置"

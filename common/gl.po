@@ -1393,6 +1393,11 @@ msgstr ""
 msgid "Grids"
 msgstr "Grella"
 
+#  Platforms: Apple
+#  Fallback navigation title for a guide
+msgid "Guide"
+msgstr ""
+
 #  Platforms: Windows
 #  Grids, labels, orbits, markers
 msgid "Guides"
@@ -1413,6 +1418,7 @@ msgid "Has rings"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
+#  Navigation title for help
 msgid "Help"
 msgstr "Axuda"
 
@@ -1902,6 +1908,11 @@ msgstr "Novo Cartafol…"
 #  Enter new name for a bookmark node
 msgid "New name"
 msgstr "Novo Nome"
+
+#  Platforms: Apple
+#  Fallback navigation title for news
+msgid "News"
+msgstr ""
 
 #  Platforms: Apple, Android
 #  Archive for updates and featured content
@@ -2715,6 +2726,26 @@ msgstr ""
 
 #  Platforms: Apple, Android
 msgid "Share"
+msgstr ""
+
+#  Platforms: Apple, Android
+#  Share a screenshot
+msgid "Share Image"
+msgstr ""
+
+#  Platforms: Apple, Android
+#  Share a screenshot with a transparent background
+msgid "Share Transparent PNG"
+msgstr ""
+
+#  Platforms: Apple, Android
+#  Share the current view URL
+msgid "Share URL"
+msgstr ""
+
+#  Platforms: Android
+#  Menu for sharing images or a URL
+msgid "Sharing Options"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
