@@ -209,6 +209,13 @@ msgstr ""
 msgid "Add-ons"
 msgstr "Modules complémentaires"
 
+#  Platforms: Apple, Android, Windows
+#  Bloom strength description
+msgid ""
+"Adds a glow around bright objects. Set to 0 to "
+"turn it off or 1 to show only the glow."
+msgstr "Ajoute un halo autour des objets lumineux. Réglez la valeur sur 0 pour le désactiver ou sur 1 pour afficher uniquement le halo."
+
 #  Platforms: Android
 #  Auto exposure description
 msgid ""
@@ -387,6 +394,11 @@ msgstr "Corps noir avec illuminant E"
 #  PSF star setting
 msgid "Bloom Compactness"
 msgstr "Compacité du halo"
+
+#  Platforms: Apple, Android, Windows
+#  Output rendering setting
+msgid "Bloom Strength"
+msgstr "Intensité du halo"
 
 #  Platforms: Apple, Android
 #  Bold font style

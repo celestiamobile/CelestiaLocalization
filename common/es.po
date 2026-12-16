@@ -209,6 +209,13 @@ msgstr ""
 msgid "Add-ons"
 msgstr "Complementos"
 
+#  Platforms: Apple, Android, Windows
+#  Bloom strength description
+msgid ""
+"Adds a glow around bright objects. Set to 0 to "
+"turn it off or 1 to show only the glow."
+msgstr "Añade un resplandor alrededor de los objetos brillantes. Usa 0 para desactivarlo o 1 para mostrar solo el resplandor."
+
 #  Platforms: Android
 #  Auto exposure description
 msgid ""
@@ -389,6 +396,11 @@ msgstr "Cuerpo negro con iluminante E"
 #  PSF star setting
 msgid "Bloom Compactness"
 msgstr "Compacidad del resplandor"
+
+#  Platforms: Apple, Android, Windows
+#  Output rendering setting
+msgid "Bloom Strength"
+msgstr "Intensidad del resplandor"
 
 #  Platforms: Apple, Android
 #  Bold font style

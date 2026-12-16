@@ -210,6 +210,13 @@ msgstr ""
 msgid "Add-ons"
 msgstr "Добавки"
 
+#  Platforms: Apple, Android, Windows
+#  Bloom strength description
+msgid ""
+"Adds a glow around bright objects. Set to 0 to "
+"turn it off or 1 to show only the glow."
+msgstr "Добавя сияние около ярките обекти. Задайте 0, за да го изключите, или 1, за да виждате само сиянието."
+
 #  Platforms: Android
 #  Auto exposure description
 msgid ""
@@ -389,6 +396,11 @@ msgstr "Чернотелен излъчвател E"
 #  PSF star setting
 msgid "Bloom Compactness"
 msgstr "Плътност на сиянието"
+
+#  Platforms: Apple, Android, Windows
+#  Output rendering setting
+msgid "Bloom Strength"
+msgstr "Сила на сиянието"
 
 #  Platforms: Apple, Android
 #  Bold font style

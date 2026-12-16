@@ -205,6 +205,13 @@ msgstr "애드온 업데이트는 버전 1.9.3 이상에서 설치한 애드온�
 msgid "Add-ons"
 msgstr "애드온"
 
+#  Platforms: Apple, Android, Windows
+#  Bloom strength description
+msgid ""
+"Adds a glow around bright objects. Set to 0 to "
+"turn it off or 1 to show only the glow."
+msgstr "밝은 천체 주변에 빛 번짐 효과를 추가합니다. 0으로 설정하면 효과가 꺼지고 1로 설정하면 빛 번짐만 표시됩니다."
+
 #  Platforms: Android
 #  Auto exposure description
 msgid ""
@@ -382,6 +389,11 @@ msgstr "흑체(표준 광원 E)"
 #  PSF star setting
 msgid "Bloom Compactness"
 msgstr "블룸 집중도"
+
+#  Platforms: Apple, Android, Windows
+#  Output rendering setting
+msgid "Bloom Strength"
+msgstr "블룸 강도"
 
 #  Platforms: Apple, Android
 #  Bold font style

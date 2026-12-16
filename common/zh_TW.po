@@ -205,6 +205,13 @@ msgstr "外掛更新僅支援版本 1.9.3 及更高版本安裝的外掛。"
 msgid "Add-ons"
 msgstr "外掛"
 
+#  Platforms: Apple, Android, Windows
+#  Bloom strength description
+msgid ""
+"Adds a glow around bright objects. Set to 0 to "
+"turn it off or 1 to show only the glow."
+msgstr "在明亮物體周圍加入輝光。設為 0 可關閉輝光，設為 1 則只顯示輝光。"
+
 #  Platforms: Android
 #  Auto exposure description
 msgid ""
@@ -382,6 +389,11 @@ msgstr "黑體（E 光源）"
 #  PSF star setting
 msgid "Bloom Compactness"
 msgstr "輝光緊緻度"
+
+#  Platforms: Apple, Android, Windows
+#  Output rendering setting
+msgid "Bloom Strength"
+msgstr "輝光強度"
 
 #  Platforms: Apple, Android
 #  Bold font style
