@@ -590,13 +590,6 @@ msgid ""
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
-#  Output rendering settings footnote
-msgid ""
-"Changes to sRGB rendering take effect after a "
-"restart."
-msgstr ""
-
-#  Platforms: Apple, Android, Windows
 #  Location labels
 msgid "Chaos (Chaotic Terrain)"
 msgstr ""
@@ -1157,7 +1150,7 @@ msgstr ""
 msgid "Exposure Compensation (EV)"
 msgstr ""
 
-#  Platforms: Windows
+#  Platforms: Apple, Android, Windows
 #  Camera exposure setting
 msgid "Exposure Mode"
 msgstr ""
@@ -2175,7 +2168,7 @@ msgstr ""
 msgid "Other"
 msgstr ""
 
-#  Platforms: Apple, Android, Windows
+#  Platforms: Apple, Android
 #  Output rendering settings
 msgid "Output"
 msgstr ""
@@ -2670,6 +2663,13 @@ msgid "Script Control"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows
+#  Alert title for script text requests
+#  Title for a script requesting text input
+#  Title for script text input
+msgid "Script Input"
+msgstr ""
+
+#  Platforms: Apple, Android, Windows
 #  Setting for replacing scripts or running them concurrently
 msgid "Script Run Mode"
 msgstr ""
@@ -3009,10 +3009,6 @@ msgstr ""
 #  Platforms: Apple, Android, Windows
 #  Marker
 msgid "Square"
-msgstr ""
-
-#  Platforms: Apple, Android, Windows
-msgid "sRGB Rendering"
 msgstr ""
 
 #  Platforms: Apple, Android, Windows

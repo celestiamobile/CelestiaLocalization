@@ -1,6 +1,8 @@
+#
 # Copyright (C) 2023-present Celestia Development Team
 # This file is distributed under the same license as the celestia package.
 #
+
 #, fuzzy
 msgid ""
 msgstr ""
@@ -154,9 +156,12 @@ msgstr "%s에 파일 이름이 필요합니다"
 #  Platforms: Apple, Android, Windows
 #  Shadow resolution setting footnote
 msgid ""
-"A value of 0 disables self-shadowing. Higher values produce sharper shadows "
-"at a greater performance cost."
-msgstr "0으로 설정하면 자체 그림자가 비활성화됩니다. 값이 클수록 그림자가 선명해지지만 처리 부하가 증가합니다."
+"A value of 0 disables self-shadowing. Higher "
+"values produce sharper shadows at a greater "
+"performance cost."
+msgstr ""
+"0으로 설정하면 자체 그림자가 비활성화됩니다. 값이 클수록 그림자가 선명해지지만 처리 "
+"부하가 증가합니다."
 
 #  Platforms: Apple, Android, Windows
 #  About Celestia
@@ -196,8 +201,8 @@ msgstr "애드온 업데이트"
 #  Platforms: Apple, Android
 #  Hint for requirement for updating add-ons.
 msgid ""
-"Add-on updates are only supported for add-ons installed on version 1.9.3 or "
-"above."
+"Add-on updates are only supported for add-ons "
+"installed on version 1.9.3 or above."
 msgstr "애드온 업데이트는 버전 1.9.3 이상에서 설치한 애드온에만 지원됩니다."
 
 #  Platforms: Apple, Android
@@ -210,7 +215,9 @@ msgstr "애드온"
 msgid ""
 "Adds a glow around bright objects. Set to 0 to "
 "turn it off or 1 to show only the glow."
-msgstr "밝은 천체 주변에 빛 번짐 효과를 추가합니다. 0으로 설정하면 효과가 꺼지고 1로 설정하면 빛 번짐만 표시됩니다."
+msgstr ""
+"밝은 천체 주변에 빛 번짐 효과를 추가합니다. 0으로 설정하면 효과가 꺼지고 1로 "
+"설정하면 빛 번짐만 표시됩니다."
 
 #  Platforms: Android
 #  Auto exposure description
@@ -228,7 +235,9 @@ msgstr "별의 밝기를 장면의 나머지 부분과 별도로 조절합니다
 
 #  Platforms: Apple
 #  Description for Pinch Zoom setting
-msgid "Adjust view with pinch gestures by changing FOV or distance"
+msgid ""
+"Adjust view with pinch gestures by changing FOV "
+"or distance"
 msgstr "핀치 동작으로 시야각 또는 거리를 변경하여 화면 조정"
 
 #  Platforms: Apple, Android, Windows
@@ -263,8 +272,8 @@ msgstr "주변빛"
 
 #  Platforms: Apple, Android
 msgid ""
-"An external screen is connected, do you want to display Celestia on the "
-"external screen?"
+"An external screen is connected, do you want to "
+"display Celestia on the external screen?"
 msgstr "외부 디스플레이가 연결되었습니다. 외부 디스플레이에 Celestia를 표시하시겠습니까?"
 
 #  Platforms: Apple
@@ -420,8 +429,8 @@ msgstr "가장 밝은 항성(절대 등급)"
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
-"Brightness multiplier applied to every star, extending the visible magnitude"
-" limit."
+"Brightness multiplier applied to every star, "
+"extending the visible magnitude limit."
 msgstr "모든 항성에 적용되는 밝기 배율로, 표시 가능한 한계 등급을 확장합니다."
 
 #  Platforms: Apple, Android, Windows
@@ -437,12 +446,14 @@ msgstr "버튼"
 #  Platforms: Apple, Android
 #  Message on support project card
 msgid ""
-"By subscribing to Celestia PLUS, you directly support the developers and "
-"keep this project alive. You'll also receive timely feedback on feature "
-"requests and bug reports!"
+"By subscribing to Celestia PLUS, you directly "
+"support the developers and keep this project "
+"alive. You'll also receive timely feedback on "
+"feature requests and bug reports!"
 msgstr ""
-"Celestia PLUS를 구독하면 개발자를 직접 지원하고 프로젝트가 계속 이어질 수 있도록 도울 수 있습니다. 기능 요청과 버그 보고에"
-" 대한 신속한 피드백도 받을 수 있습니다!"
+"Celestia PLUS를 구독하면 개발자를 직접 지원하고 프로젝트가 계속 이어질 수 "
+"있도록 도울 수 있습니다. 기능 요청과 버그 보고에 대한 신속한 피드백도 받을 수 "
+"있습니다!"
 
 #  Platforms: Apple, Android
 msgid "c (lightspeed)"
@@ -531,15 +542,19 @@ msgstr "Celestia 스크린샷"
 
 #  Platforms: Android
 msgid ""
-"Celestia will exit and perform migration the next time it is opened. Target "
-"directory will be replaced with content in the current directory. The "
-"current directory will be cleared after the content is copied. Future add-"
-"ons will be downloaded to the target directory. This operation cannot be "
-"undone, so please ensure you make a backup before you proceed."
+"Celestia will exit and perform migration the next "
+"time it is opened. Target directory will be "
+"replaced with content in the current directory. "
+"The current directory will be cleared after the "
+"content is copied. Future add-ons will be "
+"downloaded to the target directory. This "
+"operation cannot be undone, so please ensure you "
+"make a backup before you proceed."
 msgstr ""
-"Celestia가 종료되며 다음 실행 시 데이터를 이전합니다. 대상 디렉터리의 내용은 현재 디렉터리의 내용으로 대체됩니다. 복사가 끝나면"
-" 현재 디렉터리의 내용은 삭제됩니다. 이후 애드온은 대상 디렉터리에 다운로드됩니다. 이 작업은 되돌릴 수 없으므로 진행하기 전에 반드시 "
-"백업하세요."
+"Celestia가 종료되며 다음 실행 시 데이터를 이전합니다. 대상 디렉터리의 내용은 "
+"현재 디렉터리의 내용으로 대체됩니다. 복사가 끝나면 현재 디렉터리의 내용은 삭제됩니다. "
+"이후 애드온은 대상 디렉터리에 다운로드됩니다. 이 작업은 되돌릴 수 없으므로 진행하기 "
+"전에 반드시 백업하세요."
 
 #  Platforms: Apple, Android, Windows
 #  Temperature scale
@@ -564,7 +579,9 @@ msgstr "변경"
 
 #  Platforms: Windows
 #  Data location settings restart notice
-msgid "Changes to data location settings take effect after a restart."
+msgid ""
+"Changes to data location settings take effect "
+"after a restart."
 msgstr "데이터 위치 설정 변경 사항은 다시 시작한 후 적용됩니다."
 
 #  Platforms: Windows
@@ -579,13 +596,10 @@ msgstr "언어 변경 사항은 다시 시작한 후 적용됩니다."
 
 #  Platforms: Windows
 #  Selection sensitivity setting restart notice
-msgid "Changes to sensitivity take effect after a restart."
+msgid ""
+"Changes to sensitivity take effect after a "
+"restart."
 msgstr "감도 변경 사항은 다시 시작한 후 적용됩니다."
-
-#  Platforms: Apple, Android, Windows
-#  Output rendering settings footnote
-msgid "Changes to sRGB rendering take effect after a restart."
-msgstr "sRGB 렌더링 변경 사항은 다시 시작한 후 적용됩니다."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
@@ -602,7 +616,9 @@ msgid "Chasmata (Canyons)"
 msgstr "협곡(Chasmata)"
 
 #  Platforms: Apple, Android
-msgid "Choose one of the plans below to get access to all the features."
+msgid ""
+"Choose one of the plans below to get access to "
+"all the features."
 msgstr "아래 요금제 중 하나를 선택하면 모든 기능을 이용할 수 있습니다."
 
 #  Platforms: Apple, Android, Windows
@@ -681,9 +697,11 @@ msgstr "축하합니다. Celestia PLUS 사용자가 되셨습니다"
 #  Platforms: Apple, Android
 #  Purchase success message with restart guidance
 msgid ""
-"Congratulations, you are a Celestia PLUS user. Restart Celestia for your "
-"purchase to take effect."
-msgstr "축하합니다. Celestia PLUS 사용자가 되셨습니다. 구매 내용을 적용하려면 Celestia를 다시 시작하세요."
+"Congratulations, you are a Celestia PLUS user. "
+"Restart Celestia for your purchase to take effect."
+msgstr ""
+"축하합니다. Celestia PLUS 사용자가 되셨습니다. 구매 내용을 적용하려면 "
+"Celestia를 다시 시작하세요."
 
 #  Platforms: Apple, Android, Windows
 msgid "Constellations"
@@ -948,7 +966,8 @@ msgstr "드래그 핸들"
 
 #  Platforms: Apple, Android, Windows
 msgid ""
-"Dragging behavior based on change of pick rays instead of screen coordinates"
+"Dragging behavior based on change of pick rays "
+"instead of screen coordinates"
 msgstr "화면 좌표 대신 선택 광선의 변화에 따라 드래그"
 
 #  Platforms: Apple, Android, Windows
@@ -1029,8 +1048,7 @@ msgid "Enabled"
 msgstr "활성화"
 
 #  Platforms: Windows
-#  Template for displaying when end time cannot be correctly formatted by the
-# system
+#  Template for displaying when end time cannot be correctly formatted by the system
 #, c-format
 msgid "End Julian day: %s"
 msgstr "종료 율리우스일: %s"
@@ -1098,7 +1116,9 @@ msgid "Error Loading Data"
 msgstr "데이터 로드 오류"
 
 #  Platforms: Apple, Android, Windows
-msgid "Error loading data, fallback to original configuration."
+msgid ""
+"Error loading data, fallback to original "
+"configuration."
 msgstr "데이터 로드 중 오류가 발생하여 원래 설정으로 되돌립니다."
 
 #  Platforms: Apple, Android, Windows
@@ -1144,7 +1164,7 @@ msgstr "노출"
 msgid "Exposure Compensation (EV)"
 msgstr "노출 보정(EV)"
 
-#  Platforms: Windows
+#  Platforms: Apple, Android, Windows
 #  Camera exposure setting
 msgid "Exposure Mode"
 msgstr "노출 모드"
@@ -1152,11 +1172,11 @@ msgstr "노출 모드"
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
-"Extent of the eye PSF glow around bright stars. Lower values widen the glow "
-"at higher GPU cost."
+"Extent of the eye PSF glow around bright stars. "
+"Lower values widen the glow at higher GPU cost."
 msgstr ""
-"밝은 항성 주변에 나타나는 눈의 점 확산 함수(PSF)에 의한 빛 번짐 범위입니다. 값이 낮을수록 빛 번짐이 넓어지지만 GPU 부하가 "
-"증가합니다."
+"밝은 항성 주변에 나타나는 눈의 점 확산 함수(PSF)에 의한 빛 번짐 범위입니다. 값이 "
+"낮을수록 빛 번짐이 넓어지지만 GPU 부하가 증가합니다."
 
 #  Platforms: Android
 #  Section header text for settings
@@ -1275,7 +1295,9 @@ msgid "Flight Mode"
 msgstr "비행 모드"
 
 #  Platforms: Apple, Android, Windows
-msgid "Flight mode decides how you move around in Celestia. Learn more…"
+msgid ""
+"Flight mode decides how you move around in "
+"Celestia. Learn more…"
 msgstr "비행 모드는 Celestia에서 이동하는 방식을 결정합니다. 자세히 알아보기…"
 
 #  Platforms: Apple, Android, Windows
@@ -1498,7 +1520,9 @@ msgid ""
 "How often to measure scene brightness. Higher "
 "rates detect changes sooner but use more GPU "
 "power."
-msgstr "장면의 밝기를 측정하는 빈도입니다. 빈도가 높을수록 변화를 더 빨리 감지하지만 GPU 부하가 커집니다."
+msgstr ""
+"장면의 밝기를 측정하는 빈도입니다. 빈도가 높을수록 변화를 더 빨리 감지하지만 GPU "
+"부하가 커집니다."
 
 #  Platforms: Apple, Android, Windows
 #  Sharing option, image
@@ -1690,8 +1714,7 @@ msgid "LB / L1"
 msgstr "LB / L1"
 
 #  Platforms: Apple, Android, Windows
-#  Text for the link in Flight mode decides how you move around in Celestia.
-# Learn more…
+#  Text for the link in Flight mode decides how you move around in Celestia. Learn more…
 msgid "Learn more…"
 msgstr "자세히 알아보기…"
 
@@ -1934,8 +1957,9 @@ msgstr "추가 작업"
 
 #  Platforms: Apple, Windows
 msgid ""
-"Mouse cursor is warped to the location when the dragging starts. Only "
-"effective when the cursor is hidden during dragging"
+"Mouse cursor is warped to the location when the "
+"dragging starts. Only effective when the cursor "
+"is hidden during dragging"
 msgstr "마우스 커서를 드래그 시작 위치로 되돌립니다. 드래그 중 커서를 숨긴 경우에만 적용됩니다"
 
 #  Platforms: Apple, Android
@@ -1995,7 +2019,9 @@ msgid "Night Lights"
 msgstr "야간 조명"
 
 #  Platforms: Apple, Android, Windows
-msgid "No eclipse is found for the given object in the time range"
+msgid ""
+"No eclipse is found for the given object in the "
+"time range"
 msgstr "지정한 기간에 해당 천체에서 일어나는 식을 찾지 못했습니다"
 
 #  Platforms: Apple, Android, Windows
@@ -2034,23 +2060,31 @@ msgstr "알림"
 #  Platforms: Apple, Android
 #  Push notification denied state explanation
 msgid ""
-"Notifications are turned off for Celestia. Enable them in System Settings to"
-" subscribe to updates."
-msgstr "Celestia 알림이 꺼져 있습니다. 업데이트 소식을 받으려면 시스템 설정에서 알림을 켜세요."
+"Notifications are turned off for Celestia. Enable "
+"them in System Settings to subscribe to updates."
+msgstr ""
+"Celestia 알림이 꺼져 있습니다. 업데이트 소식을 받으려면 시스템 설정에서 알림을 "
+"켜세요."
 
 #  Platforms: Apple, Android, Windows
 #  Atmosphere segment count setting description
 msgid ""
-"Number of segments used to integrate atmospheric scattering. Higher values "
-"improve quality at a greater performance cost."
-msgstr "대기 산란을 적분하는 데 사용하는 분할 수입니다. 값이 클수록 품질이 향상되지만 처리 부하가 증가합니다."
+"Number of segments used to integrate atmospheric "
+"scattering. Higher values improve quality at a "
+"greater performance cost."
+msgstr ""
+"대기 산란을 적분하는 데 사용하는 분할 수입니다. 값이 클수록 품질이 향상되지만 처리 "
+"부하가 증가합니다."
 
 #  Platforms: Apple, Android, Windows
 #  Cloud segment count setting description
 msgid ""
-"Number of segments used to render clouds. Higher values improve quality at a"
-" greater performance cost."
-msgstr "구름 렌더링에 사용하는 분할 수입니다. 값이 클수록 품질이 향상되지만 처리 부하가 증가합니다."
+"Number of segments used to render clouds. Higher "
+"values improve quality at a greater performance "
+"cost."
+msgstr ""
+"구름 렌더링에 사용하는 분할 수입니다. 값이 클수록 품질이 향상되지만 처리 부하가 "
+"증가합니다."
 
 #  Platforms: Apple, Android, Windows
 #  In eclipse finder, object to find eclipse with, or in go to
@@ -2160,12 +2194,11 @@ msgid "Organize Bookmarks…"
 msgstr "북마크 구성"
 
 #  Platforms: Apple, Android, Windows
-#  Other location labels; Android/iOS, Other objects to choose from in Eclipse
-# Finder
+#  Other location labels; Android/iOS, Other objects to choose from in Eclipse Finder
 msgid "Other"
 msgstr "기타"
 
-#  Platforms: Apple, Android, Windows
+#  Platforms: Apple, Android
 #  Output rendering settings
 msgid "Output"
 msgstr "출력"
@@ -2258,25 +2291,31 @@ msgstr "천체를 선택하세요."
 
 #  Platforms: Apple, Android, Windows
 #  Default email body for feature suggestion
-msgid "Please describe the feature you want to see in Celestia."
+msgid ""
+"Please describe the feature you want to see in "
+"Celestia."
 msgstr "Celestia에 추가되었으면 하는 기능을 설명해 주세요."
 
 #  Platforms: Apple, Android, Windows
 #  Default email body for bug report
-msgid "Please describe the issue and repro steps, if known."
+msgid ""
+"Please describe the issue and repro steps, if "
+"known."
 msgstr "문제와 알고 계신 재현 단계를 설명해 주세요."
 
 #  Platforms: Android
 #  Custom config/data directory path have to be under a specific path
 #, c-format
-msgid "Please ensure that you have selected a path under %s."
+msgid ""
+"Please ensure that you have selected a path under "
+"%s."
 msgstr "%s 아래의 경로를 선택했는지 확인하세요."
 
 #  Platforms: Apple, Android
 #  Encountered error while checking updates, possible recovery instruction.
 msgid ""
-"Please ensure you have a valid Celestia PLUS subscription or check again "
-"later."
+"Please ensure you have a valid Celestia PLUS "
+"subscription or check again later."
 msgstr "Celestia PLUS 구독이 유효한지 확인하거나 나중에 다시 확인하세요."
 
 #  Platforms: Apple
@@ -2350,13 +2389,16 @@ msgstr "원시행성상성운"
 
 #  Platforms: Android
 msgid ""
-"Purchase will be available immediately. Subscription will be automatically "
-"renewed and you will be charged the price listed here each year (for "
-"Yearly), each month (for Monthly), or each week (for Weekly). Cancel at "
-"anytime in Subscriptions on Google Play."
+"Purchase will be available immediately. "
+"Subscription will be automatically renewed and "
+"you will be charged the price listed here each "
+"year (for Yearly), each month (for Monthly), or "
+"each week (for Weekly). Cancel at anytime in "
+"Subscriptions on Google Play."
 msgstr ""
-"구매 후 즉시 이용할 수 있습니다. 구독은 자동으로 갱신되며 연간 요금제는 매년, 월간 요금제는 매월, 주간 요금제는 매주 여기에 표시된"
-" 요금이 청구됩니다. Google Play의 구독 메뉴에서 언제든지 취소할 수 있습니다."
+"구매 후 즉시 이용할 수 있습니다. 구독은 자동으로 갱신되며 연간 요금제는 매년, 월간 "
+"요금제는 매월, 주간 요금제는 매주 여기에 표시된 요금이 청구됩니다. Google "
+"Play의 구독 메뉴에서 언제든지 취소할 수 있습니다."
 
 #  Platforms: Apple, Android, Windows
 #  Rendering quality settings
@@ -2397,9 +2439,12 @@ msgstr "실시간"
 #  Platforms: Apple, Android
 #  Push notification opt-in dialog message
 msgid ""
-"Receive notifications about featured add-ons and the latest news. You can "
-"change which kinds you receive in Settings."
-msgstr "추천 애드온과 최신 소식에 대한 알림을 받으세요. 받을 알림의 종류는 설정에서 변경할 수 있습니다."
+"Receive notifications about featured add-ons and "
+"the latest news. You can change which kinds you "
+"receive in Settings."
+msgstr ""
+"추천 애드온과 최신 소식에 대한 알림을 받으세요. 받을 알림의 종류는 설정에서 변경할 수 "
+"있습니다."
 
 #  Platforms: Apple, Android, Windows
 msgid "Recent Searches"
@@ -2417,8 +2462,8 @@ msgstr "벡터 참조"
 
 #  Platforms: Apple, Android
 msgid ""
-"Reference vectors are only visible for the current selected solar system "
-"object."
+"Reference vectors are only visible for the "
+"current selected solar system object."
 msgstr "참조 벡터는 현재 선택된 태양계 천체에 대해서만 표시됩니다."
 
 #  Platforms: Apple, Android, Windows
@@ -2575,8 +2620,12 @@ msgid "Roll Right"
 msgstr "오른쪽으로 기울이기"
 
 #  Platforms: Apple, Android
-msgid "Rotate and pan with two fingers. Pinch zoom remains enabled."
-msgstr "두 손가락으로 화면을 회전하고 이동합니다. 손가락을 벌리거나 오므려 확대·축소하는 기능은 계속 사용할 수 있습니다."
+msgid ""
+"Rotate and pan with two fingers. Pinch zoom "
+"remains enabled."
+msgstr ""
+"두 손가락으로 화면을 회전하고 이동합니다. 손가락을 벌리거나 오므려 확대·축소하는 기능은 "
+"계속 사용할 수 있습니다."
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
@@ -2651,6 +2700,13 @@ msgid "Script Control"
 msgstr "스크립트 제어"
 
 #  Platforms: Apple, Android, Windows
+#  Alert title for script text requests
+#  Title for a script requesting text input
+#  Title for script text input
+msgid "Script Input"
+msgstr "스크립트 입력"
+
+#  Platforms: Apple, Android, Windows
 #  Setting for replacing scripts or running them concurrently
 msgid "Script Run Mode"
 msgstr "스크립트 실행 모드"
@@ -2711,8 +2767,7 @@ msgid "Select your destination:"
 msgstr "목적지를 선택하세요:"
 
 #  Platforms: Windows
-#  Error message, the time in the picker is considered out of range by the
-# system
+#  Error message, the time in the picker is considered out of range by the system
 msgid "Selected time is out of range."
 msgstr "선택한 시간이 범위를 벗어났습니다."
 
@@ -2781,7 +2836,9 @@ msgstr "그림자 해상도"
 
 #  Platforms: Apple, Android, Windows
 #  Change requires a restart
-msgid "Shadow resolution changes take effect after a restart."
+msgid ""
+"Shadow resolution changes take effect after a "
+"restart."
 msgstr "그림자 해상도 변경 사항은 다시 시작한 후 적용됩니다."
 
 #  Platforms: Apple, Android, Windows
@@ -2925,13 +2982,15 @@ msgstr "부드러운 선"
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
-"Soft upper limit on per-star peak irradiance to prevent bloom saturation."
+"Soft upper limit on per-star peak irradiance to "
+"prevent bloom saturation."
 msgstr "블룸 포화를 방지하기 위한 항성별 최대 복사 조도의 완만한 상한입니다."
 
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
-"Soft-clips dim stars below this multiple of the perceptual visibility floor."
+"Soft-clips dim stars below this multiple of the "
+"perceptual visibility floor."
 msgstr "지각 가능한 최소 밝기에 이 배수를 곱한 값보다 어두운 항성을 완만하게 클리핑합니다."
 
 #  Platforms: Apple, Android, Windows
@@ -2945,7 +3004,9 @@ msgid "Solar System"
 msgstr "태양계"
 
 #  Platforms: Apple, Android
-msgid "Some configurations will take effect after a restart."
+msgid ""
+"Some configurations will take effect after a "
+"restart."
 msgstr "일부 설정은 다시 시작한 후 적용됩니다."
 
 #  Platforms: Apple, Android, Windows
@@ -2988,10 +3049,6 @@ msgid "Square"
 msgstr "사각형(□)"
 
 #  Platforms: Apple, Android, Windows
-msgid "sRGB Rendering"
-msgstr "sRGB 렌더링"
-
-#  Platforms: Apple, Android, Windows
 msgid "Star Browser"
 msgstr "천체브라우저"
 
@@ -3014,8 +3071,7 @@ msgid "Stars with Planets"
 msgstr "행성이 있는 항성"
 
 #  Platforms: Windows
-#  Template for displaying when start time cannot be correctly formatted by
-# the system
+#  Template for displaying when start time cannot be correctly formatted by the system
 #, c-format
 msgid "Start Julian day: %s"
 msgstr "시작 율리우스일: %s"
@@ -3077,12 +3133,16 @@ msgstr "프로젝트 후원"
 
 #  Platforms: Apple
 #  Hint shown the first time the toolbar is hidden in a right-to-left layout
-msgid "Swipe inward from the left edge of the screen to show the toolbar."
+msgid ""
+"Swipe inward from the left edge of the screen to "
+"show the toolbar."
 msgstr "화면 왼쪽 가장자리에서 안쪽으로 스와이프하면 도구 모음이 표시됩니다."
 
 #  Platforms: Apple
 #  Hint shown the first time the toolbar is hidden in a left-to-right layout
-msgid "Swipe inward from the right edge of the screen to show the toolbar."
+msgid ""
+"Swipe inward from the right edge of the screen to "
+"show the toolbar."
 msgstr "화면 오른쪽 가장자리에서 안쪽으로 스와이프하면 도구 모음이 표시됩니다."
 
 #  Platforms: Apple, Android
@@ -3114,8 +3174,8 @@ msgstr "화면 가운데 탭"
 
 #  Platforms: Apple, Android
 msgid ""
-"Tap the mode button on the sidebar to switch between object mode and camera "
-"mode."
+"Tap the mode button on the sidebar to switch "
+"between object mode and camera mode."
 msgstr "사이드바의 모드 버튼을 탭하여 천체 모드와 카메라 모드를 전환하세요."
 
 #  Platforms: Apple, Android, Windows
@@ -3154,15 +3214,18 @@ msgstr "텍스처"
 #  Platforms: Android
 #  Hint shown the first time the toolbar is hidden
 msgid ""
-"The toolbar is hidden. Press your device's Back button to show the toolbar "
-"again. If you use gesture navigation, swipe inward from either side of the "
-"screen instead."
+"The toolbar is hidden. Press your device's Back "
+"button to show the toolbar again. If you use "
+"gesture navigation, swipe inward from either side "
+"of the screen instead."
 msgstr ""
-"도구 모음이 숨겨져 있습니다. 다시 표시하려면 기기의 뒤로 버튼을 누르세요. 제스처 탐색을 사용하는 경우에는 화면 왼쪽 또는 오른쪽 "
-"가장자리에서 안쪽으로 스와이프하세요."
+"도구 모음이 숨겨져 있습니다. 다시 표시하려면 기기의 뒤로 버튼을 누르세요. 제스처 "
+"탐색을 사용하는 경우에는 화면 왼쪽 또는 오른쪽 가장자리에서 안쪽으로 스와이프하세요."
 
 #  Platforms: Apple, Android, Windows
-msgid "This add-on is not compatible with this version of Celestia."
+msgid ""
+"This add-on is not compatible with this version "
+"of Celestia."
 msgstr "이 애드온은 현재 버전의 Celestia와 호환되지 않습니다."
 
 #  Platforms: Android
@@ -3170,16 +3233,21 @@ msgid "This feature is not supported."
 msgstr "지원되지 않는 기능입니다."
 
 #  Platforms: Apple, Android
-msgid "This feature is only available to Celestia PLUS users."
+msgid ""
+"This feature is only available to Celestia PLUS "
+"users."
 msgstr "이 기능은 Celestia PLUS 사용자만 이용할 수 있습니다."
 
 #  Platforms: Apple, Android, Windows
 #  Alert message for scripts requesting system access
 msgid ""
-"This script requests permission to read/write files and execute external programs. Allowing this can be dangerous.\n"
+"This script requests permission to read/write "
+"files and execute external programs. Allowing "
+"this can be dangerous.\n"
 "Do you trust the script and want to allow this?"
 msgstr ""
-"이 스크립트가 파일 읽기/쓰기 및 외부 프로그램 실행 권한을 요청합니다. 이를 허용하면 위험할 수 있습니다.\n"
+"이 스크립트가 파일 읽기/쓰기 및 외부 프로그램 실행 권한을 요청합니다. 이를 허용하면 "
+"위험할 수 있습니다.\n"
 "이 스크립트를 신뢰하며 권한을 허용하시겠습니까?"
 
 #  Platforms: Apple, Android, Windows
@@ -3215,16 +3283,15 @@ msgstr "조명 색상 채도"
 
 #  Platforms: Apple, Android, Windows
 msgid ""
-"Tinted illumination saturation setting is only effective with Blackbody star"
-" colors."
+"Tinted illumination saturation setting is only "
+"effective with Blackbody star colors."
 msgstr "조명 색상 채도 설정은 항성 색상을 흑체로 설정한 경우에만 적용됩니다."
 
 #  Platforms: Apple, Android
-#  Alert message for requiring Celestia PLUS to access add-ons that are
-# related to an object
+#  Alert message for requiring Celestia PLUS to access add-ons that are related to an object
 msgid ""
-"To access related add-ons, you need to have an active Celestia PLUS "
-"subscription."
+"To access related add-ons, you need to have an "
+"active Celestia PLUS subscription."
 msgstr "관련 애드온을 이용하려면 활성 Celestia PLUS 구독이 필요합니다."
 
 #  Platforms: Apple, Android
@@ -3478,10 +3545,12 @@ msgstr "Celestia에 오신 것을 환영합니다"
 #  Platforms: Android
 #  Warning text for using virtual display in Celestia
 msgid ""
-"Wireless displays can sometimes stay 'active' after disconnecting. If "
-"casting fails, please check the FAQ."
+"Wireless displays can sometimes stay 'active' "
+"after disconnecting. If casting fails, please "
+"check the FAQ."
 msgstr ""
-"무선 디스플레이는 연결을 해제한 후에도 '활성' 상태로 남아 있을 수 있습니다. 캐스팅에 실패하면 자주 묻는 질문을 확인하세요."
+"무선 디스플레이는 연결을 해제한 후에도 '활성' 상태로 남아 있을 수 있습니다. 캐스팅에 "
+"실패하면 자주 묻는 질문을 확인하세요."
 
 #  Platforms: Apple, Android, Windows
 #  Marker
@@ -3527,8 +3596,7 @@ msgid "YYYY MMM DD HH:MM:SS TZ"
 msgstr "YYYY MMM DD HH:MM:SS TZ"
 
 #  Platforms: Apple, Android
-#  Zoom in/out in Camera Control, this changes the relative distance to the
-# object
+#  Zoom in/out in Camera Control, this changes the relative distance to the object
 msgid "Zoom (Distance)"
 msgstr "확대/축소(거리)"
 
@@ -3541,5 +3609,7 @@ msgid "Zoom Out"
 msgstr "축소"
 
 #  Platforms: Apple, Android, Windows
-msgid "Zooming behavior keeping the original focus location on screen"
+msgid ""
+"Zooming behavior keeping the original focus "
+"location on screen"
 msgstr "화면의 원래 초점 위치를 유지하며 확대/축소"

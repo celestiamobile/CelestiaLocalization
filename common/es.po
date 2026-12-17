@@ -1,6 +1,8 @@
+#
 # Copyright (C) 2023-present Celestia Development Team
 # This file is distributed under the same license as the celestia package.
 #
+
 #, fuzzy
 msgid ""
 msgstr ""
@@ -154,11 +156,13 @@ msgstr "Se necesita un nombre de archivo para %s"
 #  Platforms: Apple, Android, Windows
 #  Shadow resolution setting footnote
 msgid ""
-"A value of 0 disables self-shadowing. Higher values produce sharper shadows "
-"at a greater performance cost."
+"A value of 0 disables self-shadowing. Higher "
+"values produce sharper shadows at a greater "
+"performance cost."
 msgstr ""
-"Un valor de 0 desactiva las sombras propias. Los valores más altos producen "
-"sombras más nítidas a costa de un mayor consumo de recursos."
+"Un valor de 0 desactiva las sombras propias. Los "
+"valores más altos producen sombras más nítidas a "
+"costa de un mayor consumo de recursos."
 
 #  Platforms: Apple, Android, Windows
 #  About Celestia
@@ -198,11 +202,11 @@ msgstr "Actualizaciones de complementos"
 #  Platforms: Apple, Android
 #  Hint for requirement for updating add-ons.
 msgid ""
-"Add-on updates are only supported for add-ons installed on version 1.9.3 or "
-"above."
+"Add-on updates are only supported for add-ons "
+"installed on version 1.9.3 or above."
 msgstr ""
-"Solo se pueden actualizar los complementos instalados en la versión 1.9.3 o "
-"posterior."
+"Solo se pueden actualizar los complementos "
+"instalados en la versión 1.9.3 o posterior."
 
 #  Platforms: Apple, Android
 #  Add-ons for Celestia app
@@ -214,28 +218,37 @@ msgstr "Complementos"
 msgid ""
 "Adds a glow around bright objects. Set to 0 to "
 "turn it off or 1 to show only the glow."
-msgstr "Añade un resplandor alrededor de los objetos brillantes. Usa 0 para desactivarlo o 1 para mostrar solo el resplandor."
+msgstr ""
+"Añade un resplandor alrededor de los objetos "
+"brillantes. Usa 0 para desactivarlo o 1 para "
+"mostrar solo el resplandor."
 
 #  Platforms: Android
 #  Auto exposure description
 msgid ""
 "Adjust exposure automatically as the scene "
 "changes."
-msgstr "Ajustar la exposición automáticamente al cambiar la escena."
+msgstr ""
+"Ajustar la exposición automáticamente al cambiar "
+"la escena."
 
 #  Platforms: Android
 #  Legacy exposure description
 msgid ""
 "Adjust star brightness separately from the rest "
 "of the scene."
-msgstr "Ajustar el brillo de las estrellas por separado del resto de la escena."
+msgstr ""
+"Ajustar el brillo de las estrellas por separado "
+"del resto de la escena."
 
 #  Platforms: Apple
 #  Description for Pinch Zoom setting
-msgid "Adjust view with pinch gestures by changing FOV or distance"
+msgid ""
+"Adjust view with pinch gestures by changing FOV "
+"or distance"
 msgstr ""
-"Ajustar la vista con gestos de pellizco cambiando el campo de visión o la "
-"distancia"
+"Ajustar la vista con gestos de pellizco cambiando "
+"el campo de visión o la distancia"
 
 #  Platforms: Apple, Android, Windows
 #  Advanced setting items
@@ -269,10 +282,11 @@ msgstr "Luz ambiental"
 
 #  Platforms: Apple, Android
 msgid ""
-"An external screen is connected, do you want to display Celestia on the "
-"external screen?"
+"An external screen is connected, do you want to "
+"display Celestia on the external screen?"
 msgstr ""
-"Se ha conectado una pantalla externa. ¿Quieres mostrar Celestia en ella?"
+"Se ha conectado una pantalla externa. ¿Quieres "
+"mostrar Celestia en ella?"
 
 #  Platforms: Apple
 #  App icon customization entry in Settings
@@ -427,11 +441,11 @@ msgstr "Estrellas más brillantes (magnitud absoluta)"
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
-"Brightness multiplier applied to every star, extending the visible magnitude"
-" limit."
+"Brightness multiplier applied to every star, "
+"extending the visible magnitude limit."
 msgstr ""
-"Multiplicador de brillo aplicado a cada estrella que amplía el límite de "
-"magnitud visible."
+"Multiplicador de brillo aplicado a cada estrella "
+"que amplía el límite de magnitud visible."
 
 #  Platforms: Apple, Android, Windows
 #  Default email title for bug report
@@ -446,13 +460,16 @@ msgstr "Botones"
 #  Platforms: Apple, Android
 #  Message on support project card
 msgid ""
-"By subscribing to Celestia PLUS, you directly support the developers and "
-"keep this project alive. You'll also receive timely feedback on feature "
-"requests and bug reports!"
+"By subscribing to Celestia PLUS, you directly "
+"support the developers and keep this project "
+"alive. You'll also receive timely feedback on "
+"feature requests and bug reports!"
 msgstr ""
-"Al suscribirte a Celestia PLUS, apoyas directamente a los desarrolladores y "
-"mantienes vivo este proyecto. ¡También recibirás respuestas oportunas a tus "
-"solicitudes de funciones e informes de errores!"
+"Al suscribirte a Celestia PLUS, apoyas "
+"directamente a los desarrolladores y mantienes "
+"vivo este proyecto. ¡También recibirás respuestas "
+"oportunas a tus solicitudes de funciones e "
+"informes de errores!"
 
 #  Platforms: Apple, Android
 msgid "c (lightspeed)"
@@ -541,18 +558,24 @@ msgstr "Captura de pantalla de Celestia"
 
 #  Platforms: Android
 msgid ""
-"Celestia will exit and perform migration the next time it is opened. Target "
-"directory will be replaced with content in the current directory. The "
-"current directory will be cleared after the content is copied. Future add-"
-"ons will be downloaded to the target directory. This operation cannot be "
-"undone, so please ensure you make a backup before you proceed."
+"Celestia will exit and perform migration the next "
+"time it is opened. Target directory will be "
+"replaced with content in the current directory. "
+"The current directory will be cleared after the "
+"content is copied. Future add-ons will be "
+"downloaded to the target directory. This "
+"operation cannot be undone, so please ensure you "
+"make a backup before you proceed."
 msgstr ""
-"Celestia se cerrará y realizará la migración la próxima vez que se abra. El "
-"directorio de destino se reemplazará por el contenido del directorio actual."
-" El directorio actual se vaciará una vez copiado su contenido. Los futuros "
-"complementos se descargarán en el directorio de destino. Esta operación no "
-"se puede deshacer, así que asegúrate de hacer una copia de seguridad antes "
-"de continuar."
+"Celestia se cerrará y realizará la migración la "
+"próxima vez que se abra. El directorio de destino "
+"se reemplazará por el contenido del directorio "
+"actual. El directorio actual se vaciará una vez "
+"copiado su contenido. Los futuros complementos se "
+"descargarán en el directorio de destino. Esta "
+"operación no se puede deshacer, así que asegúrate "
+"de hacer una copia de seguridad antes de "
+"continuar."
 
 #  Platforms: Apple, Android, Windows
 #  Temperature scale
@@ -577,30 +600,35 @@ msgstr "Cambiar"
 
 #  Platforms: Windows
 #  Data location settings restart notice
-msgid "Changes to data location settings take effect after a restart."
+msgid ""
+"Changes to data location settings take effect "
+"after a restart."
 msgstr ""
-"Los cambios en la ubicación de los datos se aplicarán después de reiniciar."
+"Los cambios en la ubicación de los datos se "
+"aplicarán después de reiniciar."
 
 #  Platforms: Windows
 #  Frame rate setting restart notice
 msgid "Changes to frame rate take effect after a restart."
 msgstr ""
-"Los cambios en la tasa de fotogramas se aplicarán después de reiniciar."
+"Los cambios en la tasa de fotogramas se aplicarán "
+"después de reiniciar."
 
 #  Platforms: Windows
 #  Language setting restart notice
 msgid "Changes to language take effect after a restart."
-msgstr "Los cambios de idioma se aplicarán después de reiniciar."
+msgstr ""
+"Los cambios de idioma se aplicarán después de "
+"reiniciar."
 
 #  Platforms: Windows
 #  Selection sensitivity setting restart notice
-msgid "Changes to sensitivity take effect after a restart."
-msgstr "Los cambios de sensibilidad se aplicarán después de reiniciar."
-
-#  Platforms: Apple, Android, Windows
-#  Output rendering settings footnote
-msgid "Changes to sRGB rendering take effect after a restart."
-msgstr "Los cambios en el renderizado sRGB se aplicarán después de reiniciar."
+msgid ""
+"Changes to sensitivity take effect after a "
+"restart."
+msgstr ""
+"Los cambios de sensibilidad se aplicarán después "
+"de reiniciar."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
@@ -617,9 +645,12 @@ msgid "Chasmata (Canyons)"
 msgstr "Chasmata (cañones)"
 
 #  Platforms: Apple, Android
-msgid "Choose one of the plans below to get access to all the features."
+msgid ""
+"Choose one of the plans below to get access to "
+"all the features."
 msgstr ""
-"Elige uno de los planes siguientes para acceder a todas las funciones."
+"Elige uno de los planes siguientes para acceder a "
+"todas las funciones."
 
 #  Platforms: Apple, Android, Windows
 #  Marker
@@ -697,11 +728,11 @@ msgstr "Enhorabuena, ya eres usuario de Celestia PLUS"
 #  Platforms: Apple, Android
 #  Purchase success message with restart guidance
 msgid ""
-"Congratulations, you are a Celestia PLUS user. Restart Celestia for your "
-"purchase to take effect."
+"Congratulations, you are a Celestia PLUS user. "
+"Restart Celestia for your purchase to take effect."
 msgstr ""
-"Enhorabuena, ya eres usuario de Celestia PLUS. Reinicia Celestia para que se"
-" aplique tu compra."
+"Enhorabuena, ya eres usuario de Celestia PLUS. "
+"Reinicia Celestia para que se aplique tu compra."
 
 #  Platforms: Apple, Android, Windows
 msgid "Constellations"
@@ -715,11 +746,15 @@ msgstr "Menú contextual"
 #  Platforms: Apple, Android
 #  Description for how a context menu is triggered
 msgid "Context menu by long press or context click"
-msgstr "Menú contextual mediante pulsación prolongada o clic contextual"
+msgstr ""
+"Menú contextual mediante pulsación prolongada o "
+"clic contextual"
 
 #  Platforms: Apple, Android, Windows
 msgid "Continue camera movement after releasing a drag"
-msgstr "Continuar el movimiento de la cámara al soltar tras un arrastre"
+msgstr ""
+"Continuar el movimiento de la cámara al soltar "
+"tras un arrastre"
 
 #  Platforms: Apple, Android
 #  Used in Flight Mode
@@ -966,10 +1001,11 @@ msgstr "Asa de arrastre"
 
 #  Platforms: Apple, Android, Windows
 msgid ""
-"Dragging behavior based on change of pick rays instead of screen coordinates"
+"Dragging behavior based on change of pick rays "
+"instead of screen coordinates"
 msgstr ""
-"Arrastre basado en la variación de los rayos de selección en lugar de las "
-"coordenadas de pantalla"
+"Arrastre basado en la variación de los rayos de "
+"selección en lugar de las coordenadas de pantalla"
 
 #  Platforms: Apple, Android, Windows
 #  Tab for deep sky objects in Star Browser
@@ -1049,8 +1085,7 @@ msgid "Enabled"
 msgstr "Activado"
 
 #  Platforms: Windows
-#  Template for displaying when end time cannot be correctly formatted by the
-# system
+#  Template for displaying when end time cannot be correctly formatted by the system
 #, c-format
 msgid "End Julian day: %s"
 msgstr "Día juliano final: %s"
@@ -1118,12 +1153,18 @@ msgid "Error Loading Data"
 msgstr "Error al cargar los datos"
 
 #  Platforms: Apple, Android, Windows
-msgid "Error loading data, fallback to original configuration."
-msgstr "Error al cargar los datos. Se usará la configuración original."
+msgid ""
+"Error loading data, fallback to original "
+"configuration."
+msgstr ""
+"Error al cargar los datos. Se usará la "
+"configuración original."
 
 #  Platforms: Apple, Android, Windows
 msgid "Error opening file for saving add-on"
-msgstr "Error al abrir el archivo para guardar el complemento"
+msgstr ""
+"Error al abrir el archivo para guardar el "
+"complemento"
 
 #  Platforms: Apple, Android, Windows
 msgid "Error unzipping add-on"
@@ -1131,7 +1172,9 @@ msgstr "Error al descomprimir el complemento"
 
 #  Platforms: Apple, Android, Windows
 msgid "Error writing data file for add-on"
-msgstr "Error al escribir el archivo de datos del complemento"
+msgstr ""
+"Error al escribir el archivo de datos del "
+"complemento"
 
 #  Platforms: Apple, Android, Windows
 #  Game controller action
@@ -1164,7 +1207,7 @@ msgstr "Exposición"
 msgid "Exposure Compensation (EV)"
 msgstr "Compensación de exposición (EV)"
 
-#  Platforms: Windows
+#  Platforms: Apple, Android, Windows
 #  Camera exposure setting
 msgid "Exposure Mode"
 msgstr "Modo de exposición"
@@ -1172,12 +1215,13 @@ msgstr "Modo de exposición"
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
-"Extent of the eye PSF glow around bright stars. Lower values widen the glow "
-"at higher GPU cost."
+"Extent of the eye PSF glow around bright stars. "
+"Lower values widen the glow at higher GPU cost."
 msgstr ""
-"Extensión del resplandor de la PSF del ojo alrededor de las estrellas "
-"brillantes. Los valores más bajos amplían el resplandor con un mayor coste "
-"para la GPU."
+"Extensión del resplandor de la PSF del ojo "
+"alrededor de las estrellas brillantes. Los "
+"valores más bajos amplían el resplandor con un "
+"mayor coste para la GPU."
 
 #  Platforms: Android
 #  Section header text for settings
@@ -1212,7 +1256,9 @@ msgstr "No se ha podido conectar con la pantalla externa."
 
 #  Platforms: Apple, Android, Windows
 msgid "Failed to download or install this add-on."
-msgstr "No se ha podido descargar o instalar este complemento."
+msgstr ""
+"No se ha podido descargar o instalar este "
+"complemento."
 
 #  Platforms: Android
 #  WebView failed to load content
@@ -1280,11 +1326,15 @@ msgstr "Buscar"
 
 #  Platforms: Windows
 msgid "Find eclipses for an object in a time range"
-msgstr "Buscar eclipses de un objeto en un intervalo de tiempo"
+msgstr ""
+"Buscar eclipses de un objeto en un intervalo de "
+"tiempo"
 
 #  Platforms: Apple, Android
 msgid "Find stars, DSOs, and nearby objects"
-msgstr "Buscar estrellas, objetos de cielo profundo y objetos cercanos"
+msgstr ""
+"Buscar estrellas, objetos de cielo profundo y "
+"objetos cercanos"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
@@ -1296,9 +1346,12 @@ msgid "Flight Mode"
 msgstr "Modo de vuelo"
 
 #  Platforms: Apple, Android, Windows
-msgid "Flight mode decides how you move around in Celestia. Learn more…"
+msgid ""
+"Flight mode decides how you move around in "
+"Celestia. Learn more…"
 msgstr ""
-"El modo de vuelo determina cómo te desplazas por Celestia. Más información…"
+"El modo de vuelo determina cómo te desplazas por "
+"Celestia. Más información…"
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
@@ -1520,7 +1573,10 @@ msgid ""
 "How often to measure scene brightness. Higher "
 "rates detect changes sooner but use more GPU "
 "power."
-msgstr "Frecuencia con la que se mide el brillo de la escena. Una frecuencia mayor permite detectar los cambios antes, pero exige más a la GPU."
+msgstr ""
+"Frecuencia con la que se mide el brillo de la "
+"escena. Una frecuencia mayor permite detectar los "
+"cambios antes, pero exige más a la GPU."
 
 #  Platforms: Apple, Android, Windows
 #  Sharing option, image
@@ -1538,9 +1594,11 @@ msgid ""
 "\n"
 "Pinch to zoom in/out field of view."
 msgstr ""
-"En el modo de cámara, arrastra para desplazar el campo de visión.\n"
+"En el modo de cámara, arrastra para desplazar el "
+"campo de visión.\n"
 "\n"
-"Pellizca para ampliar o reducir el campo de visión."
+"Pellizca para ampliar o reducir el campo de "
+"visión."
 
 #  Platforms: Apple, Android
 msgid ""
@@ -1548,7 +1606,8 @@ msgid ""
 "\n"
 "Pinch to zoom in/out on an object."
 msgstr ""
-"En el modo de objeto, arrastra para girar alrededor de un objeto.\n"
+"En el modo de objeto, arrastra para girar "
+"alrededor de un objeto.\n"
 "\n"
 "Pellizca para acercarte o alejarte de un objeto."
 
@@ -1712,8 +1771,7 @@ msgid "LB / L1"
 msgstr "LB / L1"
 
 #  Platforms: Apple, Android, Windows
-#  Text for the link in Flight mode decides how you move around in Celestia.
-# Learn more…
+#  Text for the link in Flight mode decides how you move around in Celestia. Learn more…
 msgid "Learn more…"
 msgstr "Más información…"
 
@@ -1797,11 +1855,15 @@ msgstr "Fijar fase"
 
 #  Platforms: Apple, Android
 msgid "Long press on stepper to change orientation."
-msgstr "Mantén pulsado uno de los botones +/− para cambiar la orientación."
+msgstr ""
+"Mantén pulsado uno de los botones +/− para "
+"cambiar la orientación."
 
 #  Platforms: Apple, Android
 msgid "Long press on stepper to zoom in/out."
-msgstr "Mantén pulsado uno de los botones +/− para acercar o alejar."
+msgstr ""
+"Mantén pulsado uno de los botones +/− para "
+"acercar o alejar."
 
 #  Platforms: Apple, Android, Windows
 #  Coordinates
@@ -1956,11 +2018,13 @@ msgstr "Más acciones"
 
 #  Platforms: Apple, Windows
 msgid ""
-"Mouse cursor is warped to the location when the dragging starts. Only "
-"effective when the cursor is hidden during dragging"
+"Mouse cursor is warped to the location when the "
+"dragging starts. Only effective when the cursor "
+"is hidden during dragging"
 msgstr ""
-"El cursor del ratón se reposiciona en el lugar donde comienza el arrastre. "
-"Solo tiene efecto cuando el cursor está oculto durante el arrastre."
+"El cursor del ratón se reposiciona en el lugar "
+"donde comienza el arrastre. Solo tiene efecto "
+"cuando el cursor está oculto durante el arrastre."
 
 #  Platforms: Apple, Android
 #  Guide to control Celestia with a mouse/keyboard
@@ -2019,10 +2083,12 @@ msgid "Night Lights"
 msgstr "Luces nocturnas"
 
 #  Platforms: Apple, Android, Windows
-msgid "No eclipse is found for the given object in the time range"
+msgid ""
+"No eclipse is found for the given object in the "
+"time range"
 msgstr ""
-"No se ha encontrado ningún eclipse para el objeto indicado en el intervalo "
-"de tiempo"
+"No se ha encontrado ningún eclipse para el objeto "
+"indicado en el intervalo de tiempo"
 
 #  Platforms: Apple, Android, Windows
 #  No overview for an object
@@ -2060,30 +2126,35 @@ msgstr "Notificaciones"
 #  Platforms: Apple, Android
 #  Push notification denied state explanation
 msgid ""
-"Notifications are turned off for Celestia. Enable them in System Settings to"
-" subscribe to updates."
+"Notifications are turned off for Celestia. Enable "
+"them in System Settings to subscribe to updates."
 msgstr ""
-"Las notificaciones de Celestia están desactivadas. Actívalas en los ajustes "
-"del sistema para suscribirte a las novedades."
+"Las notificaciones de Celestia están "
+"desactivadas. Actívalas en los ajustes del "
+"sistema para suscribirte a las novedades."
 
 #  Platforms: Apple, Android, Windows
 #  Atmosphere segment count setting description
 msgid ""
-"Number of segments used to integrate atmospheric scattering. Higher values "
-"improve quality at a greater performance cost."
+"Number of segments used to integrate atmospheric "
+"scattering. Higher values improve quality at a "
+"greater performance cost."
 msgstr ""
-"Número de segmentos usados para integrar la dispersión atmosférica. Los "
-"valores más altos mejoran la calidad a costa de un mayor consumo de "
+"Número de segmentos usados para integrar la "
+"dispersión atmosférica. Los valores más altos "
+"mejoran la calidad a costa de un mayor consumo de "
 "recursos."
 
 #  Platforms: Apple, Android, Windows
 #  Cloud segment count setting description
 msgid ""
-"Number of segments used to render clouds. Higher values improve quality at a"
-" greater performance cost."
+"Number of segments used to render clouds. Higher "
+"values improve quality at a greater performance "
+"cost."
 msgstr ""
-"Número de segmentos usados para renderizar las nubes. Los valores más altos "
-"mejoran la calidad a costa de un mayor consumo de recursos."
+"Número de segmentos usados para renderizar las "
+"nubes. Los valores más altos mejoran la calidad a "
+"costa de un mayor consumo de recursos."
 
 #  Platforms: Apple, Android, Windows
 #  In eclipse finder, object to find eclipse with, or in go to
@@ -2193,12 +2264,11 @@ msgid "Organize Bookmarks…"
 msgstr "Organize Bookmarks…"
 
 #  Platforms: Apple, Android, Windows
-#  Other location labels; Android/iOS, Other objects to choose from in Eclipse
-# Finder
+#  Other location labels; Android/iOS, Other objects to choose from in Eclipse Finder
 msgid "Other"
 msgstr "Otros"
 
-#  Platforms: Apple, Android, Windows
+#  Platforms: Apple, Android
 #  Output rendering settings
 msgid "Output"
 msgstr "Salida"
@@ -2261,7 +2331,8 @@ msgstr "Cabecear hacia arriba"
 #  PSF star setting footnote
 msgid "Pixel radius of a unit-irradiance star sprite."
 msgstr ""
-"Radio en píxeles de la imagen de una estrella de irradiancia unitaria."
+"Radio en píxeles de la imagen de una estrella de "
+"irradiancia unitaria."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
@@ -2292,28 +2363,40 @@ msgstr "Elige un objeto."
 
 #  Platforms: Apple, Android, Windows
 #  Default email body for feature suggestion
-msgid "Please describe the feature you want to see in Celestia."
-msgstr "Describe la función que te gustaría ver en Celestia."
+msgid ""
+"Please describe the feature you want to see in "
+"Celestia."
+msgstr ""
+"Describe la función que te gustaría ver en "
+"Celestia."
 
 #  Platforms: Apple, Android, Windows
 #  Default email body for bug report
-msgid "Please describe the issue and repro steps, if known."
-msgstr "Describe el problema y los pasos para reproducirlo, si los conoces."
+msgid ""
+"Please describe the issue and repro steps, if "
+"known."
+msgstr ""
+"Describe el problema y los pasos para "
+"reproducirlo, si los conoces."
 
 #  Platforms: Android
 #  Custom config/data directory path have to be under a specific path
 #, c-format
-msgid "Please ensure that you have selected a path under %s."
-msgstr "Asegúrate de haber seleccionado una ruta dentro de %s."
+msgid ""
+"Please ensure that you have selected a path under "
+"%s."
+msgstr ""
+"Asegúrate de haber seleccionado una ruta dentro "
+"de %s."
 
 #  Platforms: Apple, Android
 #  Encountered error while checking updates, possible recovery instruction.
 msgid ""
-"Please ensure you have a valid Celestia PLUS subscription or check again "
-"later."
+"Please ensure you have a valid Celestia PLUS "
+"subscription or check again later."
 msgstr ""
-"Asegúrate de tener una suscripción válida a Celestia PLUS o vuelve a "
-"intentarlo más tarde."
+"Asegúrate de tener una suscripción válida a "
+"Celestia PLUS o vuelve a intentarlo más tarde."
 
 #  Platforms: Apple
 #  Message for renaming a favorite item (currently bookmark)
@@ -2386,15 +2469,19 @@ msgstr "Nebulosas protoplanetarias"
 
 #  Platforms: Android
 msgid ""
-"Purchase will be available immediately. Subscription will be automatically "
-"renewed and you will be charged the price listed here each year (for "
-"Yearly), each month (for Monthly), or each week (for Weekly). Cancel at "
-"anytime in Subscriptions on Google Play."
+"Purchase will be available immediately. "
+"Subscription will be automatically renewed and "
+"you will be charged the price listed here each "
+"year (for Yearly), each month (for Monthly), or "
+"each week (for Weekly). Cancel at anytime in "
+"Subscriptions on Google Play."
 msgstr ""
-"La compra estará disponible de inmediato. La suscripción se renovará "
-"automáticamente y se te cobrará el precio indicado aquí cada año (para el "
-"plan anual), cada mes (para el mensual) o cada semana (para el semanal). "
-"Puedes cancelarla en cualquier momento en Suscripciones de Google Play."
+"La compra estará disponible de inmediato. La "
+"suscripción se renovará automáticamente y se te "
+"cobrará el precio indicado aquí cada año (para el "
+"plan anual), cada mes (para el mensual) o cada "
+"semana (para el semanal). Puedes cancelarla en "
+"cualquier momento en Suscripciones de Google Play."
 
 #  Platforms: Apple, Android, Windows
 #  Rendering quality settings
@@ -2435,11 +2522,13 @@ msgstr "Tiempo real"
 #  Platforms: Apple, Android
 #  Push notification opt-in dialog message
 msgid ""
-"Receive notifications about featured add-ons and the latest news. You can "
-"change which kinds you receive in Settings."
+"Receive notifications about featured add-ons and "
+"the latest news. You can change which kinds you "
+"receive in Settings."
 msgstr ""
-"Recibe notificaciones sobre complementos destacados y las últimas noticias. "
-"Puedes cambiar los tipos que recibes en Preferencias."
+"Recibe notificaciones sobre complementos "
+"destacados y las últimas noticias. Puedes cambiar "
+"los tipos que recibes en Preferencias."
 
 #  Platforms: Apple, Android, Windows
 msgid "Recent Searches"
@@ -2457,11 +2546,12 @@ msgstr "Marcas de referencia"
 
 #  Platforms: Apple, Android
 msgid ""
-"Reference vectors are only visible for the current selected solar system "
-"object."
+"Reference vectors are only visible for the "
+"current selected solar system object."
 msgstr ""
-"Las marcas de referencia solo son visibles para el objeto del sistema solar "
-"seleccionado actualmente."
+"Las marcas de referencia solo son visibles para "
+"el objeto del sistema solar seleccionado "
+"actualmente."
 
 #  Platforms: Apple, Android, Windows
 msgid "Reflection Nebulae"
@@ -2617,10 +2707,12 @@ msgid "Roll Right"
 msgstr "Alabear a la derecha"
 
 #  Platforms: Apple, Android
-msgid "Rotate and pan with two fingers. Pinch zoom remains enabled."
+msgid ""
+"Rotate and pan with two fingers. Pinch zoom "
+"remains enabled."
 msgstr ""
-"Gira y desplaza la vista con dos dedos. El zoom con el gesto de pellizco "
-"sigue activado."
+"Gira y desplaza la vista con dos dedos. El zoom "
+"con el gesto de pellizco sigue activado."
 
 #  Platforms: Apple, Android, Windows
 #  Game controller button
@@ -2695,6 +2787,13 @@ msgid "Script Control"
 msgstr "Control de scripts"
 
 #  Platforms: Apple, Android, Windows
+#  Alert title for script text requests
+#  Title for a script requesting text input
+#  Title for script text input
+msgid "Script Input"
+msgstr "Entrada de datos para el script"
+
+#  Platforms: Apple, Android, Windows
 #  Setting for replacing scripts or running them concurrently
 msgid "Script Run Mode"
 msgstr "Modo de ejecución de scripts"
@@ -2755,10 +2854,11 @@ msgid "Select your destination:"
 msgstr "Establezca su destino:"
 
 #  Platforms: Windows
-#  Error message, the time in the picker is considered out of range by the
-# system
+#  Error message, the time in the picker is considered out of range by the system
 msgid "Selected time is out of range."
-msgstr "La hora seleccionada está fuera del intervalo permitido."
+msgstr ""
+"La hora seleccionada está fuera del intervalo "
+"permitido."
 
 #  Platforms: Apple, Android
 msgid "Send Feedback"
@@ -2789,7 +2889,9 @@ msgstr "Serpentes (formaciones serpentinas)"
 msgid ""
 "Set exposure for the entire scene. Each increase "
 "of 1 EV doubles the exposure."
-msgstr "Establece la exposición de toda la escena. Cada aumento de 1 EV duplica la exposición."
+msgstr ""
+"Establece la exposición de toda la escena. Cada "
+"aumento de 1 EV duplica la exposición."
 
 #  Platforms: Windows
 #  Button to confirm selected simulation time
@@ -2825,9 +2927,12 @@ msgstr "Resolución de sombras"
 
 #  Platforms: Apple, Android, Windows
 #  Change requires a restart
-msgid "Shadow resolution changes take effect after a restart."
+msgid ""
+"Shadow resolution changes take effect after a "
+"restart."
 msgstr ""
-"Los cambios en la resolución de sombras se aplicarán después de reiniciar."
+"Los cambios en la resolución de sombras se "
+"aplicarán después de reiniciar."
 
 #  Platforms: Apple, Android, Windows
 #  Shadow rendering quality settings
@@ -2970,18 +3075,22 @@ msgstr " Smooth Lines"
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
-"Soft upper limit on per-star peak irradiance to prevent bloom saturation."
+"Soft upper limit on per-star peak irradiance to "
+"prevent bloom saturation."
 msgstr ""
-"Límite superior suave de la irradiancia máxima por estrella para evitar la "
-"saturación del resplandor."
+"Límite superior suave de la irradiancia máxima "
+"por estrella para evitar la saturación del "
+"resplandor."
 
 #  Platforms: Apple, Android, Windows
 #  PSF star setting footnote
 msgid ""
-"Soft-clips dim stars below this multiple of the perceptual visibility floor."
+"Soft-clips dim stars below this multiple of the "
+"perceptual visibility floor."
 msgstr ""
-"Recorta suavemente las estrellas tenues por debajo de este múltiplo del "
-"umbral de visibilidad perceptiva."
+"Recorta suavemente las estrellas tenues por "
+"debajo de este múltiplo del umbral de visibilidad "
+"perceptiva."
 
 #  Platforms: Apple, Android, Windows
 #  Solar eclipses.
@@ -2994,8 +3103,12 @@ msgid "Solar System"
 msgstr "Sistema Solar"
 
 #  Platforms: Apple, Android
-msgid "Some configurations will take effect after a restart."
-msgstr "Algunas configuraciones se aplicarán después de reiniciar."
+msgid ""
+"Some configurations will take effect after a "
+"restart."
+msgstr ""
+"Algunas configuraciones se aplicarán después de "
+"reiniciar."
 
 #  Platforms: Apple, Android, Windows
 #  Plural
@@ -3037,10 +3150,6 @@ msgid "Square"
 msgstr "Cuadrado"
 
 #  Platforms: Apple, Android, Windows
-msgid "sRGB Rendering"
-msgstr "Renderizado sRGB"
-
-#  Platforms: Apple, Android, Windows
 msgid "Star Browser"
 msgstr "Navegador celeste"
 
@@ -3063,8 +3172,7 @@ msgid "Stars with Planets"
 msgstr "Estrellas con planetas"
 
 #  Platforms: Windows
-#  Template for displaying when start time cannot be correctly formatted by
-# the system
+#  Template for displaying when start time cannot be correctly formatted by the system
 #, c-format
 msgid "Start Julian day: %s"
 msgstr "Día juliano inicial: %s"
@@ -3126,17 +3234,23 @@ msgstr "Apoya el proyecto"
 
 #  Platforms: Apple
 #  Hint shown the first time the toolbar is hidden in a right-to-left layout
-msgid "Swipe inward from the left edge of the screen to show the toolbar."
+msgid ""
+"Swipe inward from the left edge of the screen to "
+"show the toolbar."
 msgstr ""
-"Desliza el dedo hacia dentro desde el borde izquierdo de la pantalla para "
-"mostrar la barra de herramientas."
+"Desliza el dedo hacia dentro desde el borde "
+"izquierdo de la pantalla para mostrar la barra de "
+"herramientas."
 
 #  Platforms: Apple
 #  Hint shown the first time the toolbar is hidden in a left-to-right layout
-msgid "Swipe inward from the right edge of the screen to show the toolbar."
+msgid ""
+"Swipe inward from the right edge of the screen to "
+"show the toolbar."
 msgstr ""
-"Desliza el dedo hacia dentro desde el borde derecho de la pantalla para "
-"mostrar la barra de herramientas."
+"Desliza el dedo hacia dentro desde el borde "
+"derecho de la pantalla para mostrar la barra de "
+"herramientas."
 
 #  Platforms: Apple, Android
 #  Move/zoom camera FOV
@@ -3167,11 +3281,12 @@ msgstr "Toque en el centro"
 
 #  Platforms: Apple, Android
 msgid ""
-"Tap the mode button on the sidebar to switch between object mode and camera "
-"mode."
+"Tap the mode button on the sidebar to switch "
+"between object mode and camera mode."
 msgstr ""
-"Toca el botón de modo en la barra lateral para alternar entre el modo de "
-"objeto y el modo de cámara."
+"Toca el botón de modo en la barra lateral para "
+"alternar entre el modo de objeto y el modo de "
+"cámara."
 
 #  Platforms: Apple, Android, Windows
 #  Used in Flight Mode
@@ -3209,33 +3324,48 @@ msgstr "Texturas"
 #  Platforms: Android
 #  Hint shown the first time the toolbar is hidden
 msgid ""
-"The toolbar is hidden. Press your device's Back button to show the toolbar "
-"again. If you use gesture navigation, swipe inward from either side of the "
-"screen instead."
+"The toolbar is hidden. Press your device's Back "
+"button to show the toolbar again. If you use "
+"gesture navigation, swipe inward from either side "
+"of the screen instead."
 msgstr ""
-"La barra de herramientas está oculta. Pulsa el botón Atrás de tu dispositivo"
-" para volver a mostrarla. Si usas la navegación por gestos, desliza el dedo "
-"hacia dentro desde cualquiera de los bordes laterales de la pantalla."
+"La barra de herramientas está oculta. Pulsa el "
+"botón Atrás de tu dispositivo para volver a "
+"mostrarla. Si usas la navegación por gestos, "
+"desliza el dedo hacia dentro desde cualquiera de "
+"los bordes laterales de la pantalla."
 
 #  Platforms: Apple, Android, Windows
-msgid "This add-on is not compatible with this version of Celestia."
-msgstr "Este complemento no es compatible con esta versión de Celestia."
+msgid ""
+"This add-on is not compatible with this version "
+"of Celestia."
+msgstr ""
+"Este complemento no es compatible con esta "
+"versión de Celestia."
 
 #  Platforms: Android
 msgid "This feature is not supported."
 msgstr "Esta función no es compatible."
 
 #  Platforms: Apple, Android
-msgid "This feature is only available to Celestia PLUS users."
-msgstr "Esta función solo está disponible para usuarios de Celestia PLUS."
+msgid ""
+"This feature is only available to Celestia PLUS "
+"users."
+msgstr ""
+"Esta función solo está disponible para usuarios "
+"de Celestia PLUS."
 
 #  Platforms: Apple, Android, Windows
 #  Alert message for scripts requesting system access
 msgid ""
-"This script requests permission to read/write files and execute external programs. Allowing this can be dangerous.\n"
+"This script requests permission to read/write "
+"files and execute external programs. Allowing "
+"this can be dangerous.\n"
 "Do you trust the script and want to allow this?"
 msgstr ""
-"Este script solicita permiso para leer y escribir archivos y ejecutar programas externos. Permitirlo puede ser peligroso.\n"
+"Este script solicita permiso para leer y escribir "
+"archivos y ejecutar programas externos. "
+"Permitirlo puede ser peligroso.\n"
 "¿Confías en el script y quieres permitirlo?"
 
 #  Platforms: Apple, Android, Windows
@@ -3271,21 +3401,21 @@ msgstr "Saturación de la iluminación coloreada"
 
 #  Platforms: Apple, Android, Windows
 msgid ""
-"Tinted illumination saturation setting is only effective with Blackbody star"
-" colors."
+"Tinted illumination saturation setting is only "
+"effective with Blackbody star colors."
 msgstr ""
-"El ajuste de saturación de la iluminación coloreada solo tiene efecto con "
-"los colores de estrellas de cuerpo negro."
+"El ajuste de saturación de la iluminación "
+"coloreada solo tiene efecto con los colores de "
+"estrellas de cuerpo negro."
 
 #  Platforms: Apple, Android
-#  Alert message for requiring Celestia PLUS to access add-ons that are
-# related to an object
+#  Alert message for requiring Celestia PLUS to access add-ons that are related to an object
 msgid ""
-"To access related add-ons, you need to have an active Celestia PLUS "
-"subscription."
+"To access related add-ons, you need to have an "
+"active Celestia PLUS subscription."
 msgstr ""
-"Para acceder a los complementos relacionados, necesitas una suscripción "
-"activa a Celestia PLUS."
+"Para acceder a los complementos relacionados, "
+"necesitas una suscripción activa a Celestia PLUS."
 
 #  Platforms: Apple, Android
 #  Toggle console log display on overlay
@@ -3380,7 +3510,9 @@ msgstr "No se puede desinstalar el complemento."
 
 #  Platforms: Windows
 msgid "Unable to update add-on settings."
-msgstr "No se pueden actualizar las preferencias del complemento."
+msgstr ""
+"No se pueden actualizar las preferencias del "
+"complemento."
 
 #  Platforms: Apple, Android, Windows
 #  Location labels
@@ -3457,7 +3589,10 @@ msgstr "Usar complementos y scripts"
 msgid ""
 "Use positive values to brighten the automatic "
 "exposure or negative values to darken it."
-msgstr "Con la exposición automática, los valores positivos aclaran la imagen y los negativos la oscurecen."
+msgstr ""
+"Con la exposición automática, los valores "
+"positivos aclaran la imagen y los negativos la "
+"oscurecen."
 
 #  Platforms: Apple, Android, Windows
 msgid "UTC"
@@ -3538,11 +3673,13 @@ msgstr "Te damos la bienvenida a Celestia"
 #  Platforms: Android
 #  Warning text for using virtual display in Celestia
 msgid ""
-"Wireless displays can sometimes stay 'active' after disconnecting. If "
-"casting fails, please check the FAQ."
+"Wireless displays can sometimes stay 'active' "
+"after disconnecting. If casting fails, please "
+"check the FAQ."
 msgstr ""
-"A veces, las pantallas inalámbricas permanecen «activas» después de "
-"desconectarse. Si falla la transmisión, consulta las preguntas frecuentes."
+"A veces, las pantallas inalámbricas permanecen "
+"«activas» después de desconectarse. Si falla la "
+"transmisión, consulta las preguntas frecuentes."
 
 #  Platforms: Apple, Android, Windows
 #  Marker
@@ -3588,8 +3725,7 @@ msgid "YYYY MMM DD HH:MM:SS TZ"
 msgstr "YYYY MMM DD HH:MM:SS TZ"
 
 #  Platforms: Apple, Android
-#  Zoom in/out in Camera Control, this changes the relative distance to the
-# object
+#  Zoom in/out in Camera Control, this changes the relative distance to the object
 msgid "Zoom (Distance)"
 msgstr "Zoom (distancia)"
 
@@ -3602,6 +3738,9 @@ msgid "Zoom Out"
 msgstr "Alejar"
 
 #  Platforms: Apple, Android, Windows
-msgid "Zooming behavior keeping the original focus location on screen"
+msgid ""
+"Zooming behavior keeping the original focus "
+"location on screen"
 msgstr ""
-"Zoom que mantiene el punto de enfoque original en su posición en pantalla"
+"Zoom que mantiene el punto de enfoque original en "
+"su posición en pantalla"
